@@ -1,37 +1,38 @@
 [
   {
-    "id": "05a94b27662d9f119f5944fecc683198c6f993e4",
-    "title": "UK Financial Conduct Authority (FCA) Plans Tighter DeFi Rules Citing $6.3B Binance Hack",
-    "link": "https://www.crowdfundinsider.com/2026/11/325204-uk-financial-conduct-authority-fca-plans-tighter-defi-rules-citing-6-3b-binance-hack",
-    "score": 84,
-    "snippet": "UK Financial Conduct Authority (FCA) Plans Tighter DeFi Rules Citing $6.3B Binance Hack",
-    "regions": [
-      "EU"
-    ],
-    "primary_region": "EU",
-    "category": "regulation",
+    "id": "95aff238908801c62d1270c680422fa4b243b7c3",
+    "title": "Weekly Project Updates: LayerZero Launches Mainnet Pre-Staking, Base Prioritizes Post-Quantum Security, Jito Proposes Revenue Split Overhaul, Coinkite Releases Coldcard Incident, etc",
+    "link": "https://x.com/WuBlockchain/status/2126692583179239645#",
+    "score": 54,
+    "snippet": "Weekly Project Updates: LayerZero Launches Mainnet Pre-Staking, Base Prioritizes Post-Quantum Security, Jito Proposes Revenue Split Overhaul, Coinkite Releases Coldcard Incident, etc",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:crowdfundinsider",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-11-27T13:23:32.425000+00:00",
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:wublockchain",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-11-28T14:59:58.899000+00:00",
     "verdict": "kill",
     "axis": "policy",
-    "reason": "policy/rule-making, not a concrete action ('rules')",
-    "matched": "rules",
+    "reason": "policy/rule-making, not a concrete action ('proposes')",
+    "matched": "proposes",
     "fulltext": false,
     "origin": "tree",
     "coins": [
-      "BNB"
+      "ZRO",
+      "JTO"
     ]
   },
   {
     "id": "0fdd96df452f941f53d8b93125af817ac84c8222",
     "title": "AI infrastructure spending is set to hit $1.48 trillion. The questions buyers ask are changing. Knowing the cost-per-GPU-hour isn't enough. Availability, resilience and avoiding lock-in matter more than ever. Inference i",
     "link": "https://x.com/ionet/status/2126605768342270338#",
-    "score": 60,
+    "score": 54,
     "snippet": "AI infrastructure spending is set to hit $1.48 trillion. The questions buyers ask are changing. Knowing the cost-per-GPU-hour isn't enough. Availability, resilience and avoiding lock-in matter more than ever. Inference is overtaking training. Multi-cloud is becoming the default. Builders need provid",
     "regions": [],
     "primary_region": null,
@@ -84,6 +85,61 @@
     ]
   },
   {
+    "id": "5089eb6d3c5ce2819b0b3ac6eb788c2f32a540de",
+    "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+    "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "score": 50,
+    "snippet": "",
+    "regions": [],
+    "primary_region": null,
+    "category": "regulation",
+    "source_tier": "B",
+    "consensus": 2,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "coindesk",
+    "source": "Google News RSS",
+    "published_at": "2026-11-28T19:06:11+00:00",
+    "verdict": "kill",
+    "axis": "commentary",
+    "reason": "commentary/opinion framing ('pushes back')",
+    "matched": "pushes back",
+    "fulltext": false,
+    "origin": "rss+tree",
+    "coins": []
+  },
+  {
+    "id": "f8b3f9876896fbb77c90a7fbf7f312e4907af30d",
+    "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+    "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+    "score": 50,
+    "snippet": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+    "regions": [
+      "APAC"
+    ],
+    "primary_region": "APAC",
+    "category": "other",
+    "source_tier": "B",
+    "consensus": 2,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "decrypt",
+    "source": "Google News RSS",
+    "published_at": "2026-11-28T17:01:02+00:00",
+    "verdict": "kill",
+    "axis": "commentary",
+    "reason": "commentary/opinion framing ('explores')",
+    "matched": "explores",
+    "fulltext": false,
+    "origin": "rss+tree",
+    "coins": []
+  },
+  {
     "id": "3bbef1dceb312871ee56556c023e3a27c6b5231d",
     "title": "Binance Co-CEO He Yi Says $6.3B Hack May Be Linked to Excessive Permissions During AI Rollout Binance co-CEO He Yi said today that the $6.3 billion hack may have been linked to overly broad permissions granted during the",
     "link": "https://x.com/WuBlockchain/status/2126574967928262908#",
@@ -109,59 +165,6 @@
     "origin": "tree",
     "coins": [
       "BNB"
-    ]
-  },
-  {
-    "id": "6aad686195d8506e50ec14143099925def305223",
-    "title": "BOJ's Kamiyama Flags Stablecoin Redemption Rules as Yen Token Launch Nears - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zZFVjbEY4VFcxcGtjZVcwYXQzRS1JWk50WnRqaFRXeGdmVDBoM085d2Q1aXBJXzBpRE9HZWpBdmQ5MXUzTmtYWUdEWk8tTm1tQUlsU2NGNHFjcnZ6Skw4UmgtT0RYSllZWUdZRl9SQ1R6OUNJbGc?oc=5",
-    "score": 44,
-    "snippet": "BOJ's Kamiyama Flags Stablecoin Redemption Rules as Yen Token Launch Nears BigGo Finance",
-    "regions": [],
-    "primary_region": null,
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "stablecoin_adoption",
-    "source": "Google News RSS",
-    "published_at": "2026-11-27T13:55:00+00:00",
-    "verdict": "kill",
-    "axis": "policy",
-    "reason": "policy/rule-making, not a concrete action ('rules')",
-    "matched": "rules",
-    "fulltext": false,
-    "origin": "rss",
-    "coins": []
-  },
-  {
-    "id": "5995c437d35eb8e419b9f93c42eb320da18a2350",
-    "title": "$7 Billion in Bitcoin Options Just Expired: Here's What It Means",
-    "link": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-    "score": 44,
-    "snippet": "$7 Billion in Bitcoin Options Just Expired: Here's What It Means",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:decrypt",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-11-27T18:16:09.159000+00:00",
-    "verdict": "kill",
-    "axis": "commentary",
-    "reason": "commentary/opinion framing ('what it means')",
-    "matched": "what it means",
-    "fulltext": false,
-    "origin": "tree",
-    "coins": [
-      "BTC"
     ]
   }
 ]
