@@ -37,8 +37,10 @@
     "link": "https://x.com/WuBlockchain/status/2126633015753506907#",
     "score": 69,
     "snippet": "Former FTX COO First Reveals: Justin Sun Offered $4B Rescue, Arriving ~10 Minutes After Bankruptcy Appointment Former FTX COO Constance Wang recalled in a post that after CZ announced he would sell FTT on November 6, 2022, roughly $6 billion left the platform within 72 hours. On November 8, she saw ",
-    "regions": [],
-    "primary_region": null,
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
@@ -91,30 +93,31 @@
     ]
   },
   {
-    "id": "22132427f15ae4d69fb18a6f331dfcdf8e147344",
-    "title": "Binance founder suggests security complacency before $6.3bn hack",
-    "link": "https://www.thenationalnews.com/future/technology/2026/11/28/binance-changpeng-zhao-blockchain-week-netflix-the-altruists",
-    "score": 60,
-    "snippet": "Binance founder suggests security complacency before $6.3bn hack",
+    "id": "dcf6e4e22c0ca4b1e7661e9c184b7ff8f179481c",
+    "title": "Tether USDt price: Utexo postpones Bitcoin-native USDT mainnet launch - ad-hoc-news.de",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSVM3NERWVVFtSmJ5WEp6SlBmaU5rZENySVhGbXNyLVpiUFVGWHNzNDNYMU4wOEtVYXFqTDZxd1VXMDRfRjYySTV3d0tjY3dTaE83aklEWEduYlAzTGpPUlNaZENGN0djT2QwMFVXMWZ0OVJaeDZvUnNueUNqSHktQ2w4aHZRbko0dXQ2SFY2SHZFSFZSYWFuTDVJSDZqWWNMSGp0VzJYN0s4b0ZPcjZOWTU4Z3Q5UWo2NlkxaVhXWHN0bEpFRl9TWEFB?oc=5",
+    "score": 64,
+    "snippet": "Tether USDt price: Utexo postpones Bitcoin-native USDT mainnet launch ad-hoc-news.de",
     "regions": [],
     "primary_region": null,
-    "category": "other",
+    "category": "product",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:the national",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-11-28T17:43:37.727000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB"
-    ]
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "stablecoin_adoption",
+    "source": "Google News RSS",
+    "published_at": "2026-11-28T12:00:30+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
+    "fulltext": false,
+    "origin": "rss",
+    "coins": []
   },
   {
     "id": "2149db98bf7eb5992ad4e5bf0c89296710f4c2da",
@@ -170,31 +173,30 @@
     "coins": []
   },
   {
-    "id": "366ac3b8d481f2f042ed6a85c7b2e51762705af7",
-    "title": "Norton Rose Fulbright advises Truleum Venture Partners on launch of tokenized private credit fund - Norton Rose Fulbright",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT0Zfbk5GN2tqMC1iMmNJOE1jZmhRSXNsLWxCQUx2SEhwMEs0ZkZXanFJbV9CS1NiTS10aTN3a3VaNmtEa0s3SlN1dmlweVFRTEFjZFBTNDRtZFJPclhYQk5qMXktRTEyWkUwTGZkLUI2NkM4ZFpMUnRhbnZXYUoxYjE5NS11aktGajh0SmtOQWtVbG11c1VMWldhN09RMmNSaXJEYjNEaDVOSmFaVFlLQ1ctRVd6eDBSLUVGWmxGYVR1SGxfcFRjTzhUVHB3WHFiUFpwOXBlSlVNMnp5cUpCUi1aajdPYVNtWG0weHpwU1duaEdpekRB?oc=5",
+    "id": "22132427f15ae4d69fb18a6f331dfcdf8e147344",
+    "title": "Binance founder suggests security complacency before $6.3bn hack",
+    "link": "https://www.thenationalnews.com/future/technology/2026/11/28/binance-changpeng-zhao-blockchain-week-netflix-the-altruists",
     "score": 54,
-    "snippet": "Norton Rose Fulbright advises Truleum Venture Partners on launch of tokenized private credit fund Norton Rose Fulbright",
+    "snippet": "Binance founder suggests security complacency before $6.3bn hack",
     "regions": [],
     "primary_region": null,
-    "category": "product",
+    "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Tokenized funds & RWA",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tokenized_funds_rwa",
-    "source": "Google News RSS",
-    "published_at": "2026-11-27T23:08:38+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": false,
-    "origin": "rss",
-    "coins": []
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:the national",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-11-28T17:43:37.727000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BNB"
+    ]
   },
   {
     "id": "e6fa1079ae0852b5c086735337bba33e72676f5a",
@@ -221,5 +223,87 @@
     "coins": [
       "BTC"
     ]
+  },
+  {
+    "id": "ff29b4ce1eae39a1a10074489a22e492f96e5aef",
+    "title": "Bank of Japan maps stablecoin links to central bank money - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUNSYlNPV19pMUcxQWpva0lpNmNlYW56cmdEMWlkNThkWURRaFNHNFlubGN6VF91NnI3Rm1MU2tMaXhSZjJWajVESEowX2RtQy1LWVVnaGVDNGtudlVtWVAyUkVYMGsyX05ybHFtUmpwMThfcHYzVUNVdHRkYS1oaGxRNzV3Ml9WdDlXZzYxTFhnSEtEcHloREV6WFdxZw?oc=5",
+    "score": 50,
+    "snippet": "Bank of Japan maps stablecoin links to central bank money Yahoo Finance",
+    "regions": [
+      "APAC"
+    ],
+    "primary_region": "APAC",
+    "category": "regulation",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "stablecoin_adoption",
+    "source": "Google News RSS",
+    "published_at": "2026-11-28T23:21:03+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "rss",
+    "coins": []
+  },
+  {
+    "id": "1b7fabbec984d3263c0e1e7fe09afe289b5b4ce4",
+    "title": "BNB Chain, Woori Bank Plan Stablecoin Payment Pilot - TronWeekly",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SeTZHRkdySU5BUkFWSjQ0UDNYQ1psRzQyc1VUMnBTUHAyMVhGTHFtRVBkUHFCVjN3SDhnVElJYzh4eExMc3pwSXlZYnJ0cUJERmdXZGx1aGtDNzgxQW11RDNJOUJPV1dNVGV4ajJ1dF9pSDVLQ0xhaGhvVm4?oc=5",
+    "score": 35,
+    "snippet": "BNB Chain, Woori Bank Plan Stablecoin Payment Pilot TronWeekly",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "stablecoin_adoption",
+    "source": "Google News RSS",
+    "published_at": "2026-11-28T22:00:00+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "rss",
+    "coins": []
+  },
+  {
+    "id": "a1367600feb6d2c26b9860cf50c4eb28a5399a45",
+    "title": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot - The Defiant",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWFLZXpfUFlsX1BBSWhjYzdrQ19GemtGWUdQUmFUQWw5UFliUldZOHA3ZTUwdmNpSldIUkJjcWpfYTI1V19mOWdxT1F1cFdpbEV3RnZRaWo0NWFnSW9lWEIxRkRhZmdkU19SU1NJcE5vMzRDbVV4MEdmTEtxUUVtYjU4WnVBZGY4RkNLRkxLaTViaG1WbkZIWjdqUl9aTHQ3X1ZoUGM4aw?oc=5",
+    "score": 35,
+    "snippet": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot The Defiant",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "stablecoin_adoption",
+    "source": "Google News RSS",
+    "published_at": "2026-11-28T13:12:28+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "rss",
+    "coins": []
   }
 ]
