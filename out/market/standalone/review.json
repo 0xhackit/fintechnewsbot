@@ -1,65 +1,121 @@
 [
   {
-    "id": "a23f06e3954df23cea0da2db65b9b0a31efd09ed",
-    "title": "Sky Frontier Foundation announces @galaxyhq-led investor group has signed an agreement to acquire ~3.2B SKY tokens for ~$103 million, in part to repay the majority of Rune Christensen’s stUSDS position with settlement st",
-    "link": "https://x.com/SkyEcosystem/status/2127409556276044073#",
-    "score": 94,
-    "snippet": "Sky Frontier Foundation announces @galaxyhq-led investor group has signed an agreement to acquire ~3.2B SKY tokens for ~$103 million, in part to repay the majority of Rune Christensen’s stUSDS position with settlement starting 30 Nov. Details here: https://insights.skyeco.com/insights/sky-frontier-f",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
+    "id": "6b07b5edeba708637a73e0ae5094413078b7c831",
+    "title": "NEW: @WisdomTree just received FCA approval to offer crypto services to UK retail investors. It joins @Robinhood, @Coinbase, @BlackRock and Fidelity @DigitalAssets on the regulator's register, ahead of the UK's full cryp",
+    "link": "https://x.com/CoinDesk/status/2127713439308980625#",
+    "score": 115,
+    "snippet": "NEW: @WisdomTree just received FCA approval to offer crypto services to UK retail investors. It joins @Robinhood, @Coinbase, @BlackRock and Fidelity @DigitalAssets on the regulator's register, ahead of the UK's full crypto framework launching October 2027.",
+    "regions": [
+      "US",
+      "EU"
+    ],
+    "primary_region": "US",
+    "category": "regulation",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 30,
+    "financial": 0,
     "matched_topics": [
-      "Stablecoin adoption"
+      "Crypto-native fintech launches"
     ],
-    "feed_name": "tree:x:skyecosystem",
+    "feed_name": "tree:x:coindesk",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T14:28:58.540000+00:00",
+    "published_at": "2026-12-01T10:36:29.909000+00:00",
     "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('settlement')",
-    "matched": "settlement",
-    "fulltext": true,
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('approval')",
+    "matched": "approval",
+    "fulltext": false,
     "origin": "tree",
-    "coins": [
-      "SKY"
-    ]
+    "coins": []
   },
   {
-    "id": "c9b1e470c665794839771b19de57cbfe3fc6e09d",
-    "title": "THE BLOCK: A Galaxy Digital-led group agreed to buy 3.23 billion $SKY tokens, about 14% of the supply, for $103 million. The deal would repay $69 million of the roughly $75 million that Sky co-founder Rune Christensen's",
-    "link": "https://x.com/TheBlockCo/status/2127418911482388680#",
-    "score": 74,
-    "snippet": "THE BLOCK: A Galaxy Digital-led group agreed to buy 3.23 billion $SKY tokens, about 14% of the supply, for $103 million. The deal would repay $69 million of the roughly $75 million that Sky co-founder Rune Christensen's firm owes the stUSDS pool, helping to free up funds for withdrawals. Settlement ",
+    "id": "af6ee568345eec0d397abc8ecb906c250d3a1d77",
+    "title": "THE BLOCK: Crypto losses from 64 major hacks totaled $268.8 million in November, down 95.9% from October's $6.48 billion, according to PeckShield. The Crédit Mutuel Arkéa and Mercado Bitcoin incidents accounted for appro",
+    "link": "https://x.com/TheBlockCo/status/2127703273121759343#",
+    "score": 70,
+    "snippet": "THE BLOCK: Crypto losses from 64 major hacks totaled $268.8 million in November, down 95.9% from October's $6.48 billion, according to PeckShield. The Crédit Mutuel Arkéa and Mercado Bitcoin incidents accounted for approximately $133 million and $49 million, respectively.",
     "regions": [],
     "primary_region": null,
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
     "financial": 40,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
+    "matched_topics": [],
     "feed_name": "tree:x:theblockco",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T15:06:09.062000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('to buy')",
-    "matched": "to buy",
-    "fulltext": true,
+    "published_at": "2026-12-01T09:56:06.181000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "SKY"
+      "BTC"
+    ]
+  },
+  {
+    "id": "c6394ff1db82facaf4056ed0a38bc22ea8ff80f1",
+    "title": "JUST IN: Spot bitcoin $BTC ETFs reported their worst month on record, with $6.2 billion worth of net outflows in November, according to SoSoValue data. Around $5.24 billion exited BlackRock's iShares Bitcoin Trust $IBIT",
+    "link": "https://x.com/TheBlockCo/status/2127631868434727109#",
+    "score": 70,
+    "snippet": "JUST IN: Spot bitcoin $BTC ETFs reported their worst month on record, with $6.2 billion worth of net outflows in November, according to SoSoValue data. Around $5.24 billion exited BlackRock's iShares Bitcoin Trust $IBIT last month.",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-01T05:12:21.975000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "BTC",
+      "IBIT"
+    ]
+  },
+  {
+    "id": "98002d8bc2df9e4018dec8a158bf205a831f7b96",
+    "title": "ATLAS public mainnet launch has been delayed by 48 hours and now goes live on Dec 3 at 00:00 UTC. Based supports ATLAS on Day One. Thanks for your patience, see you on Dec 3.",
+    "link": "https://x.com/BasedOneX/status/2127621186297471140#",
+    "score": 64,
+    "snippet": "ATLAS public mainnet launch has been delayed by 48 hours and now goes live on Dec 3 at 00:00 UTC. Based supports ATLAS on Day One. Thanks for your patience, see you on Dec 3.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:basedonex",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-01T04:29:55.138000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "BASED"
     ]
   },
   {
     "id": "54070d7fa2aed0bdae76d7802872671784014f50",
     "title": "UPDATE: As of 3:05pm ET, settlement is complete for the previously announced acquisition of ~3.2B SKY tokens for ~$103M led by @galaxyhq. All onchain tranches have been completed: • ~3.23B SKY has been transferred to Gal",
     "link": "https://x.com/SkyEcosystem/status/2127506779772727365#",
-    "score": 70,
+    "score": 64,
     "snippet": "UPDATE: As of 3:05pm ET, settlement is complete for the previously announced acquisition of ~3.2B SKY tokens for ~$103M led by @galaxyhq. All onchain tranches have been completed: • ~3.23B SKY has been transferred to Galaxy, and is locked until Aug 31, 2027. • ~$69.4M of the proceeds have repaid Cal",
     "regions": [],
     "primary_region": null,
@@ -77,7 +133,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('acquisition')",
     "matched": "acquisition",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "SKY"
@@ -87,7 +143,7 @@
     "id": "0e61a93b0edd025c39e37ed29eb74799ef9c5ce9",
     "title": "BlackRock IBIT Drives $5.78 Billion Bitcoin ETF Outflows in November",
     "link": "https://www.crowdfundinsider.com/2026/11/325711-blackrock-ibit-drives-5-78-billion-bitcoin-etf-outflows-in-november",
-    "score": 70,
+    "score": 64,
     "snippet": "BlackRock IBIT Drives $5.78 Billion Bitcoin ETF Outflows in November",
     "regions": [
       "US"
@@ -105,7 +161,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "IBIT",
@@ -113,93 +169,11 @@
     ]
   },
   {
-    "id": "fc8d780ac8b6cc721beec80feb250425b7b08576",
-    "title": "THE BLOCK: The Cardano Foundation has launched a free, open-source tool to help crypto projects prepare whitepapers under the EU's MiCA regulations. The web-based editor supports standardized, machine-readable disclosure",
-    "link": "https://x.com/TheBlockCo/status/2127444922307641492#",
-    "score": 70,
-    "snippet": "THE BLOCK: The Cardano Foundation has launched a free, open-source tool to help crypto projects prepare whitepapers under the EU's MiCA regulations. The web-based editor supports standardized, machine-readable disclosures in iXBRL format, helping projects navigate the EU's crypto-asset reporting req",
-    "regions": [
-      "EU"
-    ],
-    "primary_region": "EU",
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T16:49:30.601000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launched')",
-    "matched": "launched",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "ADA"
-    ]
-  },
-  {
-    "id": "e23eeda9902a86245493a4335da6cc265dfa3ceb",
-    "title": "Galaxy-Led Group to Acquire 14% of SKY for $103M, With $69M Going to stUSDS Liquidity Sky Frontier Foundation said a Galaxy Digital-led group will acquire about 3.227 billion SKY, or 14% of supply, for roughly $103 milli",
-    "link": "https://x.com/WuBlockchain/status/2127414334146097238#",
-    "score": 69,
-    "snippet": "Galaxy-Led Group to Acquire 14% of SKY for $103M, With $69M Going to stUSDS Liquidity Sky Frontier Foundation said a Galaxy Digital-led group will acquire about 3.227 billion SKY, or 14% of supply, for roughly $103 million. Around $69 million will repay the largest borrowing position in the stUSDS p",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:x:wublockchain",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T14:47:57.940000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "SKY"
-    ]
-  },
-  {
-    "id": "a9a4d35ec7c677f4db4d7a790c640fa03300ce94",
-    "title": "THE BLOCK: DeFi Development Corp. increased its Solana treasury by approximately 4,308 $SOL and equivalents to 2,628,799, marking its 12th consecutive week of accumulation. The company said its Series C perpetual preferr",
-    "link": "https://x.com/TheBlockCo/status/2127406343405424749#",
-    "score": 69,
-    "snippet": "THE BLOCK: DeFi Development Corp. increased its Solana treasury by approximately 4,308 $SOL and equivalents to 2,628,799, marking its 12th consecutive week of accumulation. The company said its Series C perpetual preferred stock closed within 1% of its $10 stated value in every trading session from ",
-    "regions": [],
-    "primary_region": null,
-    "category": "fundraising",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T14:16:12.757000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('series c')",
-    "matched": "series c",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "SOL"
-    ]
-  },
-  {
-    "id": "228706b845cfaa0134b17f77caab3a7285ee060a",
-    "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.09 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.9 Billion",
-    "link": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-09-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-9-billion-302952312.html",
-    "score": 69,
-    "snippet": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.09 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.9 Billion",
+    "id": "bb45c78fb85ad17810ae9ff6b7eff708f55eaa34",
+    "title": "U.S. Bitcoin ETFs Shed $423 Million, Extending Outflow Streak to Nine Straight Trading Days According to SoSoValue, U.S. spot Bitcoin ETFs recorded $423 million in net outflows on November 30, marking their ninth consecu",
+    "link": "https://x.com/WuBlockchain/status/2127637548373864829#",
+    "score": 60,
+    "snippet": "U.S. Bitcoin ETFs Shed $423 Million, Extending Outflow Streak to Nine Straight Trading Days According to SoSoValue, U.S. spot Bitcoin ETFs recorded $423 million in net outflows on November 30, marking their ninth consecutive trading day of withdrawals. BlackRock's IBIT led with $410 million in outfl",
     "regions": [
       "US"
     ],
@@ -207,108 +181,118 @@
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 40,
+    "financial": 30,
     "matched_topics": [],
-    "feed_name": "tree:prn",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-11-30T13:30:16.843000+00:00",
+    "feed_name": "tree:x:wublockchain",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-01T05:34:56.378000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "BMNR",
-      "ETH"
-    ]
-  },
-  {
-    "id": "99626396552a12c90e2d5758fa489258be5242df",
-    "title": "THE BLOCK: Bitmine $BMNR acquired 7,640 ETH over the past week, bringing its total holdings to 6,093,204 $ETH. The company reported $10.9 billion in total crypto, cash, marketable securities, and other holdings, includin",
-    "link": "https://x.com/TheBlockCo/status/2127397087750783157#",
-    "score": 64,
-    "snippet": "THE BLOCK: Bitmine $BMNR acquired 7,640 ETH over the past week, bringing its total holdings to 6,093,204 $ETH. The company reported $10.9 billion in total crypto, cash, marketable securities, and other holdings, including 216 BTC and $374 million in cash.",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T13:39:26.016000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('acquired')",
-    "matched": "acquired",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BMNR",
+      "IBIT",
       "ETH",
       "BTC"
     ]
   },
   {
-    "id": "80a24a21ad04a089d1c19face05076450b6938ef",
-    "title": "THE BLOCK: Michael Saylor's Strategy $MSTR bought another 1,195 BTC for $71.5 million at an average price of $59,842 per bitcoin last week. The company's total holdings reached 852,500 $BTC, acquired for $64.3 billion at",
-    "link": "https://x.com/TheBlockCo/status/2127388041581154657#",
-    "score": 64,
-    "snippet": "THE BLOCK: Michael Saylor's Strategy $MSTR bought another 1,195 BTC for $71.5 million at an average price of $59,842 per bitcoin last week. The company's total holdings reached 852,500 $BTC, acquired for $64.3 billion at an average price of $75,424 per bitcoin.",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
+    "id": "57004ce3e52221e070dec349b939ab434d7a989f",
+    "title": "Biweekly Update Product & Tech + As a reminder, those running nanoreth should update to the latest version New Teams on Hyperliquid + Ripio integrated Hyperliquid perps via builder codes and deployed wARS/USDC and wBRL/U",
+    "link": "https://discord.com/channels/1029781241702129716/1030197017655394447/1577252673726447636",
+    "score": 55,
+    "snippet": "Biweekly Update Product & Tech + As a reminder, those running nanoreth should update to the latest version New Teams on Hyperliquid + Ripio integrated Hyperliquid perps via builder codes and deployed wARS/USDC and wBRL/USDC spot markets: https://x.com/ripiohq/status/2122676364885282960 + 1inch integ",
+    "regions": [
+      "LatAm"
+    ],
+    "primary_region": "LatAm",
+    "category": "product",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "tree:x:hyperliquidx",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T13:03:29.408000+00:00",
+    "published_at": "2026-12-01T09:19:03.800000+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('acquired')",
-    "matched": "acquired",
-    "fulltext": true,
+    "reason": "concrete market event ('integrated')",
+    "matched": "integrated",
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "MSTR",
-      "BTC"
+      "HYPE",
+      "USDC",
+      "1INCH"
     ]
   },
   {
-    "id": "bed682a7ce49be6e83b39622808c22d5c73331e2",
-    "title": "THE BLOCK: Core Scientific $CORZ has secured a $1.125 billion bridge credit facility to fund data center development. The company drew $925 million on Nov. 23 and said it still expects to complete project bond financing",
-    "link": "https://x.com/TheBlockCo/status/2127381046409019864#",
-    "score": 64,
-    "snippet": "THE BLOCK: Core Scientific $CORZ has secured a $1.125 billion bridge credit facility to fund data center development. The company drew $925 million on Nov. 23 and said it still expects to complete project bond financing in early 2027.",
+    "id": "24641361ec718dfc61006c41b1541a51e77af787",
+    "title": "Binance Transfers 7,500 Bitcoin (BTC) from Emergency Reserve in $500 Million USDC Exchange",
+    "link": "https://www.crowdfundinsider.com/2026/11/325707-binance-transfers-7500-bitcoin-btc-from-emergency-reserve-in-500-million-usdc-exchange",
+    "score": 54,
+    "snippet": "Binance Transfers 7,500 Bitcoin (BTC) from Emergency Reserve in $500 Million USDC Exchange",
     "regions": [],
     "primary_region": null,
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T12:35:41.595000+00:00",
+    "financial": 30,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "tree:crowdfundinsider",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-11-30T23:51:24.280000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "CORZ"
+      "BTC",
+      "USDC",
+      "BNB"
+    ]
+  },
+  {
+    "id": "d1e3b0b88867bf8eac9ab9b7dc6060e2c2c3dad1",
+    "title": "We're going to push the launch of ATLAS by 48 hours (sorry to everyone who stayed up late!) We want to make sure venues, partners, and MMs all have sufficient time to start scaling up properly ahead of launch. ATLAS will",
+    "link": "https://x.com/LayerZero_Core/status/2127542785196892494#",
+    "score": 54,
+    "snippet": "We're going to push the launch of ATLAS by 48 hours (sorry to everyone who stayed up late!) We want to make sure venues, partners, and MMs all have sufficient time to start scaling up properly ahead of launch. ATLAS will go live December 2 at 3pm PT.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:layerzero_core",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-11-30T23:18:22.791000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "ZRO"
     ]
   },
   {
     "id": "bd330347ca6f44ffbc52c1e310fd654fa57745a4",
     "title": "The first trade on a new @bankrbot coin can happen right in your app. Every coin launched with Bankr’s new SDK is tradable through the 0x API from the moment it goes live. ✅ Now live for Base, Ethereum, Arbitrum, BSC, Ro",
     "link": "https://x.com/0xProject/status/2127524036871622739#",
-    "score": 60,
+    "score": 54,
     "snippet": "The first trade on a new @bankrbot coin can happen right in your app. Every coin launched with Bankr’s new SDK is tradable through the 0x API from the moment it goes live. ✅ Now live for Base, Ethereum, Arbitrum, BSC, Robinhood Chain, and Arc.",
     "regions": [
       "US"
@@ -328,7 +312,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('launched')",
     "matched": "launched",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "ZRX",
@@ -341,7 +325,7 @@
     "id": "254182dbec31d073dbf32843bf316b5f67856ff2",
     "title": "Anthropic's AI 'Bombshell' Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash",
     "link": "https://www.forbes.com/sites/digital-assets/2026/11/30/anthropics-ai-bombshell-has-already-hit-bitcoin-as-traders-brace-for-2-trillion-crypto-price-crash",
-    "score": 60,
+    "score": 54,
     "snippet": "Anthropic's AI 'Bombshell' Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash",
     "regions": [],
     "primary_region": null,
@@ -357,230 +341,59 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "BTC"
     ]
   },
   {
-    "id": "8e7595b632720aa88b44f06d285470394ae8b710",
-    "title": "JPYC Raises ¥300 Million From Bank of Yokohama-Affiliated VC as Yen Stablecoin Circulation Falls 40% From Peak - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUS1ad3RXMnlQd1V4amg0ZHRDQVhzb0pWYl85dENKV3ZGeU92LWZndEFaZEZxcFUtM2loZHgwUVFMdW10M0dSSEg1bUFLMEJsRjdkRnRvVklNWGk5cmlzZ3Jnb2dveVpCTmJtN0x3N21ZSWN3NEE?oc=5",
-    "score": 59,
-    "snippet": "JPYC Raises ¥300 Million From Bank of Yokohama-Affiliated VC as Yen Stablecoin Circulation Falls 40% From Peak BigGo Finance",
-    "regions": [],
-    "primary_region": null,
-    "category": "fundraising",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 30,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "stablecoin_adoption",
-    "source": "Google News RSS",
-    "published_at": "2026-11-30T08:25:00+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('raises ¥300 million')",
-    "matched": "raises ¥300 million",
-    "fulltext": false,
-    "origin": "rss",
-    "coins": []
-  },
-  {
-    "id": "006cec23afa5c30422d06ce8fa81f53accaf12bc",
-    "title": "THE BLOCK: Robinhood is targeting a January launch for weekend trading in select stocks and ETFs, The Wall Street Journal reported, citing people familiar with the matter. $HOOD Robinhood is working with Bruce Markets to",
-    "link": "https://x.com/TheBlockCo/status/2127512489109930022#",
-    "score": 55,
-    "snippet": "THE BLOCK: Robinhood is targeting a January launch for weekend trading in select stocks and ETFs, The Wall Street Journal reported, citing people familiar with the matter. $HOOD Robinhood is working with Bruce Markets to offer trading from 8 p.m. ET Friday to 4 a.m. ET Monday, with only limit orders",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T21:17:59.882000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "HOOD"
-    ]
-  },
-  {
-    "id": "99efacbb060a6c69038a0a4402b99eb5f17e422f",
-    "title": "THE BLOCK: Binance has joined the Internet Watch Foundation and will receive alerts about crypto wallets linked to the sale of child sexual abuse material, the exchange said. Binance said the alerts will help it investig",
-    "link": "https://x.com/TheBlockCo/status/2127471814008046026#",
-    "score": 55,
-    "snippet": "THE BLOCK: Binance has joined the Internet Watch Foundation and will receive alerts about crypto wallets linked to the sale of child sexual abuse material, the exchange said. Binance said the alerts will help it investigate and suspend accounts and refer suspected offenders to law enforcement. The f",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T18:36:22.015000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB"
-    ]
-  },
-  {
-    "id": "6da23a3da816e6b2ff7f9046d8a3a64608e4d6b4",
-    "title": "Brazil's stock exchange operator B3 has teamed up with six major financial firms to launch a real-pegged stablecoin called Open BRL. The buyer receives the share token in the same transaction that pays for it. Read more:",
-    "link": "https://x.com/NewtonLabs/status/2127411713930821788#",
-    "score": 54,
-    "snippet": "Brazil's stock exchange operator B3 has teamed up with six major financial firms to launch a real-pegged stablecoin called Open BRL. The buyer receives the share token in the same transaction that pays for it. Read more: https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-w",
-    "regions": [
-      "LatAm"
-    ],
-    "primary_region": "LatAm",
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:newtonlabs",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T14:37:32.935000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "NEWT"
-    ]
-  },
-  {
-    "id": "ff8450b530fefac9da69969d39089631fa2c286b",
-    "title": "Zero Becomes the First Blockchain to Launch USD₮",
-    "link": "https://tether.io/news/zero-becomes-the-first-blockchain-to-launch-usdt",
-    "score": 54,
-    "snippet": "Zero Becomes the First Blockchain to Launch USD₮",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:usdt",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-11-30T14:00:00.505000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": []
-  },
-  {
-    "id": "f2650aafd0cde89920207bd0c75db4a6caf33bdc",
-    "title": "ATLAS goes live on Nov 30 at 23:00 UTC, alongside the public launch of the Zero blockchain by @LayerZero_Core Based supports ATLAS on Day One. Initial access at http://atlas.based.one is invite-only while early liquidity",
-    "link": "https://x.com/BasedOneX/status/2127381416329748638#",
-    "score": 54,
-    "snippet": "ATLAS goes live on Nov 30 at 23:00 UTC, alongside the public launch of the Zero blockchain by @LayerZero_Core Based supports ATLAS on Day One. Initial access at http://atlas.based.one is invite-only while early liquidity ramps up. Want to test it out first? DM us for an access code.",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:basedonex",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T12:37:09.514000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BASED"
-    ]
-  },
-  {
-    "id": "a59984a55a9ed71cfcabb48d193d721600577b82",
-    "title": "Creators can now mint and sell NFTs on @MidnightNtwrk with @nmkr_io. 🤝 NMKR's Studio now supports Midnight, making it easy to launch NFT collections, set prices in NIGHT, and sell directly to buyers. No code required. Ev",
-    "link": "https://x.com/midnightfdn/status/2127358056149193074#",
-    "score": 54,
-    "snippet": "Creators can now mint and sell NFTs on @MidnightNtwrk with @nmkr_io. 🤝 NMKR's Studio now supports Midnight, making it easy to launch NFT collections, set prices in NIGHT, and sell directly to buyers. No code required. Every NFT is minted as a shielded token, keeping ownership private by default. Exp",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:midnightfdn",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T11:04:19.935000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "NIGHT"
-    ]
-  },
-  {
-    "id": "8fc35edbab836b7b167a7e7fb1346c5482e9d651",
-    "title": "THE BLOCK: Trump Media & Technology Group has repurchased all $883.5 million in outstanding convertible notes due in May 2028, using a combination of cash on hand and proceeds from approximately $450 million in new bitco",
-    "link": "https://x.com/TheBlockCo/status/2127516624567914755#",
+    "id": "03e349a6c736710d88b1a731f7e71e19651dbeb9",
+    "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+    "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
     "score": 50,
-    "snippet": "THE BLOCK: Trump Media & Technology Group has repurchased all $883.5 million in outstanding convertible notes due in May 2028, using a combination of cash on hand and proceeds from approximately $450 million in new bitcoin-secured financing. The company said it also used proceeds from selling bitcoi",
+    "snippet": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
     "regions": [],
     "primary_region": null,
     "category": "other",
-    "source_tier": "C",
+    "source_tier": "B",
     "consensus": 1,
-    "financial": 30,
+    "financial": 40,
     "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T21:34:25.773000+00:00",
+    "feed_name": "tree:the block",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-01T05:07:34.792000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "BTC"
+    ]
+  },
+  {
+    "id": "2e00e9edbb20665b0b43ffbba1964d7198550711",
+    "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
+    "link": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3",
+    "score": 44,
+    "snippet": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "B",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:ft",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-11-30T23:19:13.078000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "BTC"
@@ -590,12 +403,10 @@
     "id": "304a297a5ab060299aa368e80dd715e40b623e2f",
     "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
     "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
-    "score": 50,
+    "score": 44,
     "snippet": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
+    "regions": [],
+    "primary_region": null,
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
@@ -608,7 +419,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('merger')",
     "matched": "merger",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "BTC"
@@ -618,7 +429,7 @@
     "id": "e4c1c9f9f2fca5fdb02f76bdc88f9322c4dc9cbf",
     "title": "The island that gave America a founding father is weighing a $1 billion deal with a Bitcoin tycoon",
     "link": "https://fortune.com/2026/11/30/island-america-founding-father-1-billion-deal-bitcoin-tycoon",
-    "score": 50,
+    "score": 44,
     "snippet": "The island that gave America a founding father is weighing a $1 billion deal with a Bitcoin tycoon",
     "regions": [],
     "primary_region": null,
@@ -644,7 +455,7 @@
     "id": "c491b730aaeb3a02b3a9e9a5fcacf81a2b936d16",
     "title": "Carribean islanders fear land grab in $1bn deal with Bitcoin tycoon",
     "link": "https://www.independent.co.uk/bulletin/news/nevis-island-bitcoin-alexander-hamilton-b3094118.html",
-    "score": 50,
+    "score": 44,
     "snippet": "Carribean islanders fear land grab in $1bn deal with Bitcoin tycoon",
     "regions": [
       "APAC"
@@ -662,147 +473,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BTC"
-    ]
-  },
-  {
-    "id": "5317790681b3f3eff3ac0db4b8f7cf4a3599353a",
-    "title": "Introducing the MiCA Whitepaper Editor 📝 A free, open-source tool designed to simplify crypto-asset whitepaper drafting and reporting, reduce compliance costs, and make it easier to build regulated use cases on Cardano.",
-    "link": "https://x.com/Cardano_CF/status/2127444386967330922#",
-    "score": 50,
-    "snippet": "Introducing the MiCA Whitepaper Editor 📝 A free, open-source tool designed to simplify crypto-asset whitepaper drafting and reporting, reduce compliance costs, and make it easier to build regulated use cases on Cardano. Thanks to our partners Lawside, Cerha Hempel, @LEXRLAW, @STORM_Partners and @Lex",
-    "regions": [
-      "EU"
-    ],
-    "primary_region": "EU",
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:cardano_cf",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T16:47:22.936000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('partners')",
-    "matched": "partners",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "ADA"
-    ]
-  },
-  {
-    "id": "6a3f22620087508a38d514bd294eee6ef9e3cb45",
-    "title": "Introducing the MiCA Whitepaper Editor 📝 A free, open-source tool designed to simplify crypto-asset whitepaper drafting and reporting, reduce compliance costs, and make it easier to build regulated use cases on Cardano.",
-    "link": "https://x.com/Cardano_CF/status/2127443999300714893#",
-    "score": 50,
-    "snippet": "Introducing the MiCA Whitepaper Editor 📝 A free, open-source tool designed to simplify crypto-asset whitepaper drafting and reporting, reduce compliance costs, and make it easier to build regulated use cases on Cardano. Thanks to our partners Lawside, Cerha Hempel, @LEXRLAW, @STORM_Partners and @Lex",
-    "regions": [
-      "EU"
-    ],
-    "primary_region": "EU",
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:cardano_cf",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T16:45:50.449000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('partners')",
-    "matched": "partners",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "ADA"
-    ]
-  },
-  {
-    "id": "ea0f323743d017af8a7a49b817d6020985d1b09b",
-    "title": "Bitcoin lost $366 billion in capitalization in November",
-    "link": "https://tass.ru/ekonomika/28369421",
-    "score": 44,
-    "snippet": "Bitcoin lost $366 billion in capitalization in November",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:tass-ru",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-11-30T13:39:08.473000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BTC"
-    ]
-  },
-  {
-    "id": "7219bf73fb643232b89db24bcbb61c2e90b2bb3d",
-    "title": "Strategy Buys 1,195 BTC for $71.5M, Repurchases $227.1M of STRC Strategy purchased 1,195 BTC for $71.5 million at an average price of $59,842 between November 23 and 29, bringing total holdings to 852,500 BTC acquired fo",
-    "link": "https://x.com/WuBlockchain/status/2127388507446612277#",
-    "score": 44,
-    "snippet": "Strategy Buys 1,195 BTC for $71.5M, Repurchases $227.1M of STRC Strategy purchased 1,195 BTC for $71.5 million at an average price of $59,842 between November 23 and 29, bringing total holdings to 852,500 BTC acquired for about $64.30 billion at an average cost of $75,424. The company also repurchas",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:x:wublockchain",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-11-30T13:05:20.265000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('acquired')",
-    "matched": "acquired",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BTC",
-      "STRC",
-      "MSTR"
-    ]
-  },
-  {
-    "id": "2b6e00c1931bcc1b056ba40f9dcb933633c8bfc6",
-    "title": "Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
-    "score": 44,
-    "snippet": "Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "B",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:bloomberg",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-11-30T10:35:31.926000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "BTC"
