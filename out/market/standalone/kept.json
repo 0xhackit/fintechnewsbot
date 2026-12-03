@@ -1,62 +1,83 @@
 [
   {
-    "id": "7f47b0967513e37407eb2d7150d48b655439f1c2",
-    "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
-    "link": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
-    "score": 109,
-    "snippet": "Uphold completed its acquisition of DLT Finance, gaining nine MiFID licenses and MiCA authorization to offer tokenized securities in Europe.",
+    "id": "8248889ef3854af919a4942759ea61f40148e0b5",
+    "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+    "link": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
+    "score": 84,
+    "snippet": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners.",
     "regions": [
-      "US",
-      "EU"
+      "US"
     ],
     "primary_region": "US",
-    "category": "other",
+    "category": "regulation",
+    "source_tier": "B",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "theblock",
+    "source": "Google News RSS",
+    "published_at": "2026-12-02T16:50:18+00:00",
+    "verdict": "keep",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('approval')",
+    "matched": "approval",
+    "fulltext": true,
+    "origin": "rss",
+    "coins": []
+  },
+  {
+    "id": "8e6b77686190b28bcb6fda2a5a27b1342ec9397c",
+    "title": "Broadridge launches connectivity to crypto trading venues",
+    "link": "https://www.finextra.com/pressarticle/111835/broadridge-launches-connectivity-to-crypto-trading-venues?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "score": 54,
+    "snippet": "Broadridge (NYSE: BR) today announced the expansion of its digital asset connectivity providing access to multiple cryptocurrency liquidity destinations through Broadridge’s modular, low-latency, multi-asset principal trading platform within its Trading and Connectivity Solutions offering.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
     "source_tier": "B",
     "consensus": 2,
     "financial": 0,
     "matched_topics": [
-      "Tokenized funds & RWA"
+      "Crypto-native fintech launches"
     ],
-    "feed_name": "theblock",
+    "feed_name": "finextra",
     "source": "Google News RSS",
-    "published_at": "2026-12-01T15:44:02+00:00",
+    "published_at": "2026-12-02T13:35:00+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('acquires')",
-    "matched": "acquires",
+    "reason": "concrete market event ('launches')",
+    "matched": "launches",
     "fulltext": true,
     "origin": "rss+tree",
     "coins": []
   },
   {
-    "id": "dae53aca2a211eb971b09fbcabb60a778408486b",
-    "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-    "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-    "score": 64,
-    "snippet": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-    "regions": [
-      "US",
-      "APAC"
-    ],
-    "primary_region": "US",
-    "category": "other",
+    "id": "58dec868228a0a34bbd6488d6a7a5224733a0e6c",
+    "title": "Boerse Stuttgart Digital support's Tatra banka's crypto investing launch",
+    "link": "https://www.finextra.com/pressarticle/111838/boerse-stuttgart-digital-supports-tatra-bankas-crypto-investing-launch?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "score": 39,
+    "snippet": "Boerse Stuttgart Digital, Europe's leading infrastructure partner for crypto and digital assets, enables Tatra banka to become the first bank in Slovakia to offer its clients direct access to crypto investing.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
     "source_tier": "B",
     "consensus": 1,
-    "financial": 40,
+    "financial": 0,
     "matched_topics": [
-      "Stablecoin adoption"
+      "Crypto-native fintech launches"
     ],
-    "feed_name": "tree:coindesk",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-01T16:20:52.956000+00:00",
+    "feed_name": "finextra",
+    "source": "Google News RSS",
+    "published_at": "2026-12-02T14:57:00+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('settlement')",
-    "matched": "settlement",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
     "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB"
-    ]
+    "origin": "rss",
+    "coins": []
   }
 ]
