@@ -1,56 +1,120 @@
 [
   {
-    "id": "5495b03e30d0ea6b31d2cdc7d367ac59cd67dbac",
-    "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
-    "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-    "score": 74,
-    "snippet": "The SEC proposed extending broker-dealer financial responsibility rules to crypto, with a 20% haircut test for crypto commodities and 2% for payment stablecoins.",
+    "id": "1a565478c5fa1bbc85e656ae15915bcad756d90a",
+    "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
+    "link": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
+    "score": 90,
+    "snippet": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
     "regions": [
       "US"
     ],
     "primary_region": "US",
     "category": "regulation",
     "source_tier": "B",
-    "consensus": 2,
+    "consensus": 1,
     "financial": 0,
     "matched_topics": [
       "Stablecoin adoption"
     ],
-    "feed_name": "theblock",
-    "source": "Google News RSS",
-    "published_at": "2026-12-08T16:18:00+00:00",
+    "feed_name": "tree:coindesk",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-09T17:04:09.412000+00:00",
     "verdict": "kill",
     "axis": "policy",
     "reason": "policy/rule-making, not a concrete action ('rules')",
     "matched": "rules",
     "fulltext": false,
-    "origin": "rss+tree",
-    "coins": []
+    "origin": "tree",
+    "coins": [
+      "GENIUS"
+    ]
   },
   {
-    "id": "85b25b14f20472f44d08fbec2d6db4d76be22028",
-    "title": "Spot Bitcoin ETF Outflows Hit $1.8 Billion, Second-Largest Weekly Withdrawal Signals Growing Investor Caution",
-    "link": "https://www.crowdfundinsider.com/2026/12/328076-spot-bitcoin-etf-outflows-hit-1-8-billion-second-largest-weekly-withdrawal-signals-growing-investor-caution",
-    "score": 44,
-    "snippet": "Spot Bitcoin ETF Outflows Hit $1.8 Billion, Second-Largest Weekly Withdrawal Signals Growing Investor Caution",
+    "id": "1d6f3037f0c9b50d51e055a9eb91342a71cebda7",
+    "title": "THE BLOCK: The Solana Foundation has formed a Post-Quantum Working Group as Solana targets post-quantum asset security on mainnet by March 31, 2027, and post-quantum consensus by the end of 2027. $SOL Initial members inc",
+    "link": "https://x.com/TheBlockCo/status/2130669870211867130#",
+    "score": 65,
+    "snippet": "THE BLOCK: The Solana Foundation has formed a Post-Quantum Working Group as Solana targets post-quantum asset security on mainnet by March 31, 2027, and post-quantum consensus by the end of 2027. $SOL Initial members include Mastercard, Stripe, Coinbase, OKX, Tether, Circle, Chainlink, Fireblocks, P",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-09T14:24:18.073000+00:00",
+    "verdict": "kill",
+    "axis": "commentary",
+    "reason": "commentary/opinion framing ('the end of')",
+    "matched": "the end of",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "SOL",
+      "LINK",
+      "OKB"
+    ]
+  },
+  {
+    "id": "39d5d507ab286b2d56328b4a4044b036c128fc72",
+    "title": "Day 6 of 100. Progress you can see on-chain. Upbit's KRW and USDT markets opened last night, and IoTeX mainnet felt it: 📈 15,202 user transactions in 24 hours, 2.6x our 30-day average ⚡ 3,743 in the peak hour, about 15x",
+    "link": "https://x.com/iotex_io/status/2130715991143510328#",
+    "score": 55,
+    "snippet": "Day 6 of 100. Progress you can see on-chain. Upbit's KRW and USDT markets opened last night, and IoTeX mainnet felt it: 📈 15,202 user transactions in 24 hours, 2.6x our 30-day average ⚡ 3,743 in the peak hour, about 15x a normal hour 🧱 Block time held at ~2.5s through the whole surge Real demand, an",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "tree:x:iotex_io",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-09T17:27:34.256000+00:00",
+    "verdict": "kill",
+    "axis": "commentary",
+    "reason": "commentary/opinion framing ('see')",
+    "matched": "see",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "IOTX",
+      "BTC",
+      "ZRX"
+    ]
+  },
+  {
+    "id": "9f584ad422c72286f25714f8d6df200bf7c04bb9",
+    "title": "THE BLOCK: Ethereum treasury company $BTCS says it does not believe that advances in AI and cryptography are an immediate threat to its crypto holdings, and it has not seen any evidence that wallets have been compromised",
+    "link": "https://x.com/TheBlockCo/status/2130671894663684284#",
+    "score": 50,
+    "snippet": "THE BLOCK: Ethereum treasury company $BTCS says it does not believe that advances in AI and cryptography are an immediate threat to its crypto holdings, and it has not seen any evidence that wallets have been compromised. The company is monitoring post-quantum testnets and says it intends to move it",
     "regions": [],
     "primary_region": null,
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 40,
+    "financial": 0,
     "matched_topics": [],
-    "feed_name": "tree:crowdfundinsider",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-08T22:03:08.668000+00:00",
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-09T14:32:21.121000+00:00",
     "verdict": "kill",
     "axis": "commentary",
-    "reason": "commentary/opinion framing ('caution')",
-    "matched": "caution",
+    "reason": "commentary/opinion framing ('believe')",
+    "matched": "believe",
     "fulltext": false,
     "origin": "tree",
     "coins": [
-      "BTC"
+      "ETH"
     ]
   }
 ]
