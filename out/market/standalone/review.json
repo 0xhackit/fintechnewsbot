@@ -1,243 +1,31 @@
 [
   {
-    "id": "0835ee6fff048ee41da4f93eefffa9ee2f8bc265",
-    "title": "LATEST: The Bank of England approves $USDC and $EURC for settlement in its Digital Securities Sandbox, but firms must still apply for token-specific approval for each use case.",
-    "link": "https://x.com/CoinDesk/status/2130628110987186373#",
-    "score": 94,
-    "snippet": "LATEST: The Bank of England approves $USDC and $EURC for settlement in its Digital Securities Sandbox, but firms must still apply for token-specific approval for each use case.",
-    "regions": [
-      "EU"
-    ],
-    "primary_region": "EU",
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "tree:x:coindesk",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T11:38:21.912000+00:00",
-    "verdict": "keep",
-    "axis": "regulatory_action",
-    "reason": "concrete regulatory action ('approves')",
-    "matched": "approves",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "USDC"
-    ]
-  },
-  {
-    "id": "df30af3b122747aa4bcabbf1c60e5be4312a570d",
-    "title": "THE BLOCK: BNB Chain introduced CAS20, a forthcoming token standard for stablecoins and tokenized real-world assets that lets issuers configure built-in controls in a single deployment transaction. The project said the p",
-    "link": "https://x.com/TheBlockCo/status/2130659266034127112#",
-    "score": 90,
-    "snippet": "THE BLOCK: BNB Chain introduced CAS20, a forthcoming token standard for stablecoins and tokenized real-world assets that lets issuers configure built-in controls in a single deployment transaction. The project said the pre-launch standard offers two token variants, Stablecoin and Asset, with feature",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Tokenized funds & RWA",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T13:42:09.904000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB"
-    ]
-  },
-  {
-    "id": "03d200ce52938e19baa38921f14993c97d28dc72",
-    "title": "JUST IN: @Solana launches a Post-Quantum Working Group with 60 founding members, including @Coinbase, @Binance, @Bullish and @Circle. The target is post-quantum asset security on mainnet by March 31, 2027. Consensus mech",
-    "link": "https://x.com/CoinDesk/status/2130678504844915177#",
-    "score": 80,
-    "snippet": "JUST IN: @Solana launches a Post-Quantum Working Group with 60 founding members, including @Coinbase, @Binance, @Bullish and @Circle. The target is post-quantum asset security on mainnet by March 31, 2027. Consensus mechanism upgrade to follow by end of year.",
+    "id": "9dcd6ce11cbecc26538d5baa7ea619ce3a46f753",
+    "title": "U.S. Bitcoin ETFs Draw $177 Million, Led by Fidelity's $130 Million FBTC Inflow According to SoSoValue, U.S. spot Bitcoin ETFs recorded $177 million in net inflows on December 9, led by Fidelity's FBTC with $130 million.",
+    "link": "https://x.com/WuBlockchain/status/2130914212100870537#",
+    "score": 70,
+    "snippet": "U.S. Bitcoin ETFs Draw $177 Million, Led by Fidelity's $130 Million FBTC Inflow According to SoSoValue, U.S. spot Bitcoin ETFs recorded $177 million in net inflows on December 9, led by Fidelity's FBTC with $130 million. Spot Ethereum ETFs saw $6.14 million in net inflows, while BlackRock's ETHA led",
     "regions": [
       "US"
     ],
     "primary_region": "US",
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:coindesk",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T14:58:36.710000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launches')",
-    "matched": "launches",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB",
-      "SOL"
-    ]
-  },
-  {
-    "id": "25cca458767fe93c399ebfc8b55841195374148d",
-    "title": "Stablecoins solved the easy part of cross-border payments. The token moves value between chains at low cost, and treasury teams now treat that as the default. What it didn't touch is the four layers that decide whether t",
-    "link": "https://x.com/AlchemyPay/status/2130607197965128186#",
-    "score": 74,
-    "snippet": "Stablecoins solved the easy part of cross-border payments. The token moves value between chains at low cost, and treasury teams now treat that as the default. What it didn't touch is the four layers that decide whether the payment actually clears at the other end: 1⃣ Local rails, the card, the walle",
-    "regions": [
-      "EU",
-      "APAC"
-    ],
-    "primary_region": "EU",
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "tree:x:alchemypay",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T10:15:15.803000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "ACH"
-    ]
-  },
-  {
-    "id": "617fd0f040e2a367bc76d1408ad593418a34a15e",
-    "title": "BOXABL (NASDAQ: BXBL) Announces Launch of Tokenized Shares on Solana Blockchain",
-    "link": "https://www.newsdirect.com/newsroom/boxabl-nasdaq-bxbl-announces-launch-of-tokenized-shares-on-solana-blockchain",
-    "score": 70,
-    "snippet": "BOXABL (NASDAQ: BXBL) Announces Launch of Tokenized Shares on Solana Blockchain",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Tokenized funds & RWA",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:news direct",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-09T17:44:13.200000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "SOL"
-    ]
-  },
-  {
-    "id": "f7d0227dafee0b86cda64acbac8255d1f27abe81",
-    "title": "LATEST: @Starknet publishes its Layer 1 blockchain code on GitHub, with a public testnet launching in 40 days and mainnet targeted for Q1 2027. STRK rises 7.8% on the news, adding to ~50% gains since December 3.",
-    "link": "https://x.com/CoinDesk/status/2130690288909799922#",
-    "score": 70,
-    "snippet": "LATEST: @Starknet publishes its Layer 1 blockchain code on GitHub, with a public testnet launching in 40 days and mainnet targeted for Q1 2027. STRK rises 7.8% on the news, adding to ~50% gains since December 3.",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:coindesk",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T15:45:26.227000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launching')",
-    "matched": "launching",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "STRK"
-    ]
-  },
-  {
-    "id": "835b07718ff72604cbb10bcbc0d4c92ab456f7fd",
-    "title": "frxUSD is expanding across @GIWA_by_Upbit 🇰🇷 Excited to partner with @GAMA_GIWA to bring frxUSD as a base dollar trading pair for tokens launched on its platform. Starting on GIWA testnet, we're bringing dollar liquidity",
-    "link": "https://x.com/fraxfinance/status/2130682761417769200#",
-    "score": 70,
-    "snippet": "frxUSD is expanding across @GIWA_by_Upbit 🇰🇷 Excited to partner with @GAMA_GIWA to bring frxUSD as a base dollar trading pair for tokens launched on its platform. Starting on GIWA testnet, we're bringing dollar liquidity to the next generation of onchain projects.",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:fraxfinance",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T15:15:31.612000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launched')",
-    "matched": "launched",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "FRAX",
-      "IQ",
-      "ETH",
-      "SOL"
-    ]
-  },
-  {
-    "id": "b93dec32c7f33eff0f88fc82222e6098625894cb",
-    "title": "THE BLOCK: Binance said it has committed an initial $10 million to a new Post-Quantum Support Program to fund cryptography research, open-source development and migration efforts across the blockchain industry, with furt",
-    "link": "https://x.com/TheBlockCo/status/2130667597414994244#",
-    "score": 65,
-    "snippet": "THE BLOCK: Binance said it has committed an initial $10 million to a new Post-Quantum Support Program to fund cryptography research, open-source development and migration efforts across the blockchain industry, with further funding to be assessed based on progress. Contributors to Bitcoin Core, Ethe",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
+    "financial": 30,
     "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
+    "feed_name": "tree:x:wublockchain",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T14:15:16.208000+00:00",
+    "published_at": "2026-12-10T06:35:13.778000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "ETH",
-      "BTC",
-      "BNB"
+      "BTC"
     ]
   },
   {
@@ -246,11 +34,8 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMzlYNVdMMzJucncwZENtT3l3UjdOTllTcGtKRk1uZnc2VzZUSkRURE9MR0VqLV94Mkdzd280WFdiRkpMdlhjaXVsdDdtQzdtcGNFNk9fd2FvTW1KclVIVm5iSEs3dkQ4dHJFSm9ZeXE3YU1kaFphM3FOMVNScVVEQlJSeklqa0lMSE5IT1pzdnFBLU1HcWpMTmRkYTdXcGg2b0FfOA?oc=5",
     "score": 64,
     "snippet": "Ethena secures strategic investment from Tether, to launch USDT lending business 디지털투데이",
-    "regions": [
-      "US",
-      "EU"
-    ],
-    "primary_region": "US",
+    "regions": [],
+    "primary_region": null,
     "category": "fundraising",
     "source_tier": "C",
     "consensus": 1,
@@ -266,16 +51,16 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "rss",
     "coins": []
   },
   {
-    "id": "aab2375c6fd47e1bb2db8eb1efd6a0019388d352",
-    "title": "It's time to IGNITE the next generation of builders! 🔥 SKALE, 0x Labs, and @ston_fi are joining forces to launch IGNITE, a six-week, accelerator offering Programmable Privacy, gas-free credits, engineering support, and e",
-    "link": "https://x.com/SkaleNetwork/status/2130708114198647214#",
-    "score": 60,
-    "snippet": "It's time to IGNITE the next generation of builders! 🔥 SKALE, 0x Labs, and @ston_fi are joining forces to launch IGNITE, a six-week, accelerator offering Programmable Privacy, gas-free credits, engineering support, and expert mentorship. Sign up today ⏬",
+    "id": "617fd0f040e2a367bc76d1408ad593418a34a15e",
+    "title": "BOXABL (NASDAQ: BXBL) Announces Launch of Tokenized Shares on Solana Blockchain",
+    "link": "https://www.newsdirect.com/newsroom/boxabl-nasdaq-bxbl-announces-launch-of-tokenized-shares-on-solana-blockchain",
+    "score": 64,
+    "snippet": "BOXABL (NASDAQ: BXBL) Announces Launch of Tokenized Shares on Solana Blockchain",
     "regions": [],
     "primary_region": null,
     "category": "product",
@@ -283,49 +68,181 @@
     "consensus": 1,
     "financial": 0,
     "matched_topics": [
+      "Tokenized funds & RWA",
       "Crypto-native fintech launches"
     ],
-    "feed_name": "tree:x:skalenetwork",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T16:56:16.166000+00:00",
+    "feed_name": "tree:news direct",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-09T17:44:13.200000+00:00",
     "verdict": "keep",
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "SKL",
-      "ZRX"
+      "SOL"
     ]
   },
   {
-    "id": "22b5c3175e6324b44c7aac83b371ffb4bc123c6a",
-    "title": "LATEST: The Bank of Japan begins exploring tokenization of current account deposits, with a proof-of-concept involving 41 domestic banks launching in January 2027. Japan's ruling party is also pushing for a tokenized gov",
-    "link": "https://x.com/CoinDesk/status/2130667115288088576#",
+    "id": "124d012c40ce44e53b8c82ccea80e5c90cca552a",
+    "title": "From service revenue to on-chain records, every stage has a role in #WINkLink’s $WIN Buyback & Burn program. 1️⃣ Revenue provides the funding. 2️⃣ Buybacks acquire WIN. 3️⃣ Token consolidation prepares the repurchased to",
+    "link": "https://x.com/WinkLink_Oracle/status/2130928753710858583#",
     "score": 60,
-    "snippet": "LATEST: The Bank of Japan begins exploring tokenization of current account deposits, with a proof-of-concept involving 41 domestic banks launching in January 2027. Japan's ruling party is also pushing for a tokenized government bonds and stocks roadmap by summer 2027.",
-    "regions": [
-      "APAC"
-    ],
-    "primary_region": "APAC",
-    "category": "regulation",
+    "snippet": "From service revenue to on-chain records, every stage has a role in #WINkLink’s $WIN Buyback & Burn program. 1️⃣ Revenue provides the funding. 2️⃣ Buybacks acquire WIN. 3️⃣ Token consolidation prepares the repurchased tokens for burning. 4️⃣ The burn permanently removes them from circulation. 5️⃣ Pu",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
-    "matched_topics": [
-      "Tokenized funds & RWA",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:coindesk",
+    "matched_topics": [],
+    "feed_name": "tree:x:winklink_oracle",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T14:13:21.248000+00:00",
+    "published_at": "2026-12-10T07:33:00.617000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "WIN"
+    ]
+  },
+  {
+    "id": "463cb05123b99bfcbbd2b7d99e8f33c279cdb5fe",
+    "title": "Binance rushes to plug IT gaps following $6 billion hack",
+    "link": "https://www.semafor.com/article/12/09/2026/binance-rushes-to-plug-it-gaps-following-6-billion-hack",
+    "score": 60,
+    "snippet": "Binance rushes to plug IT gaps following $6 billion hack",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:semafor",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-10T05:26:46.085000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "BNB"
+    ]
+  },
+  {
+    "id": "52211aa874adb559ec42a8e7b562d1a7eb3631ca",
+    "title": "Tether Says Excess Reserves Fall to Just Over $6 Billion After Crypto Market Rout Tether, issuer of the world's largest stablecoin USDT, said its excess reserves have declined to more than $6 billion from approximately $",
+    "link": "https://x.com/WuBlockchain/status/2130896687912927642#",
+    "score": 60,
+    "snippet": "Tether Says Excess Reserves Fall to Just Over $6 Billion After Crypto Market Rout Tether, issuer of the world's largest stablecoin USDT, said its excess reserves have declined to more than $6 billion from approximately $8 billion at the end of September following the recent crypto market selloff. It",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "tree:x:wublockchain",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-10T05:25:35.587000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "BTC",
+      "FLOW"
+    ]
+  },
+  {
+    "id": "8956eb0bf9a8849b6b34e86d9ab0ef94a181f71b",
+    "title": "Post-quantum signatures for Aptos accounts are now live on testnet. Under AIP-137, accounts there can opt in to SLH-DSA, a NIST-standardized hash-based signature scheme, with no new address and no moved funds. A governan",
+    "link": "https://x.com/Aptos/status/2130844967413444708#",
+    "score": 60,
+    "snippet": "Post-quantum signatures for Aptos accounts are now live on testnet. Under AIP-137, accounts there can opt in to SLH-DSA, a NIST-standardized hash-based signature scheme, with no new address and no moved funds. A governance vote to enable it on mainnet is coming soon.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [],
+    "feed_name": "tree:x:aptos",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-10T02:00:04.519000+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('launching')",
-    "matched": "launching",
-    "fulltext": true,
+    "reason": "concrete market event ('now live')",
+    "matched": "now live",
+    "fulltext": false,
     "origin": "tree",
+    "coins": [
+      "APT"
+    ]
+  },
+  {
+    "id": "5f6f3a1e65bc5fab31e78dd140bb9dc4545b685b",
+    "title": "AIP-137 is now running on @Aptos testnet. Accounts there can opt in to SLH-DSA (NIST FIPS 205), a hash-based post-quantum signature scheme, without changing their address or moving assets. Mainnet activation goes to an o",
+    "link": "https://x.com/AptosLabs/status/2130844966234771515#",
+    "score": 60,
+    "snippet": "AIP-137 is now running on @Aptos testnet. Accounts there can opt in to SLH-DSA (NIST FIPS 205), a hash-based post-quantum signature scheme, without changing their address or moving assets. Mainnet activation goes to an onchain governance vote next.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [],
+    "feed_name": "tree:x:aptoslabs",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-10T02:00:04.135000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "APT"
+    ]
+  },
+  {
+    "id": "2268fde6fe4424bdaeee0a742911e060ff87ebb0",
+    "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+    "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+    "score": 59,
+    "snippet": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "product",
+    "source_tier": "B",
+    "consensus": 3,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "decrypt",
+    "source": "Google News RSS",
+    "published_at": "2026-12-09T19:46:03+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "rss+tree",
     "coins": []
   },
   {
@@ -351,148 +268,120 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "rss",
     "coins": []
   },
   {
-    "id": "0b45dfe7ff19a7c1deb54f1e8b4446452f0ed7c4",
-    "title": "THE BLOCK: Binance patched a security vulnerability that allowed unauthorized third parties to access real-time information on users' trades, positions, deposits, and withdrawals. Researchers at the Global Cybersecurity",
-    "link": "https://x.com/TheBlockCo/status/2130704482271207513#",
-    "score": 55,
-    "snippet": "THE BLOCK: Binance patched a security vulnerability that allowed unauthorized third parties to access real-time information on users' trades, positions, deposits, and withdrawals. Researchers at the Global Cybersecurity Alliance accessed more than 63,000 private notifications in just 200 seconds wit",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T16:41:50.311000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB"
-    ]
-  },
-  {
-    "id": "358391415127da0cc7f8407a7445afed675be1d2",
-    "title": "Circle's USDC Can Settle Tokenized UK Securities in Bank of England Sandbox - KuCoin",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnhUNkZKbFpUYVhsUkMyYXN3eG82MGp3NU5PWDY3OHJqbEc4M2RxTDhzamN1R1FVU0hGOFlhY0d3cTkxQ21GLVJfd2JTR09JV0JsWFdlLUwtYUYyTWRfazhpQklPNEVSQUF0bnlGNUJpQ3dna0ltSEJFZW5OazdtQ3pxMDNxQWdaN1VwcFowQ3o1UXFRcEpvc0V1N09nRkhaQ3E1NVVGQ1lJYzlUTlE?oc=5",
-    "score": 54,
-    "snippet": "Circle's USDC Can Settle Tokenized UK Securities in Bank of England Sandbox KuCoin",
+    "id": "e173ef7046c5de31415a07d35e3ed7544823833e",
+    "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+    "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+    "score": 59,
+    "snippet": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
     "regions": [
-      "US",
-      "EU"
+      "US"
     ],
     "primary_region": "US",
-    "category": "regulation",
+    "category": "other",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Tokenized funds & RWA"
-    ],
-    "feed_name": "stablecoin_adoption",
-    "source": "Google News RSS",
-    "published_at": "2026-12-09T02:05:22+00:00",
+    "matched_topics": [],
+    "feed_name": "tree:decrypt",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-09T19:10:13.428000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
-    "origin": "rss",
-    "coins": []
-  },
-  {
-    "id": "cb3b65c64d07e0c1399522184fa0f5fc029ff4b5",
-    "title": "BARKING NEWS: Bitcoin reclaimed $50,500. $195 BILLION in market cap recovered from the weekend low below $41K. we're so back 🐕",
-    "link": "https://x.com/Shibtoken/status/2130693966656065751#",
-    "score": 50,
-    "snippet": "BARKING NEWS: Bitcoin reclaimed $50,500. $195 BILLION in market cap recovered from the weekend low below $41K. we're so back 🐕",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:x:shibtoken",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T16:00:03.007000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('back')",
-    "matched": "back",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "SHIB",
       "BTC"
     ]
   },
   {
-    "id": "be0c2c7d4d827d6066e617b6c164f9f75b890815",
-    "title": "If account credentials are compromised, trading access can be misused even without withdrawal permissions. To reduce the risk of unauthorized trades and withdrawals, Aster has introduced Symbol Whitelist and expanded MFA",
-    "link": "https://x.com/Aster_DEX/status/2130679113220550840#",
+    "id": "fca362aa5197c4848503d3a7c109ad8698c6e40d",
+    "title": "Coinbase moves 100 million USDC from institutional wallet to main exchange - Cryptonews.net",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tMmFZWldvMDAyMUFGcWh6VnYwZ1ROeXc2SjVHZFQ4TG1XQktZRTdhUDdxZm1rOG45cTE5Q1JTMnE0a1ptdFFFOFJFVmFhZFd3c3g4QW1OWQ?oc=5",
+    "score": 54,
+    "snippet": "Coinbase moves 100 million USDC from institutional wallet to main exchange Cryptonews.net",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 30,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "crypto_native_fintech_launches",
+    "source": "Google News RSS",
+    "published_at": "2026-12-09T18:39:35+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "rss",
+    "coins": []
+  },
+  {
+    "id": "324cddbd4edd00d9134c9c7cb8f1055dbd4b0ff4",
+    "title": "PGNGI+ by @AssetoFinance is now live on Pendle, bringing onchain exposure to the next generation infrastructure evergreen strategy managed by @partnersgroup, one of the largest firms in the global private markets industr",
+    "link": "https://x.com/pendle_fi/status/2130906373752074490#",
     "score": 50,
-    "snippet": "If account credentials are compromised, trading access can be misused even without withdrawal permissions. To reduce the risk of unauthorized trades and withdrawals, Aster has introduced Symbol Whitelist and expanded MFA to all users. 1. Symbol Whitelist Symbol Whitelist is an account-level trading ",
+    "snippet": "PGNGI+ by @AssetoFinance is now live on Pendle, bringing onchain exposure to the next generation infrastructure evergreen strategy managed by @partnersgroup, one of the largest firms in the global private markets industry, with USD 186 billion in assets under management. Migrate from NGI+ (10 Dec 20",
     "regions": [],
     "primary_region": null,
     "category": "product",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:aster_dex",
+    "financial": 40,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:pendle_fi",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T15:01:01.658000+00:00",
+    "published_at": "2026-12-10T06:04:05.099000+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('introduced')",
-    "matched": "introduced",
-    "fulltext": true,
+    "reason": "concrete market event ('partners')",
+    "matched": "partners",
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "ASTER",
-      "ALL",
-      "T"
+      "PENDLE"
     ]
   },
   {
-    "id": "95877357f46a4f156cbb76e8c78e9c840e152b32",
-    "title": "THE BLOCK: Bitcoin likely hit its cycle low in last week's selloff, K33 said, as the cryptocurrency rebounded toward $50,000 ahead of today's Fed decision. However, Glassnode warned leverage had yet to clear, with bitcoi",
-    "link": "https://x.com/TheBlockCo/status/2130654990293225730#",
-    "score": 50,
-    "snippet": "THE BLOCK: Bitcoin likely hit its cycle low in last week's selloff, K33 said, as the cryptocurrency rebounded toward $50,000 ahead of today's Fed decision. However, Glassnode warned leverage had yet to clear, with bitcoin futures open interest rising after the crash. $BTC",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
+    "id": "10596c8268d0927d8246b626acc5f46dd029da61",
+    "title": "Broadridge pilots stock tokenization for employee shareholders",
+    "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "score": 39,
+    "snippet": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "B",
+    "consensus": 2,
     "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T13:25:10.870000+00:00",
-    "verdict": "keep",
-    "axis": "regulatory_action",
-    "reason": "concrete regulatory action ('clear')",
-    "matched": "clear",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BTC"
-    ]
+    "matched_topics": [
+      "Tokenized funds & RWA",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "cointelegraph",
+    "source": "Google News RSS",
+    "published_at": "2026-12-09T23:10:25+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "rss+tree",
+    "coins": []
   },
   {
     "id": "9cdc7172f1d1f5c91dc8147a91f538674a52fd69",
@@ -518,7 +407,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "rss",
     "coins": []
   }
