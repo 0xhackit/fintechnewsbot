@@ -1,40 +1,10 @@
 [
   {
-    "id": "1a565478c5fa1bbc85e656ae15915bcad756d90a",
-    "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
-    "link": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
-    "score": 84,
-    "snippet": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "regulation",
-    "source_tier": "B",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "tree:coindesk",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-09T17:04:09.412000+00:00",
-    "verdict": "kill",
-    "axis": "policy",
-    "reason": "policy/rule-making, not a concrete action ('rules')",
-    "matched": "rules",
-    "fulltext": false,
-    "origin": "tree",
-    "coins": [
-      "GENIUS"
-    ]
-  },
-  {
-    "id": "0c2e94989aa2040c4c01a503401e829446a5ee2f",
-    "title": "The SEC just proposed a full framework for how broker-dealers handle tokenized securities and crypto assets. Defined capital tiers, modernized custody and an introducing-broker exemption mean broker-dealers like Kimber D",
-    "link": "https://x.com/plumenetwork/status/2130727637928833048#",
-    "score": 59,
-    "snippet": "The SEC just proposed a full framework for how broker-dealers handle tokenized securities and crypto assets. Defined capital tiers, modernized custody and an introducing-broker exemption mean broker-dealers like Kimber Digital Securities can bring tokenized securities to customers with clarity. The ",
+    "id": "b01abf69cf0db8532dade7984b0007f5a56a3671",
+    "title": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open t",
+    "link": "https://truthsocial.com/@realDonaldTrump/117763600257404139",
+    "score": 90,
+    "snippet": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and imm",
     "regions": [
       "US"
     ],
@@ -42,21 +12,47 @@
     "category": "regulation",
     "source_tier": "C",
     "consensus": 1,
+    "financial": 50,
+    "matched_topics": [],
+    "feed_name": "tree:x:realdonaldtrump",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-10T19:12:17.114000+00:00",
+    "verdict": "kill",
+    "axis": "policy",
+    "reason": "policy/rule-making, not a concrete action ('policy')",
+    "matched": "policy",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "TRUMP"
+    ]
+  },
+  {
+    "id": "c7d3ebc956459d20f78ffbbf8cae0a8435a79ad7",
+    "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+    "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+    "score": 74,
+    "snippet": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot.",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "regulation",
+    "source_tier": "B",
+    "consensus": 2,
     "financial": 0,
     "matched_topics": [
       "Tokenized funds & RWA"
     ],
-    "feed_name": "tree:x:plumenetwork",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-09T18:13:50.916000+00:00",
+    "feed_name": "decrypt",
+    "source": "Google News RSS",
+    "published_at": "2026-12-10T14:11:40+00:00",
     "verdict": "kill",
     "axis": "policy",
-    "reason": "policy/rule-making, not a concrete action ('framework')",
-    "matched": "framework",
+    "reason": "policy/rule-making, not a concrete action ('guidance')",
+    "matched": "guidance",
     "fulltext": false,
-    "origin": "tree",
-    "coins": [
-      "PLUME"
-    ]
+    "origin": "rss+tree",
+    "coins": []
   }
 ]
