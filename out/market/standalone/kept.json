@@ -1,10 +1,10 @@
 [
   {
-    "id": "dd4981343d5c990c8b55a414c45b02b4aaa6224e",
-    "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-    "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "score": 35,
-    "snippet": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
+    "id": "554a2e8ea55abc6a26902f7b1083b9349465ae80",
+    "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+    "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+    "score": 59,
+    "snippet": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
     "regions": [
       "US"
     ],
@@ -13,16 +13,73 @@
     "source_tier": "B",
     "consensus": 1,
     "financial": 0,
+    "matched_topics": [],
+    "feed_name": "tree:the block",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-11T17:51:26.592000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('acquisition')",
+    "matched": "acquisition",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BTC"
+    ]
+  },
+  {
+    "id": "dac9e34d1a0abd4fd4b9803864faf73b8e0793b1",
+    "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+    "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "score": 44,
+    "snippet": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+    "regions": [
+      "US",
+      "LatAm"
+    ],
+    "primary_region": "LatAm",
+    "category": "product",
+    "source_tier": "B",
+    "consensus": 1,
+    "financial": 0,
     "matched_topics": [
+      "Stablecoin adoption",
       "Crypto-native fintech launches"
     ],
     "feed_name": "cointelegraph",
     "source": "Google News RSS",
-    "published_at": "2026-12-11T13:15:00+00:00",
+    "published_at": "2026-12-11T21:32:38+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
+    "reason": "concrete market event ('acquisition')",
+    "matched": "acquisition",
+    "fulltext": true,
+    "origin": "rss",
+    "coins": []
+  },
+  {
+    "id": "87c9adf8b6c55a5d7068cce86e9f8dcc37d3ade2",
+    "title": "Reap and Mosta to lunch stabelcoin business cards in 160 countries",
+    "link": "https://www.finextra.com/pressarticle/111949/reap-and-mosta-to-lunch-stabelcoin-business-cards-in-160-countries?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "score": 39,
+    "snippet": "Mosta, the AI-native business banking platform for global companies and AI agents, today announced a strategic partnership with Reap, a global financial technology company building stablecoin-enabled infrastructure, to expand Mosta’s business card offering.",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "B",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "finextra",
+    "source": "Google News RSS",
+    "published_at": "2026-12-11T15:25:00+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('partners')",
+    "matched": "partners",
     "fulltext": true,
     "origin": "rss",
     "coins": []
