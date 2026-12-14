@@ -1,37 +1,9 @@
 [
   {
-    "id": "3633b62c805251b88c10b39cd28b87b2cedab777",
-    "title": "Perpetual futures were proposed in 1993 and stayed offshore for years, until the CFTC approved the first US-regulated perps this year. @krakenfx and @ICE_Markets are now planning US markets built on @HyperliquidX's infra",
-    "link": "https://x.com/Grayscale/status/2131766357788336395#",
-    "score": 84,
-    "snippet": "Perpetual futures were proposed in 1993 and stayed offshore for years, until the CFTC approved the first US-regulated perps this year. @krakenfx and @ICE_Markets are now planning US markets built on @HyperliquidX's infrastructure. $HYPG, the Grayscale Hyperliquid Staking ETF, is now available for in",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:grayscale",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-12T15:01:21.030000+00:00",
-    "verdict": "keep",
-    "axis": "regulatory_action",
-    "reason": "concrete regulatory action ('approved')",
-    "matched": "approved",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "HYPE"
-    ]
-  },
-  {
     "id": "99bd24146e2249e8fc47dab1db8c853e254a4286",
     "title": "Kremlin-backed fintech laundered $10bn using Tether",
     "link": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-    "score": 75,
+    "score": 69,
     "snippet": "Moscow’s A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
     "regions": [],
     "primary_region": null,
@@ -52,35 +24,6 @@
     "fulltext": true,
     "origin": "rss",
     "coins": []
-  },
-  {
-    "id": "fa5b89a1668d342bd1c5f53402e3b153d4699782",
-    "title": "THE BLOCK: Spot bitcoin ETFs recorded $570.9 million in net inflows last week, snapping a six-week outflow streak despite $238.2 million in outflows on Thursday and Friday. Fidelity's FBTC led with about $606 million. Sp",
-    "link": "https://x.com/TheBlockCo/status/2131827108662137286#",
-    "score": 64,
-    "snippet": "THE BLOCK: Spot bitcoin ETFs recorded $570.9 million in net inflows last week, snapping a six-week outflow streak despite $238.2 million in outflows on Thursday and Friday. Fidelity's FBTC led with about $606 million. Spot ether ETFs shed $21.8 million, marking a record 11th consecutive week of net ",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 30,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-12T19:02:45.354000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BTC",
-      "ETH"
-    ]
   },
   {
     "id": "2a6b54698a8edd3ee5222abbab4f8ec85ce284c0",
@@ -111,39 +54,97 @@
     ]
   },
   {
-    "id": "0db1ba433b3c3018d86d4a1f0896ce3470495536",
-    "title": "Zcash (ZEC) Rolls Out Network Upgrade 8 on Testnet with Post- Quantum Cryptography and Sapling Restrictions",
-    "link": "https://www.crowdfundinsider.com/2026/12/329294-zcash-zec-rolls-out-network-upgrade-8-on-testnet-with-post-quantum-cryptography-and-sapling-restrictions",
-    "score": 54,
-    "snippet": "Zcash (ZEC) Rolls Out Network Upgrade 8 on Testnet with Post- Quantum Cryptography and Sapling Restrictions",
+    "id": "5401faab0a9e37981bf22140cce9d072502c156c",
+    "title": "ETH: false solvency halt cleared What happened * During the churn, the new vault 7jpr7d7v got its USDT in parts. Nodes saw a short balance and set an ETH solvency halt. The vault was not short. * The halt paused ETH obse",
+    "link": "https://discord.com/channels/838986635756044328/839001804812451873/1581769072339714063",
+    "score": 55,
+    "snippet": "ETH: false solvency halt cleared What happened * During the churn, the new vault 7jpr7d7v got its USDT in parts. Nodes saw a short balance and set an ETH solvency halt. The vault was not short. * The halt paused ETH observation at block 26623500. Two USDC outbounds paid in blocks 26623501 and 266235",
     "regions": [],
     "primary_region": null,
-    "category": "product",
+    "category": "regulation",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:crowdfundinsider",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-12T17:04:50.763000+00:00",
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "tree:x:thorchain",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-13T20:25:37.437000+00:00",
     "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('rolls out')",
-    "matched": "rolls out",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('halt')",
+    "matched": "halt",
     "fulltext": true,
     "origin": "tree",
     "coins": [
-      "ZEC"
+      "RUNE",
+      "ETH",
+      "USDC"
+    ]
+  },
+  {
+    "id": "5190e2b16dd7588f8532cd03d0572e4370d959a9",
+    "title": "2027 Will Be Unlike Anything We've 'Ever Seen'—Bitcoin Is Suddenly Hurtling Toward A Massive $10.8 Trillion Price 'Game-Changer'",
+    "link": "https://www.forbes.com/sites/digital-assets/2026/12/13/2027-will-be-unlike-anything-weve-ever-seen-bitcoin-is-suddenly-hurtling-toward-a-massive-108-trillion-price-game-changer",
+    "score": 54,
+    "snippet": "2027 Will Be Unlike Anything We've 'Ever Seen'—Bitcoin Is Suddenly Hurtling Toward A Massive $10.8 Trillion Price 'Game-Changer'",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 50,
+    "matched_topics": [],
+    "feed_name": "tree:forbes",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-13T12:18:52.526000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BTC"
+    ]
+  },
+  {
+    "id": "f7e8d24f0e45fed13f2c1e1f2fc34c6cfffea3f8",
+    "title": "BARKING NEWS: Crypto added $196 BILLION in market cap over the past 7 days. The pack smells a Santa rally. 🐕🎄",
+    "link": "https://x.com/Shibtoken/status/2132128626707742958#",
+    "score": 44,
+    "snippet": "BARKING NEWS: Crypto added $196 BILLION in market cap over the past 7 days. The pack smells a Santa rally. 🐕🎄",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:x:shibtoken",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-13T15:00:52.813000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "SHIB"
     ]
   },
   {
     "id": "b1631e5f1b4a97122b77edfeb02a6224718162e2",
     "title": "ZachXBT Accuses Shane Qiu of Manipulating BTW Token and Orchestrating a Pump-and-Dump On-chain investigator ZachXBT accused Shane Qiu of controlling 99% of BTW’s token supply and manipulating its price to reach a $45 bil",
     "link": "https://x.com/WuBlockchain/status/2131983722857795748#",
-    "score": 50,
+    "score": 44,
     "snippet": "ZachXBT Accuses Shane Qiu of Manipulating BTW Token and Orchestrating a Pump-and-Dump On-chain investigator ZachXBT accused Shane Qiu of controlling 99% of BTW’s token supply and manipulating its price to reach a $45 billion fully diluted valuation (FDV) through a pump-and-dump scheme involving plat",
-    "regions": [],
-    "primary_region": null,
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
@@ -162,33 +163,5 @@
       "BTW",
       "BNB"
     ]
-  },
-  {
-    "id": "c9064b7b8d53b449964b2a5aec1dd14dcf37e131",
-    "title": "Are Coinbase's USDC and Ripple's RLUSD Protected Like Bank Deposits? What Happens if Their Reserve Banks Fail? - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUVRKWV9rMVlqUzJvNlM0ZFlFT3VQbTVjWUNDdlNuMkd2SjNneVlNcHV0UTl6VnpMS0FORkhsS0FfLXBIcnVOenE0ODJRTmh5ZW5ObEtBbzRaakVxVzk3NnlicHlrbl9mWS10YjVhWHNpeTdJZjNTRURQSzVzdTFxVjNaNVJ5dzRVYlpPNjZvU3kzeXkxaE9JSWRXeGJaNmtSS2d2dWZCdTdrNVVpRGxtbXEyME50dXlkV0VaTG9XNEp0WDVKQUQ2anRwN3ZqN2JpaTRjVTk3ZmNVa0VDWUduNk1Gemx3ZmVmem5KbmxxVW9nRFhoZmdiSg?oc=5",
-    "score": 44,
-    "snippet": "Are Coinbase's USDC and Ripple's RLUSD Protected Like Bank Deposits? What Happens if Their Reserve Banks Fail? 24/7 Wall St.",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "stablecoin_adoption",
-    "source": "Google News RSS",
-    "published_at": "2026-12-12T19:37:00+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": false,
-    "origin": "rss",
-    "coins": []
   }
 ]
