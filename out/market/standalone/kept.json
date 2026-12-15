@@ -1,18 +1,17 @@
 [
   {
-    "id": "a381daeeab905361b1ee92961f03d07af9eaa3bc",
-    "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-    "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "score": 60,
-    "snippet": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
+    "id": "7d14c91c7d8ed86e921cda19a0504f725b178b71",
+    "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+    "link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "score": 75,
+    "snippet": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
     "regions": [
-      "US",
-      "EU"
+      "US"
     ],
-    "primary_region": "EU",
+    "primary_region": "US",
     "category": "product",
     "source_tier": "B",
-    "consensus": 1,
+    "consensus": 2,
     "financial": 0,
     "matched_topics": [
       "Stablecoin adoption",
@@ -21,40 +20,69 @@
     ],
     "feed_name": "cointelegraph",
     "source": "Google News RSS",
-    "published_at": "2026-12-14T13:00:03+00:00",
+    "published_at": "2026-12-15T11:39:06+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('launches')",
-    "matched": "launches",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
     "fulltext": true,
-    "origin": "rss",
+    "origin": "rss+tree",
     "coins": []
   },
   {
-    "id": "66028528d9dd6a8aa68b2ac9b185bfc889b70b12",
-    "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
-    "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
-    "score": 35,
-    "snippet": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.",
-    "regions": [
-      "APAC"
-    ],
-    "primary_region": "APAC",
+    "id": "94e31fd05375998f9bcbbf381d870db0e8249785",
+    "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+    "score": 60,
+    "snippet": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+    "regions": [],
+    "primary_region": null,
     "category": "product",
     "source_tier": "B",
     "consensus": 1,
     "financial": 0,
     "matched_topics": [
-      "Stablecoin adoption",
       "Crypto-native fintech launches"
     ],
-    "feed_name": "theblock",
-    "source": "Google News RSS",
-    "published_at": "2026-12-14T07:26:27+00:00",
+    "feed_name": "tree:the block",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-15T11:01:09.789000+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('partners')",
-    "matched": "partners",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BNB",
+      "ETH",
+      "ZAMA"
+    ]
+  },
+  {
+    "id": "b4256f89bec13dadac978946e34c99b9a0380e1b",
+    "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+    "link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "score": 50,
+    "snippet": "The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "other",
+    "source_tier": "B",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "cointelegraph",
+    "source": "Google News RSS",
+    "published_at": "2026-12-15T11:30:00+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
     "fulltext": true,
     "origin": "rss",
     "coins": []

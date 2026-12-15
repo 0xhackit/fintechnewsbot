@@ -1,40 +1,43 @@
 [
   {
-    "id": "5fb9ba31e0d5d63ebfb0e7e3fdb877cee4e05ce75aa3452f4ec3832f0eee277b",
+    "id": "1623e12c46a0ff22b1feb9cf806ea004f4bdcaef36253d194282e29d3b5d841a",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
-    "feed_name": "theblock",
-    "title": "Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT",
-    "url": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
-    "canonical_url": "https://theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
-    "snippet": "Tether says it froze more than 3,800 wallets with law enforcement, bringing its total to 10,100+ wallets and $7.2 billion in USDT frozen.",
-    "published_at": "2026-12-14T16:06:08+00:00",
+    "feed_name": "cointelegraph",
+    "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+    "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "canonical_url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt",
+    "snippet": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
+    "published_at": "2026-12-15T11:39:06+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-14T16:25:21.514428+00:00",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
     "matched_keywords": [
-      "USDT",
-      "Tether"
+      "tokenized",
+      "launch",
+      "launched"
     ],
     "matched_topics": [
-      "Stablecoin adoption"
+      "Stablecoin adoption",
+      "Tokenized funds & RWA",
+      "Crypto-native fintech launches"
     ],
     "raw": {
-      "id": "ed07756f-c168-5f0e-9656-b6019d85cf07",
-      "guidislink": false
+      "id": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt",
+      "guidislink": true
     },
     "score": 75,
     "score_breakdown": {
-      "tier1": 0,
-      "tier2": 0,
+      "tier1": 1,
+      "tier2": 1,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
       "freshness": 10,
       "source_penalty": 0,
-      "launch_score": 0,
-      "institution_bonus": 10,
-      "financial_bonus": 40,
-      "regulatory_bonus": 15,
+      "launch_score": 35,
+      "institution_bonus": 30,
+      "financial_bonus": 0,
+      "regulatory_bonus": 0,
       "commentary_penalty": 0,
       "listicle_penalty": 0,
       "generic_penalty": 0,
@@ -48,17 +51,65 @@
     ]
   },
   {
-    "id": "4a0fb1dd1f6d2bf7c4ee4805f693f8c68ff0a468245fa938d1f075f245c386c6",
+    "id": "331c03bd48e01dccb793499b200d3b52ac165eb6167757ea086dff192c354116",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "decrypt",
+    "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+    "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+    "canonical_url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+    "snippet": "Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 compliance deadline.",
+    "published_at": "2026-12-14T22:09:44+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [
+      "stablecoin",
+      "Genius"
+    ],
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "raw": {
+      "id": "https://decrypt.co/?p=385114",
+      "guidislink": false
+    },
+    "score": 74,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 0,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 4,
+      "source_penalty": 0,
+      "launch_score": 0,
+      "institution_bonus": 30,
+      "financial_bonus": 0,
+      "regulatory_bonus": 40,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "5fb9ba31e0d5d63ebfb0e7e3fdb877cee4e05ce75aa3452f4ec3832f0eee277b",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
     "feed_name": "theblock",
-    "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
-    "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-    "canonical_url": "https://theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-    "snippet": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
-    "published_at": "2026-12-13T17:01:42+00:00",
+    "title": "Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT",
+    "url": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
+    "canonical_url": "https://theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
+    "snippet": "Tether says it froze more than 3,800 wallets with law enforcement, bringing its total to 10,100+ wallets and $7.2 billion in USDT frozen.",
+    "published_at": "2026-12-14T16:06:08+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-14T16:25:21.514428+00:00",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
     "matched_keywords": [
       "USDT",
       "Tether"
@@ -67,7 +118,7 @@
       "Stablecoin adoption"
     ],
     "raw": {
-      "id": "c3ff6d5b-a049-5c5b-819f-b1cbb05d9d1a",
+      "id": "ed07756f-c168-5f0e-9656-b6019d85cf07",
       "guidislink": false
     },
     "score": 69,
@@ -96,6 +147,53 @@
     ]
   },
   {
+    "id": "8d71cc6c4a4e514746838ee192436d6c8f179c7b947afc19ee54d2a1ffa1f647",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "stablecoin_adoption",
+    "title": "Circle applies for a crypto service license from the Central Bank of Brazil, aiming to capture the largest crypto market in Latin America. - Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11NXI1N05CbXFTNU5iMFZGekp0dDV6Vk5UWTE5d2ZJUnFtZjh4cFFrNldacTAwc2lCSmdwQ0ttZ1l2QkhvQWRpb1lUU1ZzcUlxS1dmTUVscmw1YThfRE5lblFxSHhEYnNOM2l2UEZOTjcydjNfV0J4SEZxLTZEdw?oc=5",
+    "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11NXI1N05CbXFTNU5iMFZGekp0dDV6Vk5UWTE5d2ZJUnFtZjh4cFFrNldacTAwc2lCSmdwQ0ttZ1l2QkhvQWRpb1lUU1ZzcUlxS1dmTUVscmw1YThfRE5lblFxSHhEYnNOM2l2UEZOTjcydjNfV0J4SEZxLTZEdw?oc=5",
+    "snippet": "Circle applies for a crypto service license from the Central Bank of Brazil, aiming to capture the largest crypto market in Latin America. Moomoo",
+    "published_at": "2026-12-15T06:30:00+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [
+      "Circle"
+    ],
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "raw": {
+      "id": "CBMifkFVX3lxTE11NXI1N05CbXFTNU5iMFZGekp0dDV6Vk5UWTE5d2ZJUnFtZjh4cFFrNldacTAwc2lCSmdwQ0ttZ1l2QkhvQWRpb1lUU1ZzcUlxS1dmTUVscmw1YThfRE5lblFxSHhEYnNOM2l2UEZOTjcydjNfV0J4SEZxLTZEdw",
+      "guidislink": false
+    },
+    "score": 54,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 1,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 4,
+      "source_penalty": 0,
+      "launch_score": 10,
+      "institution_bonus": 40,
+      "financial_bonus": 0,
+      "regulatory_bonus": 0,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
     "id": "b62acff2d87300d35a0c8ebdccce9143b8eba3b2bfd27ca7c985dac10c46b16d",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
@@ -106,7 +204,7 @@
     "snippet": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
     "published_at": "2026-12-14T13:00:03+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-14T16:25:21.514428+00:00",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
     "matched_keywords": [
       "tokenization",
       "launches"
@@ -120,17 +218,112 @@
       "id": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
       "guidislink": true
     },
-    "score": 60,
+    "score": 54,
     "score_breakdown": {
       "tier1": 1,
       "tier2": 1,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
-      "freshness": 10,
+      "freshness": 4,
       "source_penalty": 0,
       "launch_score": 35,
       "institution_bonus": 0,
+      "financial_bonus": 0,
+      "regulatory_bonus": 15,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "133e4b5a4d5973e8cc2b702cb3e99957ddcc95f19af9692d6d717e068b277fc5",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "cointelegraph",
+    "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+    "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "canonical_url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts",
+    "snippet": "The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
+    "published_at": "2026-12-15T11:30:00+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [
+      "launch"
+    ],
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "raw": {
+      "id": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts",
+      "guidislink": true
+    },
+    "score": 50,
+    "score_breakdown": {
+      "tier1": 1,
+      "tier2": 0,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 10,
+      "source_penalty": 0,
+      "launch_score": 25,
+      "institution_bonus": 0,
+      "financial_bonus": 0,
+      "regulatory_bonus": 15,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "55067f279ca8133c4f9e472fd0baec02e63e3afb9af3df4fb908572b298a817c",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "cointelegraph",
+    "title": "US regulator kicks off stablecoin licensing under new federal rules",
+    "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "canonical_url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules",
+    "snippet": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
+    "published_at": "2026-12-14T21:51:41+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [
+      "stablecoin",
+      "Genius"
+    ],
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "raw": {
+      "id": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules",
+      "guidislink": true
+    },
+    "score": 49,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 0,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 4,
+      "source_penalty": 0,
+      "launch_score": 0,
+      "institution_bonus": 30,
       "financial_bonus": 0,
       "regulatory_bonus": 15,
       "commentary_penalty": 0,
@@ -156,7 +349,7 @@
     "snippet": "Kraken has launched Onchain Borrow, a product that lets users borrow USDC against their bitcoin without having to sell it.",
     "published_at": "2026-12-14T15:16:32+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-14T16:25:21.514428+00:00",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
     "matched_keywords": [
       "USDC",
       "launches",
@@ -170,14 +363,14 @@
       "id": "1d21e112-1c3c-5f92-92b3-b8e0d34524f0",
       "guidislink": false
     },
-    "score": 55,
+    "score": 49,
     "score_breakdown": {
       "tier1": 1,
       "tier2": 0,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
-      "freshness": 10,
+      "freshness": 4,
       "source_penalty": 0,
       "launch_score": 25,
       "institution_bonus": 20,
@@ -196,81 +389,30 @@
     ]
   },
   {
-    "id": "50b19be2645e35f0d65988a9387654f1237111ca368d5d4750714664f276cd52",
+    "id": "85110bb58c62c7d278f4ca4ca8562d331b0a8639f4f5c319833905e4c68becbb",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
-    "feed_name": "stablecoin_adoption",
-    "title": "PawPayments Launches Global Hybrid Payment Gateway Enabling Instant Stablecoin Settlement for Cards - HackerNoon",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1MwQzB3eng3eXpvN2hDMlctQXIwQzdjT3Nfcy1ZaGZnVUpJUGJOdEFQcm16YWdzQ0dkVnhPLURZa3BWVXB1cmstM3kyVG1XT04xUGdOTDVPNjAybnlOX1RCakQ2bENzUTh3Vjl3eDI0VlM2NldEYUZhcVNCOUNGQUZwV3Qxa3pjSWZydzdOZFd2ekM5UU5aRHFJRURXTHBWRm4yQTdRckgtbGxrTzJwRE05SmdWd3dHdTBTeFNIUQ?oc=5",
-    "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1MwQzB3eng3eXpvN2hDMlctQXIwQzdjT3Nfcy1ZaGZnVUpJUGJOdEFQcm16YWdzQ0dkVnhPLURZa3BWVXB1cmstM3kyVG1XT04xUGdOTDVPNjAybnlOX1RCakQ2bENzUTh3Vjl3eDI0VlM2NldEYUZhcVNCOUNGQUZwV3Qxa3pjSWZydzdOZFd2ekM5UU5aRHFJRURXTHBWRm4yQTdRckgtbGxrTzJwRE05SmdWd3dHdTBTeFNIUQ?oc=5",
-    "snippet": "PawPayments Launches Global Hybrid Payment Gateway Enabling Instant Stablecoin Settlement for Cards HackerNoon",
-    "published_at": "2026-12-14T14:52:23+00:00",
+    "feed_name": "ledger_insights",
+    "title": "SBI confirms collaboration with Korea’s Kbank for stablecoin cross border payments",
+    "url": "https://www.ledgerinsights.com/sbi-confirms-collaboration-with-koreas-kbank-for-stablecoin-cross-border-payments/",
+    "canonical_url": "https://ledgerinsights.com/sbi-confirms-collaboration-with-koreas-kbank-for-stablecoin-cross-border-payments/",
+    "snippet": "Japan’s SBI Holdings agreed to collaborate with Korean online bank Kbank for cross border payments using stablecoins. Stablecoin legislation has not yet been passed in Korea, but the Financial Services Commission (FSC) published proposals in November and Kbank is reportedly eyeing a domestic launch ",
+    "published_at": "2026-12-14T19:45:00+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-14T16:25:21.514428+00:00",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
     "matched_keywords": [
       "stablecoin",
-      "settlement",
-      "launches"
+      "launch"
     ],
     "matched_topics": [
       "Stablecoin adoption",
       "Crypto-native fintech launches"
     ],
     "raw": {
-      "id": "CBMivwFBVV95cUxQZ1MwQzB3eng3eXpvN2hDMlctQXIwQzdjT3Nfcy1ZaGZnVUpJUGJOdEFQcm16YWdzQ0dkVnhPLURZa3BWVXB1cmstM3kyVG1XT04xUGdOTDVPNjAybnlOX1RCakQ2bENzUTh3Vjl3eDI0VlM2NldEYUZhcVNCOUNGQUZwV3Qxa3pjSWZydzdOZFd2ekM5UU5aRHFJRURXTHBWRm4yQTdRckgtbGxrTzJwRE05SmdWd3dHdTBTeFNIUQ",
+      "id": "https://www.ledgerinsights.com/?p=44972",
       "guidislink": false
     },
-    "score": 55,
-    "score_breakdown": {
-      "tier1": 1,
-      "tier2": 2,
-      "commentary": 0,
-      "listicle": 0,
-      "generic": 0,
-      "freshness": 10,
-      "source_penalty": 0,
-      "launch_score": 45,
-      "institution_bonus": 0,
-      "financial_bonus": 0,
-      "regulatory_bonus": 0,
-      "commentary_penalty": 0,
-      "listicle_penalty": 0,
-      "generic_penalty": 0,
-      "consensus_boost": 0,
-      "cluster_size": 1
-    },
-    "consensus_boost": 0,
-    "cluster_size": 1,
-    "cluster_sources": [
-      "Google News RSS"
-    ]
-  },
-  {
-    "id": "1894b79874f19c1a403550fcb3b55daaf28c4e2dac02efe1874113c62a363de1",
-    "source": "Google News RSS",
-    "source_type": "google_news_rss",
-    "feed_name": "theblock",
-    "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
-    "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
-    "canonical_url": "https://theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
-    "snippet": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.",
-    "published_at": "2026-12-14T07:26:27+00:00",
-    "published_at_confidence": "high",
-    "fetched_at": "2026-12-14T16:25:21.514428+00:00",
-    "matched_keywords": [
-      "stablecoin",
-      "remittance",
-      "partners"
-    ],
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "raw": {
-      "id": "8843374d-4ccf-519c-9f9d-afe114809505",
-      "guidislink": false
-    },
-    "score": 35,
+    "score": 44,
     "score_breakdown": {
       "tier1": 1,
       "tier2": 0,
@@ -282,6 +424,54 @@
       "launch_score": 25,
       "institution_bonus": 0,
       "financial_bonus": 0,
+      "regulatory_bonus": 15,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "9f8645ac00b78d0c8a3afebaf3dbef51fa0f8113d26206f232814a36946a8d9a",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "theblock",
+    "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
+    "url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+    "canonical_url": "https://theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+    "snippet": "Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility.",
+    "published_at": "2026-12-15T10:18:41+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [
+      "USDC",
+      "Circle"
+    ],
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "raw": {
+      "id": "43917548-6a0b-5b3a-841c-11f6f0da9949",
+      "guidislink": false
+    },
+    "score": 30,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 0,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 10,
+      "source_penalty": 0,
+      "launch_score": 0,
+      "institution_bonus": 20,
+      "financial_bonus": 0,
       "regulatory_bonus": 0,
       "commentary_penalty": 0,
       "listicle_penalty": 0,
@@ -296,17 +486,17 @@
     ]
   },
   {
-    "id": "47c9a95c65754b6a45de826b46083d6bc15d5c36e418d32544b660fcfa11a50b",
+    "id": "9b48cd16f3cf869aea61ec204aaf03ae82d19d7b114126b517ade7f14978571c",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
-    "feed_name": "stablecoin_adoption",
-    "title": "Japanese card firm JCB trials stablecoin retail payments in Tokyo’s Ginza - Ledger Insights",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnpZSmk2RVk0Y1dTbjl3TmNtUXBfcGQzMDlXWklJbFlORmJ4cDVKOEI1cENRSEpOZFNSVE5tbmRoa296SzU5RDlsanE0OWdtV1NkdlBTOGlvQ0FQQTFVTVRkb1Q1dGFaZWZsM1RnWVpReFA0U2N5ZU9rLWZMbGVERy1YMHNaNk9IazJTdDN3Tk1jS2ZjeHRwLVhsSW9XRldOVnNEdmZwQQ?oc=5",
-    "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnpZSmk2RVk0Y1dTbjl3TmNtUXBfcGQzMDlXWklJbFlORmJ4cDVKOEI1cENRSEpOZFNSVE5tbmRoa296SzU5RDlsanE0OWdtV1NkdlBTOGlvQ0FQQTFVTVRkb1Q1dGFaZWZsM1RnWVpReFA0U2N5ZU9rLWZMbGVERy1YMHNaNk9IazJTdDN3Tk1jS2ZjeHRwLVhsSW9XRldOVnNEdmZwQQ?oc=5",
-    "snippet": "Japanese card firm JCB trials stablecoin retail payments in Tokyo’s Ginza Ledger Insights",
-    "published_at": "2026-12-14T14:54:22+00:00",
+    "feed_name": "pymnts",
+    "title": "Stablecoin Rules Are Falling Into Place. Now Comes the CFO Test.",
+    "url": "https://www.pymnts.com/cryptocurrency/2026/stablecoin-rules-are-falling-into-place-now-comes-the-cfo-test/",
+    "canonical_url": "https://pymnts.com/cryptocurrency/2026/stablecoin-rules-are-falling-into-place-now-comes-the-cfo-test/",
+    "snippet": "For much of 2026, the biggest question surrounding stablecoins was whether they could operate within the regulated financial system. In 2027, the more consequential question may be whether they deserve a place on corporate balance sheets. On Dec. 10, the Federal Deposit Insurance Corporation (FDIC) ",
+    "published_at": "2026-12-15T00:27:22+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-14T16:25:21.514428+00:00",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
     "matched_keywords": [
       "stablecoin"
     ],
@@ -314,7 +504,240 @@
       "Stablecoin adoption"
     ],
     "raw": {
-      "id": "CBMipwFBVV95cUxQUnpZSmk2RVk0Y1dTbjl3TmNtUXBfcGQzMDlXWklJbFlORmJ4cDVKOEI1cENRSEpOZFNSVE5tbmRoa296SzU5RDlsanE0OWdtV1NkdlBTOGlvQ0FQQTFVTVRkb1Q1dGFaZWZsM1RnWVpReFA0U2N5ZU9rLWZMbGVERy1YMHNaNk9IazJTdDN3Tk1jS2ZjeHRwLVhsSW9XRldOVnNEdmZwQQ",
+      "id": "https://www.pymnts.com/?p=4474412",
+      "guidislink": false
+    },
+    "score": 29,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 0,
+      "commentary": 2,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 4,
+      "source_penalty": 0,
+      "launch_score": 0,
+      "institution_bonus": 30,
+      "financial_bonus": 0,
+      "regulatory_bonus": 15,
+      "commentary_penalty": -20,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "45a00107604b21ded86513d95e61634e89885f07b6b8ee712b77ec9b757e5e75",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "cointelegraph",
+    "title": "EU regulator urges crypto users to avoid unauthorized providers",
+    "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "canonical_url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
+    "snippet": "The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.",
+    "published_at": "2026-12-15T10:57:55+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [
+      "MiCA"
+    ],
+    "matched_topics": [],
+    "raw": {
+      "id": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
+      "guidislink": true
+    },
+    "score": 25,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 0,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 10,
+      "source_penalty": 0,
+      "launch_score": 0,
+      "institution_bonus": 0,
+      "financial_bonus": 0,
+      "regulatory_bonus": 15,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "978053a632675f6a07651f6343d93d04819c49826abb99fa9c220182db8a5f0d",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "cointelegraph",
+    "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+    "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "canonical_url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
+    "snippet": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.",
+    "published_at": "2026-12-14T21:27:06+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [
+      "USDT",
+      "Tether"
+    ],
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "raw": {
+      "id": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
+      "guidislink": true
+    },
+    "score": 24,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 1,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 4,
+      "source_penalty": 0,
+      "launch_score": 10,
+      "institution_bonus": 10,
+      "financial_bonus": 0,
+      "regulatory_bonus": 0,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "10ca7e7224fbbd06562993e513fe175024cc895bc9422ac927f2c875885d4ab7",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "stablecoin_adoption",
+    "title": "Zambia’s Zanaco explores stablecoin settlement for businesses paying suppliers in Asia - Condia",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5b21ndUh5dWRmdG1zUHlqQ0QyY0FSVjZyUnBEUEQ4bzZadUphZXJSWHZ6V0NaTGVJdXM1blFKb21abUg0Slo1M2tSM1ZheWwyamxrbjZjd0tEYVlRM2ZvaURKZDd0bkw5T250NFNPZ0tQUGc?oc=5",
+    "canonical_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5b21ndUh5dWRmdG1zUHlqQ0QyY0FSVjZyUnBEUEQ4bzZadUphZXJSWHZ6V0NaTGVJdXM1blFKb21abUg0Slo1M2tSM1ZheWwyamxrbjZjd0tEYVlRM2ZvaURKZDd0bkw5T250NFNPZ0tQUGc?oc=5",
+    "snippet": "Zambia’s Zanaco explores stablecoin settlement for businesses paying suppliers in Asia Condia",
+    "published_at": "2026-12-15T10:36:27+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [
+      "stablecoin",
+      "settlement"
+    ],
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "raw": {
+      "id": "CBMic0FVX3lxTFB5b21ndUh5dWRmdG1zUHlqQ0QyY0FSVjZyUnBEUEQ4bzZadUphZXJSWHZ6V0NaTGVJdXM1blFKb21abUg0Slo1M2tSM1ZheWwyamxrbjZjd0tEYVlRM2ZvaURKZDd0bkw5T250NFNPZ0tQUGc",
+      "guidislink": false
+    },
+    "score": 20,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 1,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 10,
+      "source_penalty": 0,
+      "launch_score": 10,
+      "institution_bonus": 0,
+      "financial_bonus": 0,
+      "regulatory_bonus": 0,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "b46307eed0f0a948857ddb281052add946fc2ac76d57956844cb9364f159cbb3",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "stablecoin_adoption",
+    "title": "Kremlin-Backed A7 Payments Moves $10.4B in USDT to Bypass Western Sanctions - FF News",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yUUFGVlFLbVZuaTBKaVl1M0YyQUhLXzVDMGRtNVhuSWY1VnRXTnlKVmpEZWN0T09TMkFHX3BjajRBTlVrRlBHNExoTExzYXl6ZDhJa0xzV1N4MURVVUJzdVpMOVlWVmJvNDZ1YXlNS05YdlVxLXh5b3h3?oc=5",
+    "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yUUFGVlFLbVZuaTBKaVl1M0YyQUhLXzVDMGRtNVhuSWY1VnRXTnlKVmpEZWN0T09TMkFHX3BjajRBTlVrRlBHNExoTExzYXl6ZDhJa0xzV1N4MURVVUJzdVpMOVlWVmJvNDZ1YXlNS05YdlVxLXh5b3h3?oc=5",
+    "snippet": "Kremlin-Backed A7 Payments Moves $10.4B in USDT to Bypass Western Sanctions FF News",
+    "published_at": "2026-12-15T06:04:35+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [
+      "USDT"
+    ],
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "raw": {
+      "id": "CBMiekFVX3lxTE9yUUFGVlFLbVZuaTBKaVl1M0YyQUhLXzVDMGRtNVhuSWY1VnRXTnlKVmpEZWN0T09TMkFHX3BjajRBTlVrRlBHNExoTExzYXl6ZDhJa0xzV1N4MURVVUJzdVpMOVlWVmJvNDZ1YXlNS05YdlVxLXh5b3h3",
+      "guidislink": false
+    },
+    "score": 19,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 0,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 4,
+      "source_penalty": 0,
+      "launch_score": 0,
+      "institution_bonus": 0,
+      "financial_bonus": 0,
+      "regulatory_bonus": 15,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "58ee83da017d358f63111619f2c391d6ec34f20cfb6ca80984c37cb880f87e5a",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "pymnts",
+    "title": "Tungsten Automation Weighs Where AI and Stablecoins Belong in 2027",
+    "url": "https://www.pymnts.com/news/payments-innovation/2026/tungsten-automation-weighs-where-ai-and-stablecoins-belong-in-2027/",
+    "canonical_url": "https://pymnts.com/news/payments-innovation/2026/tungsten-automation-weighs-where-ai-and-stablecoins-belong-in-2027/",
+    "snippet": "Watch more: What’s Next in Payments With Tungsten Automation’s Andrew Ng Money can now move in seconds, yet the people on either side of a payment can still spend hours working out what it was for. That’s the kind of pain point Andrew Ng, head of payments and embedded finance at Tungsten Automation,",
+    "published_at": "2026-12-15T09:00:22+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [],
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "raw": {
+      "id": "https://www.pymnts.com/?p=4473018",
       "guidislink": false
     },
     "score": 10,
@@ -343,75 +766,27 @@
     ]
   },
   {
-    "id": "9675221aab6f815f71560a239a0728577529e6ef05cf0682f76710c77811f6ed",
+    "id": "6a95258f9d064566a99a125b1819f319e13fa9024d8481afad6ba85cd011d2d9",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
-    "feed_name": "cointelegraph",
-    "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
-    "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "canonical_url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
-    "snippet": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.",
-    "published_at": "2026-12-14T10:25:49+00:00",
+    "feed_name": "stablecoin_adoption",
+    "title": "JCB tests stablecoin payments at Matsuya Ginza store - Asian Banking & Finance",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2xYNEtSSFdCSjBuYnJqaGFmamZCVWYyLTdtLS0zMTU2QXdXOTNhcVdERjJUcFh1ajVSbGtSQTB2eXc1Y25KbzZyNTNtb0FLcTJSdnJvZ2ltX19wWTVVNmhkYi1LU0NFNlF5WlJpcGJkbHpOdkU3dG5Vc3E4SG1OaXlzR0MzMHRoZExtZWpTRUFtS2ppejRQV05xMGVPWDhkZGFCNWU5NA?oc=5",
+    "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2xYNEtSSFdCSjBuYnJqaGFmamZCVWYyLTdtLS0zMTU2QXdXOTNhcVdERjJUcFh1ajVSbGtSQTB2eXc1Y25KbzZyNTNtb0FLcTJSdnJvZ2ltX19wWTVVNmhkYi1LU0NFNlF5WlJpcGJkbHpOdkU3dG5Vc3E4SG1OaXlzR0MzMHRoZExtZWpTRUFtS2ppejRQV05xMGVPWDhkZGFCNWU5NA?oc=5",
+    "snippet": "JCB tests stablecoin payments at Matsuya Ginza store Asian Banking & Finance",
+    "published_at": "2026-12-15T01:58:59+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-14T16:25:21.514428+00:00",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
     "matched_keywords": [
       "stablecoin payments",
-      "stablecoin",
-      "cross-border"
+      "stablecoin"
     ],
     "matched_topics": [
       "Stablecoin adoption",
       "Crypto-native fintech launches"
     ],
     "raw": {
-      "id": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
-      "guidislink": true
-    },
-    "score": 10,
-    "score_breakdown": {
-      "tier1": 0,
-      "tier2": 0,
-      "commentary": 0,
-      "listicle": 0,
-      "generic": 0,
-      "freshness": 10,
-      "source_penalty": 0,
-      "launch_score": 0,
-      "institution_bonus": 0,
-      "financial_bonus": 0,
-      "regulatory_bonus": 0,
-      "commentary_penalty": 0,
-      "listicle_penalty": 0,
-      "generic_penalty": 0,
-      "consensus_boost": 0,
-      "cluster_size": 1
-    },
-    "consensus_boost": 0,
-    "cluster_size": 1,
-    "cluster_sources": [
-      "Google News RSS"
-    ]
-  },
-  {
-    "id": "7daa0732810ca25325ed691d1e19f2ad0304536b4d429c34ce47a154386597ab",
-    "source": "Google News RSS",
-    "source_type": "google_news_rss",
-    "feed_name": "stablecoin_adoption",
-    "title": "South Korea's K Bank, Japan's SBI Holdings Team Up to Test Stablecoin Remittances - 파이낸셜뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mOWFzaTRrT3U4eEkzelhUTXcxbDJLOFdEZWFQa0dQSVRzQThnUGE5bTV6Q1NDWmw5QjFsc3V5UU9zWlRDMXk2emZVU01pcDd4TlVENUZWM3A?oc=5",
-    "canonical_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mOWFzaTRrT3U4eEkzelhUTXcxbDJLOFdEZWFQa0dQSVRzQThnUGE5bTV6Q1NDWmw5QjFsc3V5UU9zWlRDMXk2emZVU01pcDd4TlVENUZWM3A?oc=5",
-    "snippet": "South Korea's K Bank, Japan's SBI Holdings Team Up to Test Stablecoin Remittances 파이낸셜뉴스",
-    "published_at": "2026-12-14T02:09:41+00:00",
-    "published_at_confidence": "high",
-    "fetched_at": "2026-12-14T16:25:21.514428+00:00",
-    "matched_keywords": [
-      "stablecoin"
-    ],
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "raw": {
-      "id": "CBMiWEFVX3lxTE1mOWFzaTRrT3U4eEkzelhUTXcxbDJLOFdEZWFQa0dQSVRzQThnUGE5bTV6Q1NDWmw5QjFsc3V5UU9zWlRDMXk2emZVU01pcDd4TlVENUZWM3A",
+      "id": "CBMipwFBVV95cUxPQ2xYNEtSSFdCSjBuYnJqaGFmamZCVWYyLTdtLS0zMTU2QXdXOTNhcVdERjJUcFh1ajVSbGtSQTB2eXc1Y25KbzZyNTNtb0FLcTJSdnJvZ2ltX19wWTVVNmhkYi1LU0NFNlF5WlJpcGJkbHpOdkU3dG5Vc3E4SG1OaXlzR0MzMHRoZExtZWpTRUFtS2ppejRQV05xMGVPWDhkZGFCNWU5NA",
       "guidislink": false
     },
     "score": 4,
@@ -440,35 +815,78 @@
     ]
   },
   {
-    "id": "57cfd7e3ee516b67036524b2d80c96ffc62f8e08f5e819649a9f8fe69b4d55d3",
+    "id": "da1d5b73b96c2980e26e2a20a57a5b24fe343cdc2690deae617dc90d823f8410",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
-    "feed_name": "crypto_native_fintech_launches",
-    "title": "How to Create a Crypto Wallet: Set Up First Wallet Safely - Bitcoin Foundation",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSEh1ZmFpVEFrZkw1eUFJSERhSmZXZjBCbXFoYnhka01lMDdWQlpiemhDcHRtcEpELVd1UFNRX0UtcTdzbUpXMkVuTUFRSkZ2by1zcGx6QnhMS1hPV3Rsd3BjS3BkM2dtMUJVZTlvNWZtcEVNdUg5cDYtbVh1UVRkNlhhX25nSThTN0ZXMDgzMDZTZWY1VGNHNXRTU2hFcGJ5bEx3U09abTg4UQ?oc=5",
-    "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSEh1ZmFpVEFrZkw1eUFJSERhSmZXZjBCbXFoYnhka01lMDdWQlpiemhDcHRtcEpELVd1UFNRX0UtcTdzbUpXMkVuTUFRSkZ2by1zcGx6QnhMS1hPV3Rsd3BjS3BkM2dtMUJVZTlvNWZtcEVNdUg5cDYtbVh1UVRkNlhhX25nSThTN0ZXMDgzMDZTZWY1VGNHNXRTU2hFcGJ5bEx3U09abTg4UQ?oc=5",
-    "snippet": "How to Create a Crypto Wallet: Set Up First Wallet Safely Bitcoin Foundation",
-    "published_at": "2026-12-14T10:21:08+00:00",
+    "feed_name": "decrypt",
+    "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+    "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+    "canonical_url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+    "snippet": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
+    "published_at": "2026-12-14T17:46:03+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-14T16:25:21.514428+00:00",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
     "matched_keywords": [
-      "crypto wallet"
+      "custody"
     ],
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
+    "matched_topics": [],
     "raw": {
-      "id": "CBMiqgFBVV95cUxOSEh1ZmFpVEFrZkw1eUFJSERhSmZXZjBCbXFoYnhka01lMDdWQlpiemhDcHRtcEpELVd1UFNRX0UtcTdzbUpXMkVuTUFRSkZ2by1zcGx6QnhMS1hPV3Rsd3BjS3BkM2dtMUJVZTlvNWZtcEVNdUg5cDYtbVh1UVRkNlhhX25nSThTN0ZXMDgzMDZTZWY1VGNHNXRTU2hFcGJ5bEx3U09abTg4UQ",
+      "id": "https://decrypt.co/?p=385076",
       "guidislink": false
     },
-    "score": -16,
+    "score": 4,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 0,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 4,
+      "source_penalty": 0,
+      "launch_score": 0,
+      "institution_bonus": 0,
+      "financial_bonus": 0,
+      "regulatory_bonus": 0,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "a7f462538223fb75bb4eecf2761aed76e13fadaf0e7172354de47fda15495935",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "pymnts",
+    "title": "AI Pays Off More When Companies Let It Do the Work",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-pays-off-more-when-companies-let-it-do-the-work/",
+    "canonical_url": "https://pymnts.com/news/artificial-intelligence/2026/ai-pays-off-more-when-companies-let-it-do-the-work/",
+    "snippet": "At home, Kate asks artificial intelligence to compare products, draft a message or check a symptom. At work, she may use it to prepare a report, but a colleague still reviews each step before anything moves forward. The same person can trust AI to help manage daily life and still work inside a compa",
+    "published_at": "2026-12-15T09:02:18+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-15T12:53:45.825064+00:00",
+    "matched_keywords": [],
+    "matched_topics": [
+      "Tokenized funds & RWA"
+    ],
+    "raw": {
+      "id": "https://www.pymnts.com/?p=4474059",
+      "guidislink": false
+    },
+    "score": -10,
     "score_breakdown": {
       "tier1": 0,
       "tier2": 0,
       "commentary": 1,
       "listicle": 0,
       "generic": 0,
-      "freshness": 4,
+      "freshness": 10,
       "source_penalty": 0,
       "launch_score": 0,
       "institution_bonus": 0,
