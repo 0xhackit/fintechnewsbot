@@ -1,28 +1,33 @@
 [
   {
-    "id": "a6cc05b11baf14e3f4e6a9c04ca084615cda1d71",
-    "title": "THE BLOCK: Ethereum’s Glamsterdam upgrade was finalized on the Hoodi testnet on Tuesday, at around 19:12 UTC. This clears the road for mainnet activation, targeted for Jan. 26. Vitalik Buterin noted that Glamsterdam enab",
-    "link": "https://x.com/TheBlockCo/status/2133008646561042886#",
-    "score": 95,
-    "snippet": "THE BLOCK: Ethereum’s Glamsterdam upgrade was finalized on the Hoodi testnet on Tuesday, at around 19:12 UTC. This clears the road for mainnet activation, targeted for Jan. 26. Vitalik Buterin noted that Glamsterdam enables up to a threefold increase in gas limit and could help…",
+    "id": "609fccd8670d099578b0a0f9e99933a828d0adc4",
+    "title": "THE BLOCK: WisdomTree launched its tokenized Treasury money market fund (WTGXX) on Tempo, marking its first fund on the blockchain. Eligible fintechs, neobanks, and other financial platforms can use Stripe-owned Privy's",
+    "link": "https://x.com/TheBlockCo/status/2133161268727156915#",
+    "score": 85,
+    "snippet": "THE BLOCK: WisdomTree launched its tokenized Treasury money market fund (WTGXX) on Tempo, marking its first fund on the blockchain. Eligible fintechs, neobanks, and other financial platforms can use Stripe-owned Privy's Earn API to offer customers access to the fund using $USDC and $OUSD.",
     "regions": [],
     "primary_region": null,
     "category": "product",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
-    "matched_topics": [],
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Tokenized funds & RWA",
+      "Crypto-native fintech launches"
+    ],
     "feed_name": "tree:x:theblockco",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-16T01:17:45.815000+00:00",
+    "published_at": "2026-12-16T11:24:13.777000+00:00",
     "verdict": "keep",
-    "axis": "regulatory_action",
-    "reason": "concrete regulatory action ('clears')",
-    "matched": "clears",
+    "axis": "market_event",
+    "reason": "concrete market event ('launched')",
+    "matched": "launched",
     "fulltext": true,
     "origin": "tree",
     "coins": [
-      "ETH"
+      "USDC",
+      "OGN"
     ]
   },
   {
@@ -54,23 +59,190 @@
     "coins": []
   },
   {
-    "id": "9ed70c3801b51b9ebc6f29cb0c91f1a2526deaa4",
-    "title": "THE BLOCK: Metaplanet, the fourth-largest publicly traded bitcoin treasury, sent 8,410 BTC ($384.5 million) to Coinbase Prime today, according to Kairos Research. Net deposits since Dec. 3 now total roughly 21,900 BTC (~",
-    "link": "https://x.com/TheBlockCo/status/2132928341460361351#",
+    "id": "b9d463ff6b8ccd8998fc9ad058e66afcbb4483ba",
+    "title": "THE BLOCK: Bitcoin treasury firm Metaplanet appointed Forvis Mazars Japan as its temporary auditor after Japan's financial regulator sanctioned its previous auditor, Yamabuki. The sanctions stemmed partly from audit fail",
+    "link": "https://x.com/TheBlockCo/status/2133148696162558386#",
     "score": 84,
-    "snippet": "THE BLOCK: Metaplanet, the fourth-largest publicly traded bitcoin treasury, sent 8,410 BTC ($384.5 million) to Coinbase Prime today, according to Kairos Research. Net deposits since Dec. 3 now total roughly 21,900 BTC (~$1 billion), or 52% of its bitcoin holdings. Metaplanet previously opened the do",
+    "snippet": "THE BLOCK: Bitcoin treasury firm Metaplanet appointed Forvis Mazars Japan as its temporary auditor after Japan's financial regulator sanctioned its previous auditor, Yamabuki. The sanctions stemmed partly from audit failures involving another company's crypto assets, with Metaplanet stating its own ",
+    "regions": [
+      "APAC"
+    ],
+    "primary_region": "APAC",
+    "category": "regulation",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-16T10:34:16.313000+00:00",
+    "verdict": "keep",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('sanctioned')",
+    "matched": "sanctioned",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BTC"
+    ]
+  },
+  {
+    "id": "2e44952e146dc5e06597892cbcee86a0ab774545",
+    "title": "THE BLOCK: Avalanche Treasury Corporation $AVAT doubled its share buyback authorization to $20 million, while its subsidiary increased its avalanche-2:native -backed loan with Galaxy Digital from $10 million to $15 milli",
+    "link": "https://x.com/TheBlockCo/status/2133167220729503753#",
+    "score": 80,
+    "snippet": "THE BLOCK: Avalanche Treasury Corporation $AVAT doubled its share buyback authorization to $20 million, while its subsidiary increased its avalanche-2:native -backed loan with Galaxy Digital from $10 million to $15 million. The Nasdaq-listed firm said it may use the loan…",
+    "regions": [],
+    "primary_region": null,
+    "category": "regulation",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-16T11:47:52.898000+00:00",
+    "verdict": "keep",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('authorization')",
+    "matched": "authorization",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "AVAX"
+    ]
+  },
+  {
+    "id": "ffd4e7153ec86ece8e2e12011ab13c2fe9351cea",
+    "title": "NEW: @Coinbase launches tokenized versions of 11 @BlackRock iShares ETFs on Base, giving crypto-native investors 24/7 access to international equities, US Treasuries and commodities. Coinbase's tokenized securities offer",
+    "link": "https://x.com/CoinDesk/status/2133200499063017806#",
+    "score": 75,
+    "snippet": "NEW: @Coinbase launches tokenized versions of 11 @BlackRock iShares ETFs on Base, giving crypto-native investors 24/7 access to international equities, US Treasuries and commodities. Coinbase's tokenized securities offering has now surpassed $11B in cumulative trading volume since August.",
     "regions": [
       "US"
     ],
     "primary_region": "US",
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:coindesk",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-16T14:00:07.050000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launches')",
+    "matched": "launches",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": []
+  },
+  {
+    "id": "1ae63dd117c2c0628e80cdbe1a91bae79428e3f5",
+    "title": "Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714?utm_source=twitter&utm_medium=soc",
+    "link": "https://x.com/TheBlockCo/status/2133185412352930094#",
+    "score": 75,
+    "snippet": "Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714?utm_source=twitter&utm_medium=social",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-16T13:00:10.020000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launches')",
+    "matched": "launches",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "IBIT"
+    ]
+  },
+  {
+    "id": "be15a501e09877a9a6f8a4b78851e67885fcb03b",
+    "title": "Running a traditional or digital asset strategy and want to raise outside capital? Launch your fund in 4 weeks with Vault Street Funds. https://funds.vaultstreet.com",
+    "link": "https://x.com/Vault_St/status/2133235576203776480#",
+    "score": 60,
+    "snippet": "Running a traditional or digital asset strategy and want to raise outside capital? Launch your fund in 4 weeks with Vault Street Funds. https://funds.vaultstreet.com",
+    "regions": [],
+    "primary_region": null,
+    "category": "fundraising",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:vault_st",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-16T16:19:30.083000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "RESOLV"
+    ]
+  },
+  {
+    "id": "0a717adfd6072676e0b1fbe95945212318ba006c",
+    "title": "Live now on @DefiantNews: Aptos Labs CEO @AveryChing joins host @CamiRusso, Project Eleven's @apruden08, and Zcash co-inventor @secparam on quantum, AI, and crypto agility. AIP-137 post-quantum signatures are live on @Ap",
+    "link": "https://x.com/AptosLabs/status/2133234888061157752#",
+    "score": 60,
+    "snippet": "Live now on @DefiantNews: Aptos Labs CEO @AveryChing joins host @CamiRusso, Project Eleven's @apruden08, and Zcash co-inventor @secparam on quantum, AI, and crypto agility. AIP-137 post-quantum signatures are live on @Aptos testnet, with mainnet subject to a governance vote. The Move Prover, built b",
+    "regions": [],
+    "primary_region": null,
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 40,
+    "financial": 0,
+    "matched_topics": [],
+    "feed_name": "tree:x:aptoslabs",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-16T16:16:46.185000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "APT",
+      "ZEC"
+    ]
+  },
+  {
+    "id": "69bb8c07f8d1f75d45745f4704fb750bcc523d67",
+    "title": "THE BLOCK: Bitcoin has stalled below $44,000 as U.S. spot bitcoin ETFs recorded nearly $778 million in net outflows over four trading days, reversing most of the previous three days' inflows. QCP said the rebound lacked",
+    "link": "https://x.com/TheBlockCo/status/2133216465050362216#",
+    "score": 60,
+    "snippet": "THE BLOCK: Bitcoin has stalled below $44,000 as U.S. spot bitcoin ETFs recorded nearly $778 million in net outflows over four trading days, reversing most of the previous three days' inflows. QCP said the rebound lacked sustained buying, while LMAX's Joel Kruger flagged $46,100…",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 30,
     "matched_topics": [],
     "feed_name": "tree:x:theblockco",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-15T19:58:39.620000+00:00",
+    "published_at": "2026-12-16T15:03:33.610000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
@@ -82,50 +254,23 @@
     ]
   },
   {
-    "id": "a86787b14b4946e47066ffd47704321644b38889",
-    "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-    "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-    "score": 84,
-    "snippet": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+    "id": "034ce2bd889bda5d6d7ccddf05a61978bd991405",
+    "title": "Securitize Brings HINC, STAC and HLSCOPE to Injective, Including a Fund Built With $2.2 Trillion Asset Manager BNY",
+    "link": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+    "score": 60,
+    "snippet": "Securitize Brings HINC, STAC and HLSCOPE to Injective, Including a Fund Built With $2.2 Trillion Asset Manager BNY",
     "regions": [
-      "US",
-      "APAC"
+      "US"
     ],
     "primary_region": "US",
-    "category": "regulation",
-    "source_tier": "B",
-    "consensus": 1,
-    "financial": 50,
-    "matched_topics": [
-      "Tokenized funds & RWA"
-    ],
-    "feed_name": "tree:coindesk",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-15T17:44:02.050000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": []
-  },
-  {
-    "id": "05e756793997b3650e7bdd8b100549bfbb13c42e",
-    "title": "Zcash Foundation Releases Zebra 8.0.0; NU8 Network Upgrade to Introduce Quantum-Resistant Transparent Transactions Zcash Foundation has announced the release of its full-node client Zebra 8.0.0, with Network Upgrade 8 (N",
-    "link": "https://x.com/WuBlockchain/status/2133010285955092922#",
-    "score": 80,
-    "snippet": "Zcash Foundation Releases Zebra 8.0.0; NU8 Network Upgrade to Introduce Quantum-Resistant Transparent Transactions Zcash Foundation has announced the release of its full-node client Zebra 8.0.0, with Network Upgrade 8 (NU8) scheduled to activate on the Zcash mainnet at block height 3,685,000, estima",
-    "regions": [],
-    "primary_region": null,
     "category": "product",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 0,
+    "financial": 50,
     "matched_topics": [],
-    "feed_name": "tree:x:wublockchain",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-16T01:24:16.621000+00:00",
+    "feed_name": "tree:inj",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-16T14:54:55.728000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
@@ -133,19 +278,17 @@
     "fulltext": true,
     "origin": "tree",
     "coins": [
-      "ZEC"
+      "INJ"
     ]
   },
   {
-    "id": "016f6134a2750cdc4e8b7d771ff3b9a646fd94ff",
-    "title": "The next chapter of the trillion-dollar stablecoin industry will be shaped by a new generation of federally regulated issuers. Yesterday, the OCC officially opened applications. Frax has been preparing for this since bef",
-    "link": "https://x.com/fraxfinance/status/2132874482465538350#",
-    "score": 74,
-    "snippet": "The next chapter of the trillion-dollar stablecoin industry will be shaped by a new generation of federally regulated issuers. Yesterday, the OCC officially opened applications. Frax has been preparing for this since before the GENIUS Act became law. More soon.…",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
+    "id": "2d7f2aacf820a1ed04c29947db9cc1d6c9597516",
+    "title": ".@arf_one joins @Mastercard's Crypto Partner Program as a settlement liquidity provider for licensed cross-border payment operators. Bringing onchain liquidity closer to the networks that move money worldwide, for faster",
+    "link": "https://x.com/humafinance/status/2133185625343840298#",
+    "score": 55,
+    "snippet": ".@arf_one joins @Mastercard's Crypto Partner Program as a settlement liquidity provider for licensed cross-border payment operators. Bringing onchain liquidity closer to the networks that move money worldwide, for faster, more capital-efficient settlement.",
+    "regions": [],
+    "primary_region": null,
     "category": "regulation",
     "source_tier": "C",
     "consensus": 1,
@@ -153,89 +296,25 @@
     "matched_topics": [
       "Stablecoin adoption"
     ],
-    "feed_name": "tree:x:fraxfinance",
+    "feed_name": "tree:x:humafinance",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-15T16:24:38.515000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "FRAX",
-      "GENIUS"
-    ]
-  },
-  {
-    "id": "2d8475007a955d3f4a59ea923eedf6376d4d97c1",
-    "title": "Canton's week, from India's clearing house to Nasdaq. HQLAx settled both legs of its lending trade with no lag between them, and Nasdaq expects Latitude to launch in Q2 2027, subject to approval. Source: Digital Asset, H",
-    "link": "https://x.com/CantonNetwork/status/2132969953611616483#",
-    "score": 69,
-    "snippet": "Canton's week, from India's clearing house to Nasdaq. HQLAx settled both legs of its lending trade with no lag between them, and Nasdaq expects Latitude to launch in Q2 2027, subject to approval. Source: Digital Asset, HQLAx, Nasdaq",
-    "regions": [
-      "APAC"
-    ],
-    "primary_region": "APAC",
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:cantonnetwork",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-15T22:44:00.586000+00:00",
+    "published_at": "2026-12-16T13:01:00.971000+00:00",
     "verdict": "keep",
     "axis": "regulatory_action",
-    "reason": "concrete regulatory action ('approval')",
-    "matched": "approval",
+    "reason": "concrete regulatory action ('licensed')",
+    "matched": "licensed",
     "fulltext": true,
     "origin": "tree",
     "coins": [
-      "CC"
+      "HUMA"
     ]
   },
   {
-    "id": "efab1963ec1caa977bf886cee7bd8f5ac1d9c1be",
-    "title": "Injective in the last 30 days: 🛠️ @USDC supply on Injective jumped 500%+ to $76M in 7 days 🛠️ @Visa added Injective to its onchain analytics platform 🛠️ Tokenized mortgages on Injective exceeded $1.5B, the most on any bl",
-    "link": "https://x.com/injective/status/2132968819450667129#",
-    "score": 69,
-    "snippet": "Injective in the last 30 days: 🛠️ @USDC supply on Injective jumped 500%+ to $76M in 7 days 🛠️ @Visa added Injective to its onchain analytics platform 🛠️ Tokenized mortgages on Injective exceeded $1.5B, the most on any blockchain 🛠️ CypherOS hit testnet, so anyone can shield $INJ or USDC and send it ",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Tokenized funds & RWA"
-    ],
-    "feed_name": "tree:x:injective",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-15T22:39:30.230000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "INJ",
-      "USDC",
-      "1INCH"
-    ]
-  },
-  {
-    "id": "da54a2be3c2e87be5f9ab4d0f8788c5f4baf25d3",
-    "title": "## Zebra 8.0.0 Released | Mandatory Upgrade Ahead of NU8 :: The ZF (https://x.com/zcashfoundation) has officially released Zebra 8.0.0, enabling the activation of Network Upgrade 8 (NU8) on Zcash Mainnet. :: NU8 will act",
-    "link": "https://discord.com/channels/978714252934258779/1101553339755413564/1582562325666332692",
-    "score": 65,
-    "snippet": "## Zebra 8.0.0 Released | Mandatory Upgrade Ahead of NU8 :: The ZF (https://x.com/zcashfoundation) has officially released Zebra 8.0.0, enabling the activation of Network Upgrade 8 (NU8) on Zcash Mainnet. :: NU8 will activate at block 3,685,000, expected on December 17, 2026, at approximately 03:22 ",
+    "id": "8473600618b423a08348568f9f27f2d21186b979",
+    "title": "THORNODE ❗ MAINNET ❗ VERSION UPDATE 3.22.3 NETWORK: MAINNET TYPE: Non-coordinated URGENCY: ASAP(before ZEC block 3,684,728, ~01:25 UTC 17 Dec) 3.22.3 is a bifrost-only patch on 3.22.2, no consensus change (no upgrade hei",
+    "link": "https://discord.com/channels/838986635756044328/839001804812451873/1582738584673452154",
+    "score": 55,
+    "snippet": "THORNODE ❗ MAINNET ❗ VERSION UPDATE 3.22.3 NETWORK: MAINNET TYPE: Non-coordinated URGENCY: ASAP(before ZEC block 3,684,728, ~01:25 UTC 17 Dec) 3.22.3 is a bifrost-only patch on 3.22.2, no consensus change (no upgrade height). It contains a single fix for ZEC and is required alongside the ZEC daemon ",
     "regions": [],
     "primary_region": null,
     "category": "product",
@@ -243,24 +322,54 @@
     "consensus": 1,
     "financial": 0,
     "matched_topics": [],
-    "feed_name": "tree:x:zcash",
+    "feed_name": "tree:x:thorchain",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-16T00:57:44.100000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('enabling')",
-    "matched": "enabling",
+    "published_at": "2026-12-16T12:38:08.068000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
     "fulltext": true,
     "origin": "tree",
     "coins": [
+      "RUNE",
       "ZEC"
+    ]
+  },
+  {
+    "id": "b21c164f5452695488826f7814947ad2b3605702",
+    "title": "According to SoSoValue data, on December 15 (ET), Bitcoin spot ETFs recorded a total net outflow of $251 million, marking the fourth consecutive day of net outflows. Meanwhile, Ethereum spot ETFs posted a total net inflo",
+    "link": "https://x.com/WuBlockchain/status/2133092578979709397#",
+    "score": 54,
+    "snippet": "According to SoSoValue data, on December 15 (ET), Bitcoin spot ETFs recorded a total net outflow of $251 million, marking the fourth consecutive day of net outflows. Meanwhile, Ethereum spot ETFs posted a total net inflow of $13.9909 million yesterday, with BlackRock’s ETHA accounting for the entire",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 30,
+    "matched_topics": [],
+    "feed_name": "tree:x:wublockchain",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-16T06:51:16.911000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "ETH",
+      "BTC"
     ]
   },
   {
     "id": "25ac7ffeda7d01662f9804bbc1bdcac091e0cde2",
     "title": "Economic ripple effect of Shizuoka Airport: 43.2 billion yen FY2025",
     "link": "https://www.nikkei.com/article/DGXZQOCC157N20V11C26A2000000",
-    "score": 60,
+    "score": 54,
     "snippet": "Economic ripple effect of Shizuoka Airport: 43.2 billion yen FY2025",
     "regions": [
       "US"
@@ -288,7 +397,7 @@
     "id": "2a8cb50a916bdf96d2f08a243a1e0d75d19d26ba",
     "title": "Origins S20 starts December 23! The countdown is on. 🗓️ Season 20 goes live 2026-12-23 08:00 UTC, right after maintenance 🔧 Maintenance: 2026-12-23 04:00 UTC to 2026-12-23 08:00 UTC ⚔️ One week left to get your team seas",
     "link": "https://discord.com/channels/410537146672349205/414758518101639188/1582625123872022579",
-    "score": 60,
+    "score": 54,
     "snippet": "Origins S20 starts December 23! The countdown is on. 🗓️ Season 20 goes live 2026-12-23 08:00 UTC, right after maintenance 🔧 Maintenance: 2026-12-23 04:00 UTC to 2026-12-23 08:00 UTC ⚔️ One week left to get your team season-ready Full announcement drops on launch day. Play Origins 👇 🔗: https://app.ax",
     "regions": [],
     "primary_region": null,
@@ -313,152 +422,67 @@
     ]
   },
   {
-    "id": "083f42af2073c1c07cbb4c25dc26218201e79b9f",
-    "title": "CertiK Puts 2026 Crypto Hack Losses at $9.62 Billion, Two-Thirds From the Binance Hack",
-    "link": "https://unchainedcrypto.com/certik-puts-2026-crypto-hack-losses-at-9-62-billion-two-thirds-from-the-binance-hack",
-    "score": 54,
-    "snippet": "CertiK Puts 2026 Crypto Hack Losses at $9.62 Billion, Two-Thirds From the Binance Hack",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:unchained",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-15T17:02:10.356000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB",
-      "CTK"
-    ]
-  },
-  {
-    "id": "8920305fe9153eb0a348bd2c8a6e668bd8d4a5f3",
-    "title": "November 2026 Exchange Spot Volume Report: total $532.9 billion, MoM decreased 14.5% According to WuBlockchain data, spot trading volume across 14 major exchanges totaled $532.9 billion in November 2026, down 14.5% MoM f",
-    "link": "https://x.com/WuBlockchain/status/2132870197875032495#",
-    "score": 54,
-    "snippet": "November 2026 Exchange Spot Volume Report: total $532.9 billion, MoM decreased 14.5% According to WuBlockchain data, spot trading volume across 14 major exchanges totaled $532.9 billion in November 2026, down 14.5% MoM from $623.6 billion in October. Binance ranked first with $226.1 billion (42.4% m",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:x:wublockchain",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-15T16:07:37.132000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "UNI",
-      "BNB",
-      "OKB"
-    ]
-  },
-  {
-    "id": "5ffef91018bdf95c795c1cf6c1cb0f63000fdb91",
-    "title": "$10B+ in total volume on Decibel since its February mainnet launch. Crypto, commodity, index ETF, and equity perps, plus select spot markets. Every order is placed, matched, and settled onchain on Aptos, where every trad",
-    "link": "https://discord.com/channels/945856774056083548/946124073400938497/1582428072827682889",
-    "score": 54,
-    "snippet": "$10B+ in total volume on Decibel since its February mainnet launch. Crypto, commodity, index ETF, and equity perps, plus select spot markets. Every order is placed, matched, and settled onchain on Aptos, where every trade burns $APT. One order book. Every trade onchain. https://x.com/Aptos/status/21",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:aptos",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-15T16:04:15.273000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "APT"
-    ]
-  },
-  {
-    "id": "fda4644356a99fc83ff8d0c83ba2d7d577c46e3f",
-    "title": "$10B+ in total volume on @DecibelTrade since its February mainnet launch. Crypto, commodity, index ETF, and equity perps, plus select spot markets. Every order is placed, matched, and settled onchain on Aptos, where ever",
-    "link": "https://x.com/Aptos/status/2132868457737908513#",
-    "score": 54,
-    "snippet": "$10B+ in total volume on @DecibelTrade since its February mainnet launch. Crypto, commodity, index ETF, and equity perps, plus select spot markets. Every order is placed, matched, and settled onchain on Aptos, where every trade burns $APT. One order book. Every trade onchain.",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:aptos",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-15T16:00:42.317000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "APT"
-    ]
-  },
-  {
-    "id": "8536cf1745a913c50ca82135021512edd06c0624",
-    "title": "<https://twitter.com/injective/status/2132968819450667129> Injective 🥷 (@injective) Injective in the last 30 days: 🛠️ @USDC supply on Injective jumped 500%+ to $76M in 7 days 🛠️ @Visa added Injective to its onchain analy",
-    "link": "https://discord.com/channels/739552603322450092/751021588962344992/1582609702339215422",
+    "id": "4103e944eb02d0f1a3cb5a1d5bca2b1daf4a9018",
+    "title": "11 tokenized stocks referencing BlackRock ETFs are now available as Coinbase Tokenized Stocks on Base.",
+    "link": "https://x.com/coinbase/status/2133199581353828447#",
     "score": 50,
-    "snippet": "<https://twitter.com/injective/status/2132968819450667129> Injective 🥷 (@injective) Injective in the last 30 days: 🛠️ @USDC supply on Injective jumped 500%+ to $76M in 7 days 🛠️ @Visa added Injective to its onchain analytics platform 🛠️ Tokenized mortgages on Injective exceeded $1.5B, the most on an",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
+    "snippet": "11 tokenized stocks referencing BlackRock ETFs are now available as Coinbase Tokenized Stocks on Base.",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "product",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
     "matched_topics": [
-      "Stablecoin adoption",
       "Tokenized funds & RWA"
     ],
-    "feed_name": "tree:x:injective",
+    "feed_name": "tree:x:coinbase",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-16T04:05:59.079000+00:00",
+    "published_at": "2026-12-16T13:56:28.097000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('now available')",
+    "matched": "now available",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": []
+  },
+  {
+    "id": "7ef358af48cb28402e6d96aea124b900e767f532",
+    "title": "The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs",
+    "link": "https://coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+    "score": 50,
+    "snippet": "The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "fundraising",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "tree:coinbase",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-16T13:48:29.944000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
     "fulltext": true,
     "origin": "tree",
-    "coins": [
-      "INJ",
-      "USDC"
-    ]
+    "coins": []
   },
   {
-    "id": "91c6f820ac2f5a0367aceb1e239eedbb35806830",
-    "title": "Bitcoin risks turbulence after Christmas with $9.4 billion option expiring",
-    "link": "https://www.nikkei.com/article/DGXZQOUB153K30V11C26A2000000",
+    "id": "0718516bf99088ffa771d58aa6916cab16fecc75",
+    "title": "Ethereum (ETH) Network Faces Severe Validator Exit Bottleneck as $2.2 Billion in Staked Digital Assets Awaits Withdrawal",
+    "link": "https://www.crowdfundinsider.com/2026/12/329527-ethereum-eth-network-faces-severe-validator-exit-bottleneck-as-2-2-billion-in-staked-digital-assets-awaits-withdrawal",
     "score": 50,
-    "snippet": "Bitcoin risks turbulence after Christmas with $9.4 billion option expiring",
+    "snippet": "Ethereum (ETH) Network Faces Severe Validator Exit Bottleneck as $2.2 Billion in Staked Digital Assets Awaits Withdrawal",
     "regions": [],
     "primary_region": null,
     "category": "other",
@@ -466,9 +490,9 @@
     "consensus": 1,
     "financial": 40,
     "matched_topics": [],
-    "feed_name": "tree:nikkei",
+    "feed_name": "tree:crowdfundinsider",
     "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-16T02:51:36.919000+00:00",
+    "published_at": "2026-12-16T13:04:24.683000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
@@ -476,25 +500,53 @@
     "fulltext": true,
     "origin": "tree",
     "coins": [
-      "BTC"
+      "ETH"
     ]
   },
   {
-    "id": "85b7697e78a946b4d4d0ad6db8a718fb8cca0b71",
-    "title": "THE BLOCK: Trump Media has sent 150 BTC from its treasury wallet to a Binance deposit address every day since Dec. 11, according to Kairos Research. Together with an earlier 150 BTC sent on Dec. 4, the company has moved",
-    "link": "https://x.com/TheBlockCo/status/2133019916123213955#",
+    "id": "ee03caeb94ab2418486b44c9d2c6c26d61d9fa9b",
+    "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+    "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
     "score": 50,
-    "snippet": "THE BLOCK: Trump Media has sent 150 BTC from its treasury wallet to a Binance deposit address every day since Dec. 11, according to Kairos Research. Together with an earlier 150 BTC sent on Dec. 4, the company has moved about 900 BTC, worth about $40 million. $DJT bitcoin:native",
+    "snippet": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "other",
+    "source_tier": "B",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "tree:coindesk",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-16T13:00:13.710000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": []
+  },
+  {
+    "id": "ccf703b8bcce74d21fb3616b9cd772d65bfc7de4",
+    "title": "Spot Trading Tournament Season 17: Trade to Share Up to 400 BNB Token Vouchers",
+    "link": "https://tree.news/preview_article?id=1797411605590",
+    "score": 44,
+    "snippet": "Spot Trading Tournament Season 17: Trade to Share Up to 400 BNB Token Vouchers",
     "regions": [],
     "primary_region": null,
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 0,
+    "financial": 40,
     "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-16T02:02:32.785000+00:00",
+    "feed_name": "tree:binance en",
+    "source": "TreeOfAlpha/Binance EN",
+    "published_at": "2026-12-16T09:00:06.744000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
@@ -502,8 +554,6 @@
     "fulltext": true,
     "origin": "tree",
     "coins": [
-      "DJT",
-      "BTC",
       "BNB"
     ]
   }
