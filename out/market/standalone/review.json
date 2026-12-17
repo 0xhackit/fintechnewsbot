@@ -26,11 +26,11 @@
     "coins": []
   },
   {
-    "id": "eb6637e8cc3a38e711b25c165e8d2076a8b20df4",
-    "title": "EXCLUSIVE: Kraken parent @Payward is launching a platform to help private companies raise money through tokenization without going public. Dubbed xPO, a play on IPOs, the platform has three companies lined up for January",
-    "link": "https://x.com/CoinDesk/status/2133548926846267764#",
-    "score": 114,
-    "snippet": "EXCLUSIVE: Kraken parent @Payward is launching a platform to help private companies raise money through tokenization without going public. Dubbed xPO, a play on IPOs, the platform has three companies lined up for January offerings targeting over $1 billion in combined fundraising. @sndr_krisztian re",
+    "id": "e3f696501a620f0f0639aa5a25b713c2696cd059",
+    "title": "Sen. Sherrod Brown is set to chair the committee overseeing the CFTC, incoming House Speaker Hakeem Jeffries calls for an AI kill switch, and Kraken parent Payward launches a platform for private companies to raise capit",
+    "link": "https://x.com/CoinDesk/status/2133668556814373099#",
+    "score": 100,
+    "snippet": "Sen. Sherrod Brown is set to chair the committee overseeing the CFTC, incoming House Speaker Hakeem Jeffries calls for an AI kill switch, and Kraken parent Payward launches a platform for private companies to raise capital from crypto investors. @uyendoe has what you need to know.",
     "regions": [
       "US"
     ],
@@ -38,52 +38,20 @@
     "category": "product",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 40,
+    "financial": 0,
     "matched_topics": [
-      "Tokenized funds & RWA",
       "Crypto-native fintech launches"
     ],
     "feed_name": "tree:x:coindesk",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-17T13:04:38.642000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launching')",
-    "matched": "launching",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": []
-  },
-  {
-    "id": "a44635a359ebeffd3237a2616a452956b8722669",
-    "title": "BREAKING: @Payward launches xStocks Private Markets (xPO) on Solana, with three firms already lined up as first issuers aiming to raise $1 billion. Unlocking global access to the world’s capital markets, now including pr",
-    "link": "https://x.com/solana/status/2133559343216050327#",
-    "score": 94,
-    "snippet": "BREAKING: @Payward launches xStocks Private Markets (xPO) on Solana, with three firms already lined up as first issuers aiming to raise $1 billion. Unlocking global access to the world’s capital markets, now including private companies.",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "fundraising",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:solana",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-17T13:46:01.986000+00:00",
+    "published_at": "2026-12-17T21:00:00.655000+00:00",
     "verdict": "keep",
     "axis": "market_event",
     "reason": "concrete market event ('launches')",
     "matched": "launches",
     "fulltext": true,
     "origin": "tree",
-    "coins": [
-      "SOL"
-    ]
+    "coins": []
   },
   {
     "id": "bc76402b5ebe67a4e16ed64ec88e7789354922be",
@@ -114,6 +82,35 @@
     "fulltext": true,
     "origin": "rss",
     "coins": []
+  },
+  {
+    "id": "fa321b0662837cfd577df32d8060236431380820",
+    "title": "FINANCE: UBS Asset Management, overseeing $2.2 trillion in assets, is rolling out a new fund to help stablecoin issuers manage reserves in line with the requirements of the GENIUS Act. https://www.coindesk.com/business/2",
+    "link": "https://x.com/CoinDesk/status/2133681810194223367#",
+    "score": 90,
+    "snippet": "FINANCE: UBS Asset Management, overseeing $2.2 trillion in assets, is rolling out a new fund to help stablecoin issuers manage reserves in line with the requirements of the GENIUS Act. https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares",
+    "regions": [],
+    "primary_region": null,
+    "category": "regulation",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 50,
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "tree:x:coindesk",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-17T21:52:40.337000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "GENIUS"
+    ]
   },
   {
     "id": "fd8574e7600f6c2e483ecea4434fc32b9380eb40",
@@ -163,7 +160,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('launches')",
     "matched": "launches",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "SOL"
@@ -202,7 +199,7 @@
     "id": "4108ab4242513f5ed8ef53c0d05ea3861abd4bfb",
     "title": "Kraken Parent Payward Enters Tokenized Private Shares Market, Three Firms Seek More Than $1 Billion via xPO - bloomingbit",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3bEo5Zi04THFwT08wdmI5UzFlVGdIN3Z5eHJyWFRldUdMRHRRd1ZBeXYtYnU1TmNQb0R2Y3ZCb3lGNG9uQUt2M2NqZ3l6N3ZVYjl2Ug?oc=5",
-    "score": 70,
+    "score": 64,
     "snippet": "Kraken Parent Payward Enters Tokenized Private Shares Market, Three Firms Seek More Than $1 Billion via xPO bloomingbit",
     "regions": [
       "US"
@@ -210,7 +207,7 @@
     "primary_region": "US",
     "category": "other",
     "source_tier": "C",
-    "consensus": 2,
+    "consensus": 1,
     "financial": 40,
     "matched_topics": [
       "Tokenized funds & RWA"
@@ -223,14 +220,14 @@
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
     "fulltext": false,
-    "origin": "rss+tree",
+    "origin": "rss",
     "coins": []
   },
   {
     "id": "41981ce1b245ffe0ea720797dd78488537787777",
     "title": "PQ Tracker update | 17 December @Zcash’s NU8 upgrade is live on mainnet at block 3,685,000. Holders can move transparent funds to new addresses using hash-based Bonsai signatures. Adoption is opt-in; existing addresses k",
     "link": "https://x.com/alt_layer/status/2133600860991053848#",
-    "score": 70,
+    "score": 64,
     "snippet": "PQ Tracker update | 17 December @Zcash’s NU8 upgrade is live on mainnet at block 3,685,000. Holders can move transparent funds to new addresses using hash-based Bonsai signatures. Adoption is opt-in; existing addresses keep their signing rules. https://pqtracker.xyz/updates",
     "regions": [],
     "primary_region": null,
@@ -257,7 +254,7 @@
     "id": "33f170c14a413400272f82ae41cb0d75ab894d1c",
     "title": "Bitcoin reclaims $45K as tech stocks rally, ECB raises rates",
     "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
-    "score": 65,
+    "score": 59,
     "snippet": "Bitcoin reclaims $45K as tech stocks rally, ECB raises rates",
     "regions": [
       "US",
@@ -286,7 +283,7 @@
     "id": "0ac1a996de8156ae5c3e2fd632d2e0a6d6fc61c0",
     "title": "Evernorth Holdings Expands XRP Treasury and Launches Active Yield Strategy",
     "link": "https://www.crowdfundinsider.com/2026/12/330392-evernorth-holdings-expands-xrp-treasury-and-launches-active-yield-strategy",
-    "score": 65,
+    "score": 59,
     "snippet": "Evernorth Holdings Expands XRP Treasury and Launches Active Yield Strategy",
     "regions": [],
     "primary_region": null,
@@ -340,58 +337,6 @@
     "coins": []
   },
   {
-    "id": "aa8a59a72e7acb18dab4b72a864b9a8623597bdc",
-    "title": "THE BLOCK: Solana core developers are targeting February 2027 to bring post-quantum asset security and consensus safety to mainnet, moving up the asset security timeline by a month and consensus safety by roughly nine mo",
-    "link": "https://x.com/TheBlockCo/status/2133615418116051312#",
-    "score": 55,
-    "snippet": "THE BLOCK: Solana core developers are targeting February 2027 to bring post-quantum asset security and consensus safety to mainnet, moving up the asset security timeline by a month and consensus safety by roughly nine months. The accelerated roadmap follows successful testing of a post-quantum proto",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-17T17:28:51.558000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "SOL"
-    ]
-  },
-  {
-    "id": "cd511b32e7c8e776b9ff1b813e8db4a1baf06b88",
-    "title": "THE BLOCK: MoneyGram and Crossmint completed a post-quantum digital signing transaction on the Stellar mainnet, demonstrating the use of quantum-resistant cryptography for global payments. The capability allows existing",
-    "link": "https://x.com/TheBlockCo/status/2133581226850259011#",
-    "score": 55,
-    "snippet": "THE BLOCK: MoneyGram and Crossmint completed a post-quantum digital signing transaction on the Stellar mainnet, demonstrating the use of quantum-resistant cryptography for global payments. The capability allows existing Stellar smart contract wallets to add post-quantum signers and remove traditiona",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-17T15:12:59.709000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "XLM"
-    ]
-  },
-  {
     "id": "83f153f9e5f5dbe3c7e86abcb696c9c516e62628",
     "title": "Crypto thefts double to US$10 billion in 2026 after record Binance heist, researchers say",
     "link": "https://www.businesstimes.com.sg/wealth/crypto-alternative-assets/crypto-thefts-double-us10-billion-2026-after-record-binance-heist-researchers-say",
@@ -421,84 +366,34 @@
     ]
   },
   {
-    "id": "004792e74e33d9a8bdf4186345a17d8829014814",
-    "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
-    "link": "https://www.channelnewsasia.com/business/crypto-thefts-double-10-billion-in-2026-after-record-binance-heist-researchers-say-6723426",
-    "score": 54,
-    "snippet": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+    "id": "76b4adaf7a80cb7fb260c7310b57a988f9c0b246",
+    "title": "$398.3 billion in represented real-world assets on Canton. @BSCNWire covers @RWA_xyz's Dec 13 reading and the role of Broadridge's Distributed Ledger Repo. Read the full piece. https://bsc.news/news/canton-network-rwa-va",
+    "link": "https://x.com/CantonNetwork/status/2133667549900607903#",
+    "score": 50,
+    "snippet": "$398.3 billion in represented real-world assets on Canton. @BSCNWire covers @RWA_xyz's Dec 13 reading and the role of Broadridge's Distributed Ledger Repo. Read the full piece. https://bsc.news/news/canton-network-rwa-value-398-billion",
     "regions": [
-      "APAC"
+      "US"
     ],
-    "primary_region": "APAC",
+    "primary_region": "US",
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
     "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:cna",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T14:04:37.396000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB"
-    ]
-  },
-  {
-    "id": "94a9f6cf3e699145adba9209f97c1c6d051e2c8a",
-    "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
-    "link": "https://www.reuters.com/legal/government/crypto-thefts-double-10-billion-2026-after-record-binance-heist-researchers-say-2026-12-17",
-    "score": 54,
-    "snippet": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "B",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:reuters",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T14:04:08.870000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB"
-    ]
-  },
-  {
-    "id": "c94fd6775dc16984b1a7b483f89e629247adba27",
-    "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-    "score": 50,
-    "snippet": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated ",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "B",
-    "consensus": 2,
-    "financial": 0,
     "matched_topics": [
       "Tokenized funds & RWA"
     ],
-    "feed_name": "theblock",
-    "source": "Google News RSS",
-    "published_at": "2026-12-17T17:00:00+00:00",
+    "feed_name": "tree:x:cantonnetwork",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-17T20:56:00.461000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
     "fulltext": true,
-    "origin": "rss+tree",
-    "coins": []
+    "origin": "tree",
+    "coins": [
+      "CC"
+    ]
   },
   {
     "id": "5b43fc9b6e88faf7fc66476028e1f9da026d0034",
@@ -527,112 +422,29 @@
     "coins": []
   },
   {
-    "id": "ac70693e0e3792ee552ad547ce1654b9528eece2",
-    "title": "THE BLOCK: Bitcoin rebounded above $45,000 as 24-hour liquidations topped $500 million, including at least $374 million in short positions, according to CoinGlass. LMAX Group's Joel Kruger said a break above $51,000 coul",
-    "link": "https://x.com/TheBlockCo/status/2133601520260374784#",
-    "score": 50,
-    "snippet": "THE BLOCK: Bitcoin rebounded above $45,000 as 24-hour liquidations topped $500 million, including at least $374 million in short positions, according to CoinGlass. LMAX Group's Joel Kruger said a break above $51,000 could open the door to a bitcoin:native rally beyond $60,000.",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 30,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-17T16:33:37.988000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BTC"
-    ]
-  },
-  {
-    "id": "22717a8ce8a9a3fc665f6baa10c25994e8f39ad0",
-    "title": "THE BLOCK: Bitcoin rebounded above $45,000 as 24-hour liquidations topped $500 million, including at least $374 million in short positions, according to CoinGlass. LMAX Group's Joel Kruger said a break above $51,000 coul",
-    "link": "https://x.com/TheBlockCo/status/2133601396696231978#",
-    "score": 50,
-    "snippet": "THE BLOCK: Bitcoin rebounded above $45,000 as 24-hour liquidations topped $500 million, including at least $374 million in short positions, according to CoinGlass. LMAX Group's Joel Kruger said a break above $51,000 could open the door to a $BTC rally beyond $60,000.",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 30,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-17T16:33:08.600000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BTC"
-    ]
-  },
-  {
-    "id": "2223461579062733e75f00c371fa803febc6ed6d",
-    "title": "Trump Stablecoin Sheds $3 Billion in Latest Hit to Crypto Empire",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/trump-stablecoin-sheds-3-billion-in-latest-hit-to-crypto-empire",
+    "id": "c94fd6775dc16984b1a7b483f89e629247adba27",
+    "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
     "score": 44,
-    "snippet": "Trump Stablecoin Sheds $3 Billion in Latest Hit to Crypto Empire",
+    "snippet": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated ",
     "regions": [],
     "primary_region": null,
     "category": "other",
     "source_tier": "B",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "tree:bloomberg",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T13:22:43.684000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": []
-  },
-  {
-    "id": "90ef085a70f4155257e175f3469f0988a24fbf06",
-    "title": "Crypto Exchanges Market Assessment and Forecast 2026-2036 | Set to Reach $80.87 Billion as Derivatives, Staking, and Tokenized Assets Fuel 10.8% CAGR",
-    "link": "https://www.globenewswire.com/news-release/2026/12/17/3423821/28124/en/crypto-exchanges-market-assessment-and-forecast-2026-2036-set-to-reach-80-87-billion-as-derivatives-staking-and-tokenized-assets-fuel-10-8-cagr.html",
-    "score": 40,
-    "snippet": "Crypto Exchanges Market Assessment and Forecast 2026-2036 | Set to Reach $80.87 Billion as Derivatives, Staking, and Tokenized Assets Fuel 10.8% CAGR",
-    "regions": [
-      "US",
-      "EU",
-      "APAC",
-      "LatAm"
-    ],
-    "primary_region": "APAC",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
+    "consensus": 2,
+    "financial": 0,
     "matched_topics": [
       "Tokenized funds & RWA"
     ],
-    "feed_name": "tree:gnw",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T16:10:07.933000+00:00",
+    "feed_name": "theblock",
+    "source": "Google News RSS",
+    "published_at": "2026-12-17T17:00:00+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
     "fulltext": true,
-    "origin": "tree",
+    "origin": "rss+tree",
     "coins": []
   },
   {
