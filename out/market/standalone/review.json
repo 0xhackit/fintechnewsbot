@@ -1,5 +1,33 @@
 [
   {
+    "id": "474d16812a1ce7e25fc1d14bd479f3fa0e646d0a",
+    "title": "NEW: Binance plans to launch a crypto exchange in Ukraine and apply for a license once the country's virtual assets law takes effect in July 2027, Binance regional executive Kirill Khomyakov told Forbes Ukraine.",
+    "link": "https://x.com/TheBlockCo/status/2133466568508211464#",
+    "score": 105,
+    "snippet": "NEW: Binance plans to launch a crypto exchange in Ukraine and apply for a license once the country's virtual assets law takes effect in July 2027, Binance regional executive Kirill Khomyakov told Forbes Ukraine.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-17T07:37:22.874000+00:00",
+    "verdict": "keep",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('license')",
+    "matched": "license",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BNB"
+    ]
+  },
+  {
     "id": "73639425328e5e1385dabe483873001b2ae19c47",
     "title": "THE BLOCK: The Ink Foundation has unveiled a preview of its upcoming $INK token, with a launch planned for the first quarter of 2027 and crypto exchange Kraken-parent Payward named as the network's first ecosystem partne",
     "link": "https://x.com/TheBlockCo/status/2133294131749507454#",
@@ -23,15 +51,76 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": []
+  },
+  {
+    "id": "086367bf72d0a68bfbcbbd6183ff365def5ae363",
+    "title": "ADI Foundation Announces Launch of BlackRock's BUIDL on ADI Chain",
+    "link": "https://securitize.io/press/ADI-Foundation-Announces-Launch-of-BlackRocks-BUIDL-on-ADI-Chain",
+    "score": 80,
+    "snippet": "ADI Foundation Announces Launch of BlackRock's BUIDL on ADI Chain",
+    "regions": [
+      "US",
+      "EU"
+    ],
+    "primary_region": "US",
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:securitize",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-17T07:51:24.792000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "ADI"
+    ]
+  },
+  {
+    "id": "be66343e9d9a222310a257ab6a152116a1265953",
+    "title": "THE BLOCK: Spot bitcoin ETFs recorded $1.06 billion in net outflows over the past five trading days after shedding another $281.63 million on Wednesday. Fidelity's FBTC led the day's outflows at $137.9 million, followed",
+    "link": "https://x.com/TheBlockCo/status/2133451283772379448#",
+    "score": 80,
+    "snippet": "THE BLOCK: Spot bitcoin ETFs recorded $1.06 billion in net outflows over the past five trading days after shedding another $281.63 million on Wednesday. Fidelity's FBTC led the day's outflows at $137.9 million, followed by BlackRock's IBIT at $120.81 million. Spot Ethereum ETFs…",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-17T06:36:38.790000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "IBIT",
+      "ETH",
+      "BTC"
+    ]
   },
   {
     "id": "2f9fa9fd61d57e4d17b959707ecf68598d35eb70",
     "title": "SEC Staff: Certain Onchain Lending Pool Activities Do Not Constitute Securities Offerings The SEC’s Division of Corporation Finance stated that permissionless lending of non-security crypto assets through smart contracts",
     "link": "https://x.com/WuBlockchain/status/2133321855872458956#",
-    "score": 80,
+    "score": 74,
     "snippet": "SEC Staff: Certain Onchain Lending Pool Activities Do Not Constitute Securities Offerings The SEC’s Division of Corporation Finance stated that permissionless lending of non-security crypto assets through smart contracts does not involve the offer or sale of securities, provided that the contracts a",
     "regions": [
       "US"
@@ -49,46 +138,73 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "IMX"
     ]
   },
   {
-    "id": "ffd4e7153ec86ece8e2e12011ab13c2fe9351cea",
-    "title": "NEW: @Coinbase launches tokenized versions of 11 @BlackRock iShares ETFs on Base, giving crypto-native investors 24/7 access to international equities, US Treasuries and commodities. Coinbase's tokenized securities offer",
-    "link": "https://x.com/CoinDesk/status/2133200499063017806#",
-    "score": 69,
-    "snippet": "NEW: @Coinbase launches tokenized versions of 11 @BlackRock iShares ETFs on Base, giving crypto-native investors 24/7 access to international equities, US Treasuries and commodities. Coinbase's tokenized securities offering has now surpassed $11B in cumulative trading volume since August.",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
+    "id": "e469478a5e408bd1e8e1f29d838a5cbceddcad8f",
+    "title": "Binance to Seek Ukrainian Crypto License and Launch Local Exchange in 2027 Binance plans to apply for a Ukrainian license and establish a local entity and trading platform under the country’s new crypto law, set to take",
+    "link": "https://x.com/WuBlockchain/status/2133426000541434227#",
+    "score": 70,
+    "snippet": "Binance to Seek Ukrainian Crypto License and Launch Local Exchange in 2027 Binance plans to apply for a Ukrainian license and establish a local entity and trading platform under the country’s new crypto law, set to take effect on July 1, 2027, regional head Kirill Khomyakov told Forbes Ukraine. User",
+    "regions": [],
+    "primary_region": null,
     "category": "product",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
     "matched_topics": [
-      "Tokenized funds & RWA",
       "Crypto-native fintech launches"
     ],
-    "feed_name": "tree:x:coindesk",
+    "feed_name": "tree:x:wublockchain",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-16T14:00:07.050000+00:00",
+    "published_at": "2026-12-17T04:56:10.682000+00:00",
+    "verdict": "keep",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('license')",
+    "matched": "license",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BNB"
+    ]
+  },
+  {
+    "id": "709892f52224cbfc5812277fa9435a0eab2b6e6f",
+    "title": "When should a startup bring in legal? Before any decision that’s expensive to reverse. That means incorporation, product design, a raise, a new market or a major feature. At launch, legal can mostly tell you what’s wrong",
+    "link": "https://x.com/BeamFDN/status/2133503583135936753#",
+    "score": 60,
+    "snippet": "When should a startup bring in legal? Before any decision that’s expensive to reverse. That means incorporation, product design, a raise, a new market or a major feature. At launch, legal can mostly tell you what’s wrong. At the whiteboard stage, it can still shape the product.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:beamfdn",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-17T10:04:27.820000+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('launches')",
-    "matched": "launches",
-    "fulltext": false,
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
+    "fulltext": true,
     "origin": "tree",
-    "coins": []
+    "coins": [
+      "BEAMX"
+    ]
   },
   {
     "id": "828d2ade6b54285350694f8de892239ea25114ed",
     "title": "The $6.39 billion Binance hack made 2026 a record year for the crypto market",
     "link": "https://tass.ru/ekonomika/28425303",
-    "score": 60,
+    "score": 54,
     "snippet": "The $6.39 billion Binance hack made 2026 a record year for the crypto market",
     "regions": [],
     "primary_region": null,
@@ -104,7 +220,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "BNB"
@@ -132,7 +248,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "BMT",
@@ -140,145 +256,10 @@
     ]
   },
   {
-    "id": "f5d8b0d8f135b1ab27249e6fa2bb86fec5086c09",
-    "title": "Introducing the Gnosis Token Launch",
-    "link": "https://www.gnosis.io/blog/introducing-the-gnosis-token-launch-3cc4cffb5098",
-    "score": 54,
-    "snippet": "Introducing the Gnosis Token Launch",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:gno",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-16T17:16:52.178000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": false,
-    "origin": "tree",
-    "coins": [
-      "GNO"
-    ]
-  },
-  {
-    "id": "be15a501e09877a9a6f8a4b78851e67885fcb03b",
-    "title": "Running a traditional or digital asset strategy and want to raise outside capital? Launch your fund in 4 weeks with Vault Street Funds. https://funds.vaultstreet.com",
-    "link": "https://x.com/Vault_St/status/2133235576203776480#",
-    "score": 54,
-    "snippet": "Running a traditional or digital asset strategy and want to raise outside capital? Launch your fund in 4 weeks with Vault Street Funds. https://funds.vaultstreet.com",
-    "regions": [],
-    "primary_region": null,
-    "category": "fundraising",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:vault_st",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-16T16:19:30.083000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": false,
-    "origin": "tree",
-    "coins": [
-      "RESOLV"
-    ]
-  },
-  {
-    "id": "0a717adfd6072676e0b1fbe95945212318ba006c",
-    "title": "Live now on @DefiantNews: Aptos Labs CEO @AveryChing joins host @CamiRusso, Project Eleven's @apruden08, and Zcash co-inventor @secparam on quantum, AI, and crypto agility. AIP-137 post-quantum signatures are live on @Ap",
-    "link": "https://x.com/AptosLabs/status/2133234888061157752#",
-    "score": 54,
-    "snippet": "Live now on @DefiantNews: Aptos Labs CEO @AveryChing joins host @CamiRusso, Project Eleven's @apruden08, and Zcash co-inventor @secparam on quantum, AI, and crypto agility. AIP-137 post-quantum signatures are live on @Aptos testnet, with mainnet subject to a governance vote. The Move Prover, built b",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:aptoslabs",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-16T16:16:46.185000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": false,
-    "origin": "tree",
-    "coins": [
-      "APT",
-      "ZEC"
-    ]
-  },
-  {
-    "id": "69bb8c07f8d1f75d45745f4704fb750bcc523d67",
-    "title": "THE BLOCK: Bitcoin has stalled below $44,000 as U.S. spot bitcoin ETFs recorded nearly $778 million in net outflows over four trading days, reversing most of the previous three days' inflows. QCP said the rebound lacked",
-    "link": "https://x.com/TheBlockCo/status/2133216465050362216#",
-    "score": 54,
-    "snippet": "THE BLOCK: Bitcoin has stalled below $44,000 as U.S. spot bitcoin ETFs recorded nearly $778 million in net outflows over four trading days, reversing most of the previous three days' inflows. QCP said the rebound lacked sustained buying, while LMAX's Joel Kruger flagged $46,100…",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 30,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-16T15:03:33.610000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": false,
-    "origin": "tree",
-    "coins": [
-      "BTC"
-    ]
-  },
-  {
-    "id": "034ce2bd889bda5d6d7ccddf05a61978bd991405",
-    "title": "Securitize Brings HINC, STAC and HLSCOPE to Injective, Including a Fund Built With $2.2 Trillion Asset Manager BNY",
-    "link": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
-    "score": 54,
-    "snippet": "Securitize Brings HINC, STAC and HLSCOPE to Injective, Including a Fund Built With $2.2 Trillion Asset Manager BNY",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 50,
-    "matched_topics": [],
-    "feed_name": "tree:inj",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-16T14:54:55.728000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": false,
-    "origin": "tree",
-    "coins": [
-      "INJ"
-    ]
-  },
-  {
     "id": "c6f7db47557924ad769a82946b886bd24be7be3c",
     "title": "Robinhood Pursues Crypto Custody With National Trust Bank Application",
     "link": "https://www.pymnts.com/legal/bank-regulation/2026/robinhood-targets-crypto-custody-with-national-trust-bank-application/",
-    "score": 50,
+    "score": 44,
     "snippet": "Robinhood aims to form a national trust bank, according to a filing posted by the Office of the Comptroller of the Currency (OCC). The proposed Robinhood National Trust Bank would provide fiduciary crypto asset custody and related services such as customer-directed transactional services to Robinhoo",
     "regions": [
       "US"
@@ -296,41 +277,9 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "rss+tree",
     "coins": []
-  },
-  {
-    "id": "7cfeb9e994c1deccbafd5b9a837d26dd89bf4b4c",
-    "title": "THE BLOCK: South Korea's Shinhan Asset Management has joined DTCC's DTC Digital Assets Solutions Industry Working Group to discuss tokenization and digital asset market infrastructure. Other participants include BlackRoc",
-    "link": "https://x.com/TheBlockCo/status/2133374292813562220#",
-    "score": 50,
-    "snippet": "THE BLOCK: South Korea's Shinhan Asset Management has joined DTCC's DTC Digital Assets Solutions Industry Working Group to discuss tokenization and digital asset market infrastructure. Other participants include BlackRock, Circle, and Ethereum Institutional.",
-    "regions": [
-      "US",
-      "APAC"
-    ],
-    "primary_region": "APAC",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Tokenized funds & RWA"
-    ],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-17T01:30:42.618000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": false,
-    "origin": "tree",
-    "coins": [
-      "ETH"
-    ]
   },
   {
     "id": "9df6cf99a3e8151f962e0308bf8aff80c5614b45",
@@ -356,7 +305,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "rss",
     "coins": []
   },
@@ -380,10 +329,37 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "ARB"
     ]
+  },
+  {
+    "id": "fa16a2abd104651e73f637c0b4cd09a41c3c66e6",
+    "title": "SoftBank- and a16z-Backed Provable Launches Private Trading Platform for Tokenized US Stocks, Starting With Nvidia - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44dGk1UG1SalRZd25DMTg3RU9RcnM0YmRJY3hYZF9DZ0FlcjQyTjVHbndIRnNxWVVNMWtyVVh0S0VRcXZ2RFhDZWZKbWRWUzVnU0RWWXd6VGU1al9CMUpJOWFIc0xPRGtJZ0Q3eUZkSTd3Mm56aFE?oc=5",
+    "score": 39,
+    "snippet": "SoftBank- and a16z-Backed Provable Launches Private Trading Platform for Tokenized US Stocks, Starting With Nvidia BigGo Finance",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tokenized_funds_rwa",
+    "source": "Google News RSS",
+    "published_at": "2026-12-17T01:35:00+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launches')",
+    "matched": "launches",
+    "fulltext": false,
+    "origin": "rss",
+    "coins": []
   }
 ]

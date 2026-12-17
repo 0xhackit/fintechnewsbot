@@ -1,30 +1,59 @@
 [
   {
-    "id": "fb462684a4ec0160241daf36ab007c093995c2c5",
-    "title": "November 2026 Exchange Derivatives Volume Report: total $3.76 trillion, MoM decreased 4.3%, futures/spot ratio 7.06x According to data compiled by WuBlockchain, derivatives trading volume across 12 major exchanges totale",
-    "link": "https://x.com/WuBlockchain/status/2133238797848728047#",
-    "score": 54,
-    "snippet": "November 2026 Exchange Derivatives Volume Report: total $3.76 trillion, MoM decreased 4.3%, futures/spot ratio 7.06x According to data compiled by WuBlockchain, derivatives trading volume across 12 major exchanges totaled approximately $3.76 trillion in November 2026, down 4.3% month over month. Bin",
-    "regions": [],
-    "primary_region": null,
+    "id": "e437732f4b2af529ed1e845dde41c8efc1a91d13",
+    "title": "SEC Publishes Broker-Dealer Financial Responsibility Rules for Tokenized Securities and Non-Security Crypto Assets",
+    "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security?type=content",
+    "score": 90,
+    "snippet": "SEC Publishes Broker-Dealer Financial Responsibility Rules for Tokenized Securities and Non-Security Crypto Assets",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "regulation",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "tree:usgov",
+    "source": "TreeOfAlpha/usGov",
+    "published_at": "2026-12-17T09:55:20.870000+00:00",
+    "verdict": "kill",
+    "axis": "policy",
+    "reason": "policy/rule-making, not a concrete action ('rules')",
+    "matched": "rules",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": []
+  },
+  {
+    "id": "735946b3e57e0ec02adb1500bed34cbe68c7e6ff",
+    "title": "U.S. Bitcoin and Ether ETFs See $294 Million in Outflows, Led by Fidelity’s FBTC According to SoSoValue, U.S. spot Bitcoin ETFs recorded $282 million in net outflows on December 16, led by Fidelity’s FBTC with $138 milli",
+    "link": "https://x.com/WuBlockchain/status/2133457562251268588#",
+    "score": 60,
+    "snippet": "U.S. Bitcoin and Ether ETFs See $294 Million in Outflows, Led by Fidelity’s FBTC According to SoSoValue, U.S. spot Bitcoin ETFs recorded $282 million in net outflows on December 16, led by Fidelity’s FBTC with $138 million. FBTC is the second-largest U.S. spot Bitcoin ETF by assets under management.",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 50,
+    "financial": 30,
     "matched_topics": [],
     "feed_name": "tree:x:wublockchain",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-16T16:32:18.157000+00:00",
+    "published_at": "2026-12-17T07:01:35.756000+00:00",
     "verdict": "kill",
-    "axis": "low_signal",
-    "reason": "low-signal stat/promo ('according to data')",
-    "matched": "according to data",
+    "axis": "commentary",
+    "reason": "commentary/opinion framing ('see')",
+    "matched": "see",
     "fulltext": false,
     "origin": "tree",
     "coins": [
-      "HYPE",
-      "BNB",
-      "OKB"
+      "BTC",
+      "ETH"
     ]
   }
 ]
