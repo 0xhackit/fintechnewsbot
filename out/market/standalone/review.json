@@ -3,7 +3,7 @@
     "id": "2c700738aa9504881bd64068b30481d895b9897e",
     "title": "THE BLOCK: Crypto exchange operator Bullish $BLSH said it had secured all required regulatory approvals for its $4.2 billion acquisition of transfer agent Equiniti. The deal, aimed at building infrastructure for tokenize",
     "link": "https://x.com/TheBlockCo/status/2133565360913707123#",
-    "score": 120,
+    "score": 114,
     "snippet": "THE BLOCK: Crypto exchange operator Bullish $BLSH said it had secured all required regulatory approvals for its $4.2 billion acquisition of transfer agent Equiniti. The deal, aimed at building infrastructure for tokenized equities, is expected to close on Jan. 6, 2027.",
     "regions": [],
     "primary_region": null,
@@ -29,7 +29,7 @@
     "id": "eb6637e8cc3a38e711b25c165e8d2076a8b20df4",
     "title": "EXCLUSIVE: Kraken parent @Payward is launching a platform to help private companies raise money through tokenization without going public. Dubbed xPO, a play on IPOs, the platform has three companies lined up for January",
     "link": "https://x.com/CoinDesk/status/2133548926846267764#",
-    "score": 120,
+    "score": 114,
     "snippet": "EXCLUSIVE: Kraken parent @Payward is launching a platform to help private companies raise money through tokenization without going public. Dubbed xPO, a play on IPOs, the platform has three companies lined up for January offerings targeting over $1 billion in combined fundraising. @sndr_krisztian re",
     "regions": [
       "US"
@@ -58,10 +58,12 @@
     "id": "a44635a359ebeffd3237a2616a452956b8722669",
     "title": "BREAKING: @Payward launches xStocks Private Markets (xPO) on Solana, with three firms already lined up as first issuers aiming to raise $1 billion. Unlocking global access to the world’s capital markets, now including pr",
     "link": "https://x.com/solana/status/2133559343216050327#",
-    "score": 100,
+    "score": 94,
     "snippet": "BREAKING: @Payward launches xStocks Private Markets (xPO) on Solana, with three firms already lined up as first issuers aiming to raise $1 billion. Unlocking global access to the world’s capital markets, now including private companies.",
-    "regions": [],
-    "primary_region": null,
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
     "category": "fundraising",
     "source_tier": "C",
     "consensus": 1,
@@ -84,10 +86,94 @@
     ]
   },
   {
+    "id": "bc76402b5ebe67a4e16ed64ec88e7789354922be",
+    "title": "WisdomTree gets SEC staff no-action letter for tokenized ETF",
+    "link": "https://www.dlnews.com/articles/regulation/wisdomtree-gets-sec-staff-no-action-letter-for-tokenized-etf/",
+    "score": 90,
+    "snippet": "WisdomTree’s proposed ETF would let investors move shares between brokerage accounts and approved crypto wallets. The SEC staff letter does not grant fund approval.",
+    "regions": [
+      "US",
+      "EU"
+    ],
+    "primary_region": "US",
+    "category": "regulation",
+    "source_tier": "B",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "dlnews",
+    "source": "Google News RSS",
+    "published_at": "2026-12-17T19:25:49+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "rss",
+    "coins": []
+  },
+  {
+    "id": "fd8574e7600f6c2e483ecea4434fc32b9380eb40",
+    "title": "## Zcash Shielded News | Vol.48 :: :: Fact of the Week 💡 :: - NU8 Reshapes Zcash’s Funding Model With NU8 active on Mainnet, the 8% share of the block subsidy previously allocated to Zcash Community Grants is now directe",
+    "link": "https://discord.com/channels/978714252934258779/1101553339755413564/1583183236639490120",
+    "score": 80,
+    "snippet": "## Zcash Shielded News | Vol.48 :: :: Fact of the Week 💡 :: - NU8 Reshapes Zcash’s Funding Model With NU8 active on Mainnet, the 8% share of the block subsidy previously allocated to Zcash Community Grants is now directed to the Future Dev and Legal Defense Fund Lockbox under ZIP 1018. While this en",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [],
+    "feed_name": "tree:x:zcash",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-17T18:05:00.266000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "ZEC"
+    ]
+  },
+  {
+    "id": "0389a4e8d5408f4e6f7a924c64fb5b4c6a51fd07",
+    "title": "Payward launches xPO on Solana, targeting $1 billion in private company token sales",
+    "link": "https://www.thestreet.com/crypto/markets/payward-launches-xpo-on-solana-targeting-1-billion-in-private-company-token-sales",
+    "score": 75,
+    "snippet": "Payward launches xPO on Solana, targeting $1 billion in private company token sales",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:the street",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-17T18:42:39.921000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launches')",
+    "matched": "launches",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "SOL"
+    ]
+  },
+  {
     "id": "5a2add06e66782d6e9b65217e66a428189db09c7",
     "title": "NEW: AWS (@awscloud) publishes an official reference architecture for building verifiable controls for tokenized assets powered by Chainlink. Millions of devs & hundreds of thousands of businesses worldwide are now enabl",
     "link": "https://x.com/chainlink/status/2133568080370450759#",
-    "score": 80,
+    "score": 74,
     "snippet": "NEW: AWS (@awscloud) publishes an official reference architecture for building verifiable controls for tokenized assets powered by Chainlink. Millions of devs & hundreds of thousands of businesses worldwide are now enabled to launch tokenized funds, equities, and more backed by verified data. @AWS_P",
     "regions": [],
     "primary_region": null,
@@ -168,10 +254,67 @@
     ]
   },
   {
+    "id": "33f170c14a413400272f82ae41cb0d75ab894d1c",
+    "title": "Bitcoin reclaims $45K as tech stocks rally, ECB raises rates",
+    "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
+    "score": 65,
+    "snippet": "Bitcoin reclaims $45K as tech stocks rally, ECB raises rates",
+    "regions": [
+      "US",
+      "EU"
+    ],
+    "primary_region": "EU",
+    "category": "regulation",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [],
+    "feed_name": "tree:cointelegraph",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-17T17:36:05.334000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BTC"
+    ]
+  },
+  {
+    "id": "0ac1a996de8156ae5c3e2fd632d2e0a6d6fc61c0",
+    "title": "Evernorth Holdings Expands XRP Treasury and Launches Active Yield Strategy",
+    "link": "https://www.crowdfundinsider.com/2026/12/330392-evernorth-holdings-expands-xrp-treasury-and-launches-active-yield-strategy",
+    "score": 65,
+    "snippet": "Evernorth Holdings Expands XRP Treasury and Launches Active Yield Strategy",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:crowdfundinsider",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-17T17:35:49.279000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launches')",
+    "matched": "launches",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "XRP"
+    ]
+  },
+  {
     "id": "e094d490039c64702e67f1b388329d898ae23b5f",
     "title": "THE BLOCK: Payward is launching xPO, a tokenization platform that gives eligible investors economic exposure to shares in private companies through blockchain-based tokens backed 1:1 by shares held in separate legal enti",
     "link": "https://x.com/TheBlockCo/status/2133567152427049400#",
-    "score": 65,
+    "score": 59,
     "snippet": "THE BLOCK: Payward is launching xPO, a tokenization platform that gives eligible investors economic exposure to shares in private companies through blockchain-based tokens backed 1:1 by shares held in separate legal entities. The first three offerings are expected in January 2027, with Payward targe",
     "regions": [
       "US"
@@ -197,94 +340,11 @@
     "coins": []
   },
   {
-    "id": "83f153f9e5f5dbe3c7e86abcb696c9c516e62628",
-    "title": "Crypto thefts double to US$10 billion in 2026 after record Binance heist, researchers say",
-    "link": "https://www.businesstimes.com.sg/wealth/crypto-alternative-assets/crypto-thefts-double-us10-billion-2026-after-record-binance-heist-researchers-say",
-    "score": 60,
-    "snippet": "Crypto thefts double to US$10 billion in 2026 after record Binance heist, researchers say",
-    "regions": [
-      "US",
-      "EU"
-    ],
-    "primary_region": "US",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:business times sg",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T14:26:43.803000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB"
-    ]
-  },
-  {
-    "id": "004792e74e33d9a8bdf4186345a17d8829014814",
-    "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
-    "link": "https://www.channelnewsasia.com/business/crypto-thefts-double-10-billion-in-2026-after-record-binance-heist-researchers-say-6723426",
-    "score": 60,
-    "snippet": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
-    "regions": [
-      "APAC"
-    ],
-    "primary_region": "APAC",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:cna",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T14:04:37.396000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB"
-    ]
-  },
-  {
-    "id": "94a9f6cf3e699145adba9209f97c1c6d051e2c8a",
-    "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
-    "link": "https://www.reuters.com/legal/government/crypto-thefts-double-10-billion-2026-after-record-binance-heist-researchers-say-2026-12-17",
-    "score": 60,
-    "snippet": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "B",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:reuters",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T14:04:08.870000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BNB"
-    ]
-  },
-  {
-    "id": "396b29c9ae78a109975c72d8de1b03e36e62894e",
-    "title": "Introducing Hooke Hardfork: Testnet Changes & Post-Quantum Security",
-    "link": "https://www.bnbchain.org/en/blog/introducing-hooke-hardfork-testnet-changes-post-quantum-security",
-    "score": 60,
-    "snippet": "Introducing Hooke Hardfork: Testnet Changes & Post-Quantum Security",
+    "id": "aa8a59a72e7acb18dab4b72a864b9a8623597bdc",
+    "title": "THE BLOCK: Solana core developers are targeting February 2027 to bring post-quantum asset security and consensus safety to mainnet, moving up the asset security timeline by a month and consensus safety by roughly nine mo",
+    "link": "https://x.com/TheBlockCo/status/2133615418116051312#",
+    "score": 55,
+    "snippet": "THE BLOCK: Solana core developers are targeting February 2027 to bring post-quantum asset security and consensus safety to mainnet, moving up the asset security timeline by a month and consensus safety by roughly nine months. The accelerated roadmap follows successful testing of a post-quantum proto",
     "regions": [],
     "primary_region": null,
     "category": "product",
@@ -292,9 +352,9 @@
     "consensus": 1,
     "financial": 0,
     "matched_topics": [],
-    "feed_name": "tree:bnb",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T12:24:01.807000+00:00",
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-17T17:28:51.558000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
@@ -302,7 +362,7 @@
     "fulltext": true,
     "origin": "tree",
     "coins": [
-      "BNB"
+      "SOL"
     ]
   },
   {
@@ -332,32 +392,139 @@
     ]
   },
   {
-    "id": "709892f52224cbfc5812277fa9435a0eab2b6e6f",
-    "title": "When should a startup bring in legal? Before any decision that’s expensive to reverse. That means incorporation, product design, a raise, a new market or a major feature. At launch, legal can mostly tell you what’s wrong",
-    "link": "https://x.com/BeamFDN/status/2133503583135936753#",
+    "id": "83f153f9e5f5dbe3c7e86abcb696c9c516e62628",
+    "title": "Crypto thefts double to US$10 billion in 2026 after record Binance heist, researchers say",
+    "link": "https://www.businesstimes.com.sg/wealth/crypto-alternative-assets/crypto-thefts-double-us10-billion-2026-after-record-binance-heist-researchers-say",
     "score": 54,
-    "snippet": "When should a startup bring in legal? Before any decision that’s expensive to reverse. That means incorporation, product design, a raise, a new market or a major feature. At launch, legal can mostly tell you what’s wrong. At the whiteboard stage, it can still shape the product.",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
+    "snippet": "Crypto thefts double to US$10 billion in 2026 after record Binance heist, researchers say",
+    "regions": [
+      "US",
+      "EU"
+    ],
+    "primary_region": "US",
+    "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:beamfdn",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-17T10:04:27.820000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:business times sg",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-17T14:26:43.803000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
     "fulltext": true,
     "origin": "tree",
     "coins": [
-      "BEAMX"
+      "BNB"
     ]
+  },
+  {
+    "id": "004792e74e33d9a8bdf4186345a17d8829014814",
+    "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+    "link": "https://www.channelnewsasia.com/business/crypto-thefts-double-10-billion-in-2026-after-record-binance-heist-researchers-say-6723426",
+    "score": 54,
+    "snippet": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+    "regions": [
+      "APAC"
+    ],
+    "primary_region": "APAC",
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:cna",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-17T14:04:37.396000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BNB"
+    ]
+  },
+  {
+    "id": "94a9f6cf3e699145adba9209f97c1c6d051e2c8a",
+    "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+    "link": "https://www.reuters.com/legal/government/crypto-thefts-double-10-billion-2026-after-record-binance-heist-researchers-say-2026-12-17",
+    "score": 54,
+    "snippet": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "B",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:reuters",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-17T14:04:08.870000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BNB"
+    ]
+  },
+  {
+    "id": "c94fd6775dc16984b1a7b483f89e629247adba27",
+    "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+    "score": 50,
+    "snippet": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated ",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "B",
+    "consensus": 2,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "theblock",
+    "source": "Google News RSS",
+    "published_at": "2026-12-17T17:00:00+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "rss+tree",
+    "coins": []
+  },
+  {
+    "id": "5b43fc9b6e88faf7fc66476028e1f9da026d0034",
+    "title": "Tether's $526 Million Case Exposes Battle Over Crypto Freezes",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/tether-s-526-million-case-exposes-battle-over-crypto-freezes",
+    "score": 50,
+    "snippet": "Tether's $526 Million Case Exposes Battle Over Crypto Freezes",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "B",
+    "consensus": 1,
+    "financial": 30,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "tree:bloomberg",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-17T18:33:55.522000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": []
   },
   {
     "id": "ac70693e0e3792ee552ad547ce1654b9528eece2",
@@ -412,36 +579,10 @@
     ]
   },
   {
-    "id": "3388c1f34cc58b500b8a1467a1032b9df6ebf3ac",
-    "title": "THE BLOCK: BONK treasury company Bonk, Inc. stands to receive up to $28.7 million following a $95.8 million jury verdict over the theft of its legacy blood alcohol-reducing beverage formula. The company, formerly known a",
-    "link": "https://x.com/TheBlockCo/status/2133570576354775304#",
-    "score": 50,
-    "snippet": "THE BLOCK: BONK treasury company Bonk, Inc. stands to receive up to $28.7 million following a $95.8 million jury verdict over the theft of its legacy blood alcohol-reducing beverage formula. The company, formerly known as Safety Shot, has not indicated whether it would use any of the proceeds to acq",
-    "regions": [],
-    "primary_region": null,
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-17T14:30:40.287000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BONK"
-    ]
-  },
-  {
     "id": "2223461579062733e75f00c371fa803febc6ed6d",
     "title": "Trump Stablecoin Sheds $3 Billion in Latest Hit to Crypto Empire",
     "link": "https://www.bloomberg.com/news/articles/2026-12-17/trump-stablecoin-sheds-3-billion-in-latest-hit-to-crypto-empire",
-    "score": 50,
+    "score": 44,
     "snippet": "Trump Stablecoin Sheds $3 Billion in Latest Hit to Crypto Empire",
     "regions": [],
     "primary_region": null,
@@ -461,90 +602,6 @@
     "matched": null,
     "fulltext": true,
     "origin": "tree",
-    "coins": []
-  },
-  {
-    "id": "9df6cf99a3e8151f962e0308bf8aff80c5614b45",
-    "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-    "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-    "score": 44,
-    "snippet": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "regulation",
-    "source_tier": "B",
-    "consensus": 2,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "theblock",
-    "source": "Google News RSS",
-    "published_at": "2026-12-16T19:21:42+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "rss",
-    "coins": []
-  },
-  {
-    "id": "01053579c03ad12203677863a033f3596ee029fb",
-    "title": "tZERO and Circle plan USDC settlement for tokenised securities - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVhvbDhmZW1tQkpxU0N6OC1fdnZKYTdSSm9uQnhGYkVUNzZuWFI4dVVlaTRZVEtibTljQlpTS1J1R1ZxQ3RxcWpUQXBkWXRrOWpaTjlGV3ZmcEI1TjA3NzJXZkdQNHlqaUFWUVBFVmFxbVY5RFdCQlBETHJpMjRNQU8tQWFhWm9jZGxrWlN3VzljajNfenpHeE9MelJRNkU?oc=5",
-    "score": 40,
-    "snippet": "tZERO and Circle plan USDC settlement for tokenised securities Yahoo Finance",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "stablecoin_adoption",
-    "source": "Google News RSS",
-    "published_at": "2026-12-17T14:35:20+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('settlement')",
-    "matched": "settlement",
-    "fulltext": false,
-    "origin": "rss",
-    "coins": []
-  },
-  {
-    "id": "9a07f15878b794a002391460e0807a874549ac59",
-    "title": "Extended agrees deal with Circle covering USDC settlement on Arc - The Paypers",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk1tdTZSeGR3QmFBd2JFX2h0bGw0SDRyem5RMngtOUpxOUIxejk2aVhManhxdFc0cjZQZXZwZjJZZEllYlpTd2lZWlhJV20wN19DSHlsM1N0S1hOd1VBTUluVldsaGZ4SDVuUy0yVGlIZk9zdnFtVzA2RFVCNEVIcEdYV1lXaUZId2ZwbVd5dXpsUzkyekRTeEU5WllHb1pqZWZ1M016TmE3NjJXM1JuV1hGUQ?oc=5",
-    "score": 40,
-    "snippet": "Extended agrees deal with Circle covering USDC settlement on Arc The Paypers",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "stablecoin_adoption",
-    "source": "Google News RSS",
-    "published_at": "2026-12-17T12:22:42+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('settlement')",
-    "matched": "settlement",
-    "fulltext": false,
-    "origin": "rss",
     "coins": []
   },
   {
@@ -570,37 +627,6 @@
     "feed_name": "tree:gnw",
     "source": "TreeOfAlpha/Blogs",
     "published_at": "2026-12-17T16:10:07.933000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": []
-  },
-  {
-    "id": "248506ec4783d7c41c29f2a2c6ab13c8c78d04e5",
-    "title": "Custom Smart Contract Development Services Market Forecast 2026-2032 | AI, Tokenization, and Enterprise Blockchain Drive 8.92% CAGR Toward USD 3.51 Billion",
-    "link": "https://www.globenewswire.com/news-release/2026/12/17/3423662/28124/en/custom-smart-contract-development-services-market-forecast-2026-2032-ai-tokenization-and-enterprise-blockchain-drive-8-92-cagr-toward-usd-3-51-billion.html",
-    "score": 40,
-    "snippet": "Custom Smart Contract Development Services Market Forecast 2026-2032 | AI, Tokenization, and Enterprise Blockchain Drive 8.92% CAGR Toward USD 3.51 Billion",
-    "regions": [
-      "US",
-      "EU",
-      "APAC",
-      "LatAm"
-    ],
-    "primary_region": "APAC",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [
-      "Tokenized funds & RWA"
-    ],
-    "feed_name": "tree:gnw",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T14:37:05.903000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
