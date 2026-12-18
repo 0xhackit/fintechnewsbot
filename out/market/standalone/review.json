@@ -23,7 +23,33 @@
     "axis": "market_event",
     "reason": "concrete market event ('launches')",
     "matched": "launches",
-    "fulltext": true,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": []
+  },
+  {
+    "id": "0c8761680865d7b360df3a7bdd1e0f04eed18b86",
+    "title": "THE BLOCK: A Colorado federal judge exempted Tether from freezing wallets estimated to hold $526 million after the USDT issuer challenged a temporary restraining order in a human trafficking lawsuit linked to Southeast A",
+    "link": "https://x.com/TheBlockCo/status/2133795493960687689#",
+    "score": 85,
+    "snippet": "THE BLOCK: A Colorado federal judge exempted Tether from freezing wallets estimated to hold $526 million after the USDT issuer challenged a temporary restraining order in a human trafficking lawsuit linked to Southeast Asian scam operations, according to court filings.",
+    "regions": [],
+    "primary_region": null,
+    "category": "regulation",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 30,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-18T05:24:24.805000+00:00",
+    "verdict": "keep",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('lawsuit')",
+    "matched": "lawsuit",
+    "fulltext": false,
     "origin": "tree",
     "coins": []
   },
@@ -34,8 +60,7 @@
     "score": 84,
     "snippet": "WisdomTree’s proposed ETF would let investors move shares between brokerage accounts and approved crypto wallets. The SEC staff letter does not grant fund approval.",
     "regions": [
-      "US",
-      "EU"
+      "US"
     ],
     "primary_region": "US",
     "category": "regulation",
@@ -53,7 +78,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "rss",
     "coins": []
   },
@@ -80,17 +105,46 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "GENIUS"
     ]
   },
   {
+    "id": "d04931ee251a8be41b772fcb94b3d7a10bbe25bd",
+    "title": "THE BLOCK: Solana treasury firm Forward Industries $FWDI reported a preliminary net loss of $548 million for fiscal 2026 despite posting a $389.7 million profit in its fourth quarter. The company said much of its fiscal",
+    "link": "https://x.com/TheBlockCo/status/2133860822489223198#",
+    "score": 80,
+    "snippet": "THE BLOCK: Solana treasury firm Forward Industries $FWDI reported a preliminary net loss of $548 million for fiscal 2026 despite posting a $389.7 million profit in its fourth quarter. The company said much of its fiscal fourth-quarter fair value gains had since reversed amid…",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 30,
+    "matched_topics": [
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-18T09:44:00.428000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "FWDI",
+      "SOL"
+    ]
+  },
+  {
     "id": "5e5c35330ff2e5362e758f6dac6a02c9cd7da188",
     "title": "THE BLOCK: Toronto-based Blockchain Venture Capital Inc. has entered into a strategic cooperation and earn-out agreement with Shin Nieh Group. The two will cooperate on tokenized asset management opportunities, targeting",
     "link": "https://x.com/TheBlockCo/status/2133727713269809588#",
-    "score": 80,
+    "score": 74,
     "snippet": "THE BLOCK: Toronto-based Blockchain Venture Capital Inc. has entered into a strategic cooperation and earn-out agreement with Shin Nieh Group. The two will cooperate on tokenized asset management opportunities, targeting $10 billion in tokenized AUM.",
     "regions": [],
     "primary_region": null,
@@ -108,7 +162,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": []
   },
@@ -132,38 +186,39 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "ZEC"
     ]
   },
   {
-    "id": "18ba8b5997ab8f02dc09be8fe3156a80d4349577",
-    "title": "Six years ago today The Graph did a thing: https://thegraph.com/blog/the-graph-network-launches-mainnet/?utm_source=twitter&utm_medium=social&utm_campaign=graph-6th-birthday&utm_content=x-birthday-reply What was the firs",
-    "link": "https://x.com/graphprotocol/status/2133744054017888644#",
+    "id": "d04824a985775e195e76f98cdb403842e554e966",
+    "title": "Largest Solana Treasury Firm Forward Industries Reports $548M Net Loss for Fiscal 2026 Forward Industries (NASDAQ: FWDI), the world’s largest Solana treasury firm, reported a preliminary net loss of $548 million for fisc",
+    "link": "https://x.com/WuBlockchain/status/2133868660976693282#",
     "score": 70,
-    "snippet": "Six years ago today The Graph did a thing: https://thegraph.com/blog/the-graph-network-launches-mainnet/?utm_source=twitter&utm_medium=social&utm_campaign=graph-6th-birthday&utm_content=x-birthday-reply What was the first Subgraph you deployed, queried or indexed? Tell us below.",
+    "snippet": "Largest Solana Treasury Firm Forward Industries Reports $548M Net Loss for Fiscal 2026 Forward Industries (NASDAQ: FWDI), the world’s largest Solana treasury firm, reported a preliminary net loss of $548 million for fiscal 2026. Its SOL and SOL equivalent holdings fell 2.9% from November 9 to 8.48 m",
     "regions": [],
     "primary_region": null,
-    "category": "product",
+    "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 0,
+    "financial": 30,
     "matched_topics": [
-      "Crypto-native fintech launches"
+      "Tokenized funds & RWA"
     ],
-    "feed_name": "tree:x:graphprotocol",
+    "feed_name": "tree:x:wublockchain",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-18T02:00:00.452000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launches')",
-    "matched": "launches",
-    "fulltext": true,
+    "published_at": "2026-12-18T10:15:09.212000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "GRT"
+      "FWDI",
+      "SOL"
     ]
   },
   {
@@ -195,34 +250,35 @@
     ]
   },
   {
-    "id": "b39af2671f2e1293d59c0b56c271a73c7eec77bb",
-    "title": "THE BLOCK: Coinbase Australia has launched perpetual and dated futures for eligible retail customers. The contracts cover crypto, equities and commodities, allowing traders to take price exposure without owning the under",
-    "link": "https://x.com/TheBlockCo/status/2133730746473107641#",
+    "id": "b090f65e2af6dd0b6df18cbb3aa28ad1030eb0e7",
+    "title": "NEW: French retail giant Carrefour completed its first cross-border stablecoin transfer using Circle's $USDC between its French headquarters and an Asian subsidiary, according to local media. MiCA-licensed crypto payment",
+    "link": "https://x.com/TheBlockCo/status/2133856553082192322#",
     "score": 65,
-    "snippet": "THE BLOCK: Coinbase Australia has launched perpetual and dated futures for eligible retail customers. The contracts cover crypto, equities and commodities, allowing traders to take price exposure without owning the underlying assets. $COIN",
+    "snippet": "NEW: French retail giant Carrefour completed its first cross-border stablecoin transfer using Circle's $USDC between its French headquarters and an Asian subsidiary, according to local media. MiCA-licensed crypto payments provider Fipto and treasury management firm Kyriba helped facilitate the trans",
     "regions": [
       "US",
-      "APAC"
+      "EU"
     ],
     "primary_region": "US",
-    "category": "product",
+    "category": "regulation",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
     "matched_topics": [
+      "Stablecoin adoption",
       "Crypto-native fintech launches"
     ],
     "feed_name": "tree:x:theblockco",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-18T01:07:07.836000+00:00",
+    "published_at": "2026-12-18T09:27:02.500000+00:00",
     "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launched')",
-    "matched": "launched",
-    "fulltext": true,
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('licensed')",
+    "matched": "licensed",
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "COIN"
+      "USDC"
     ]
   },
   {
@@ -254,37 +310,124 @@
     "coins": []
   },
   {
-    "id": "41981ce1b245ffe0ea720797dd78488537787777",
-    "title": "PQ Tracker update | 17 December @Zcash’s NU8 upgrade is live on mainnet at block 3,685,000. Holders can move transparent funds to new addresses using hash-based Bonsai signatures. Adoption is opt-in; existing addresses k",
-    "link": "https://x.com/alt_layer/status/2133600860991053848#",
+    "id": "18ba8b5997ab8f02dc09be8fe3156a80d4349577",
+    "title": "Six years ago today The Graph did a thing: https://thegraph.com/blog/the-graph-network-launches-mainnet/?utm_source=twitter&utm_medium=social&utm_campaign=graph-6th-birthday&utm_content=x-birthday-reply What was the firs",
+    "link": "https://x.com/graphprotocol/status/2133744054017888644#",
     "score": 64,
-    "snippet": "PQ Tracker update | 17 December @Zcash’s NU8 upgrade is live on mainnet at block 3,685,000. Holders can move transparent funds to new addresses using hash-based Bonsai signatures. Adoption is opt-in; existing addresses keep their signing rules. https://pqtracker.xyz/updates",
+    "snippet": "Six years ago today The Graph did a thing: https://thegraph.com/blog/the-graph-network-launches-mainnet/?utm_source=twitter&utm_medium=social&utm_campaign=graph-6th-birthday&utm_content=x-birthday-reply What was the first Subgraph you deployed, queried or indexed? Tell us below.",
     "regions": [],
     "primary_region": null,
     "category": "product",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:alt_layer",
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:graphprotocol",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-17T16:31:00.801000+00:00",
+    "published_at": "2026-12-18T02:00:00.452000+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('adoption')",
-    "matched": "adoption",
-    "fulltext": true,
+    "reason": "concrete market event ('launches')",
+    "matched": "launches",
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "ALT",
-      "ZEC"
+      "GRT"
+    ]
+  },
+  {
+    "id": "62e16bb8b6eea38afa556d549b79a22c3651dbb5",
+    "title": "Every new AI model release raises the capability ceiling, but it also hands users another operating manual to learn. Power users love testing new stacks. Most people just want a finished research brief, slide deck, or pr",
+    "link": "https://x.com/dappOS_com/status/2133859253853069810#",
+    "score": 60,
+    "snippet": "Every new AI model release raises the capability ceiling, but it also hands users another operating manual to learn. Power users love testing new stacks. Most people just want a finished research brief, slide deck, or promo video without trial and error. xBubble inverts that relationship. State your",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [],
+    "feed_name": "tree:x:dappos_com",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-18T09:37:46.442000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "DOS",
+      "STX"
+    ]
+  },
+  {
+    "id": "57bc141b0a9eec0267cf7ced79b129c598d776f8",
+    "title": "🤝 PARTNERSHIP · GAMA × Unibase Thrilled to team up with @GAMA_GIWA to bring AI agents to GIWA, Upbit's L2 💙 GAMA brings token launches, onchain interaction and social trading in one place. Unibase brings the memory: agen",
+    "link": "https://x.com/Unibase_AI/status/2133792777347735690#",
+    "score": 60,
+    "snippet": "🤝 PARTNERSHIP · GAMA × Unibase Thrilled to team up with @GAMA_GIWA to bring AI agents to GIWA, Upbit's L2 💙 GAMA brings token launches, onchain interaction and social trading in one place. Unibase brings the memory: agents that remember every session, and pay with x402 on their own. Agents that disc",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:unibase_ai",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-18T05:13:37.071000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launches')",
+    "matched": "launches",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "UB"
+    ]
+  },
+  {
+    "id": "b39af2671f2e1293d59c0b56c271a73c7eec77bb",
+    "title": "THE BLOCK: Coinbase Australia has launched perpetual and dated futures for eligible retail customers. The contracts cover crypto, equities and commodities, allowing traders to take price exposure without owning the under",
+    "link": "https://x.com/TheBlockCo/status/2133730746473107641#",
+    "score": 59,
+    "snippet": "THE BLOCK: Coinbase Australia has launched perpetual and dated futures for eligible retail customers. The contracts cover crypto, equities and commodities, allowing traders to take price exposure without owning the underlying assets. $COIN",
+    "regions": [
+      "US",
+      "APAC"
+    ],
+    "primary_region": "US",
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-18T01:07:07.836000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launched')",
+    "matched": "launched",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "COIN"
     ]
   },
   {
     "id": "5cfd7a55b12488b59ce0d8f08394161c03853b20",
     "title": "The significance of DeFi’s first credit curve extends beyond fixed yield. For issuers like @ethena, it introduces a new avenue for capital formation, predictable funding costs and better asset-liability management. For i",
     "link": "https://x.com/pendle_fi/status/2133746008547065888#",
-    "score": 60,
+    "score": 54,
     "snippet": "The significance of DeFi’s first credit curve extends beyond fixed yield. For issuers like @ethena, it introduces a new avenue for capital formation, predictable funding costs and better asset-liability management. For investors, it lays the groundwork for pricing credit risk across issuers and matu",
     "regions": [],
     "primary_region": null,
@@ -303,7 +446,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('introduces')",
     "matched": "introduces",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "PENDLE",
@@ -314,132 +457,18 @@
     ]
   },
   {
-    "id": "33f170c14a413400272f82ae41cb0d75ab894d1c",
-    "title": "Bitcoin reclaims $45K as tech stocks rally, ECB raises rates",
-    "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
-    "score": 59,
-    "snippet": "Bitcoin reclaims $45K as tech stocks rally, ECB raises rates",
-    "regions": [
-      "US",
-      "EU"
-    ],
-    "primary_region": "EU",
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:cointelegraph",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T17:36:05.334000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BTC"
-    ]
-  },
-  {
-    "id": "0ac1a996de8156ae5c3e2fd632d2e0a6d6fc61c0",
-    "title": "Evernorth Holdings Expands XRP Treasury and Launches Active Yield Strategy",
-    "link": "https://www.crowdfundinsider.com/2026/12/330392-evernorth-holdings-expands-xrp-treasury-and-launches-active-yield-strategy",
-    "score": 59,
-    "snippet": "Evernorth Holdings Expands XRP Treasury and Launches Active Yield Strategy",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:crowdfundinsider",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-17T17:35:49.279000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launches')",
-    "matched": "launches",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "XRP"
-    ]
-  },
-  {
-    "id": "5540cf3f45a37b583e3084740320b7e357a15baf",
-    "title": "Retail Giant Carrefour Completes First Intragroup Cross-Border Transfer Using USDC According to Les Echos, global retail giant Carrefour announced on December 17 that it had completed its first cross-border stablecoin tr",
-    "link": "https://x.com/WuBlockchain/status/2133754625614647540#",
-    "score": 55,
-    "snippet": "Retail Giant Carrefour Completes First Intragroup Cross-Border Transfer Using USDC According to Les Echos, global retail giant Carrefour announced on December 17 that it had completed its first cross-border stablecoin transfer using Circle’s USDC between its French headquarters and an Asian subsidia",
-    "regions": [
-      "US",
-      "EU"
-    ],
-    "primary_region": "US",
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "tree:x:wublockchain",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-18T02:42:01.261000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "USDC"
-    ]
-  },
-  {
-    "id": "0a444d26ee35e234598fc0db42778eb1a1b0f714",
-    "title": "THE BLOCK: Coinbase CEO Brian Armstrong declared that Coinbase is now an agentic finance company. The company’s new strategy will focus on building the most AI-enabled financial account for people, institutions, and AI a",
-    "link": "https://x.com/TheBlockCo/status/2133733627221721442#",
-    "score": 50,
-    "snippet": "THE BLOCK: Coinbase CEO Brian Armstrong declared that Coinbase is now an agentic finance company. The company’s new strategy will focus on building the most AI-enabled financial account for people, institutions, and AI agents. $COIN",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-18T01:18:34.613000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('enabled')",
-    "matched": "enabled",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "COIN"
-    ]
-  },
-  {
     "id": "c94fd6775dc16984b1a7b483f89e629247adba27",
     "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
     "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
     "score": 44,
     "snippet": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated ",
-    "regions": [],
-    "primary_region": null,
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
     "category": "other",
     "source_tier": "B",
-    "consensus": 2,
+    "consensus": 1,
     "financial": 0,
     "matched_topics": [
       "Tokenized funds & RWA"
@@ -451,8 +480,8 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
-    "origin": "rss+tree",
+    "fulltext": false,
+    "origin": "rss",
     "coins": []
   },
   {
@@ -461,10 +490,8 @@
     "link": "https://x.com/CantonNetwork/status/2133667549900607903#",
     "score": 44,
     "snippet": "$398.3 billion in represented real-world assets on Canton. @BSCNWire covers @RWA_xyz's Dec 13 reading and the role of Broadridge's Distributed Ledger Repo. Read the full piece. https://bsc.news/news/canton-network-rwa-value-398-billion",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
+    "regions": [],
+    "primary_region": null,
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
@@ -479,7 +506,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "CC"
