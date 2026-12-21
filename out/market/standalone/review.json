@@ -19,7 +19,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('minted')",
     "matched": "minted",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "DOGE",
@@ -47,40 +47,10 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "ONDO"
-    ]
-  },
-  {
-    "id": "82f5003bebae89c1c9a3445fe1315fe192302510",
-    "title": "Binance Introduces USDC-Settled Perpetual Futures for Gold, Silver, Sandisk, and Semiconductor ETF as TradFi Hits 35% of Volume",
-    "link": "https://www.crowdfundinsider.com/2026/12/331222-binance-introduces-usdc-settled-perpetual-futures-for-gold-silver-sandisk-and-semiconductor-etf-as-tradfi-hits-35-of-volume",
-    "score": 55,
-    "snippet": "Binance Introduces USDC-Settled Perpetual Futures for Gold, Silver, Sandisk, and Semiconductor ETF as TradFi Hits 35% of Volume",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:crowdfundinsider",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-20T18:13:05.965000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('introduces')",
-    "matched": "introduces",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "USDC",
-      "BNB"
     ]
   },
   {
@@ -105,7 +75,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "APT"
@@ -135,9 +105,67 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": []
+  },
+  {
+    "id": "c98029c4396e974304a92901a6b19139a9d6fa46",
+    "title": "Garrett (@GarrettBullish) withdrew 200M $USDT from #Binance 7 hours ago. https://arkm.com/explorer/address/0x7764A3d72667eb277aB405eCBf9e21Ad25d0Ca6A",
+    "link": "https://x.com/lookonchain/status/2134824817090351564#",
+    "score": 50,
+    "snippet": "Garrett (@GarrettBullish) withdrew 200M $USDT from #Binance 7 hours ago. https://arkm.com/explorer/address/0x7764A3d72667eb277aB405eCBf9e21Ad25d0Ca6A",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "tree:x:lookonchain",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-21T01:34:34.598000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "BNB"
+    ]
+  },
+  {
+    "id": "43141a4a00675e5cdf35eb9ab226130f8ef3f8e4",
+    "title": "THE BLOCK: Coinbase CEO Brian Armstrong said most crypto tokens were \"noise and speculation\" and that phase is over. The lasting pieces, he said, are bitcoin, digital dollars, tokenized stocks, instant DeFi lending, and",
+    "link": "https://x.com/TheBlockCo/status/2134815816952733869#",
+    "score": 50,
+    "snippet": "THE BLOCK: Coinbase CEO Brian Armstrong said most crypto tokens were \"noise and speculation\" and that phase is over. The lasting pieces, he said, are bitcoin, digital dollars, tokenized stocks, instant DeFi lending, and AI that manages money.",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-21T00:58:48.856000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "BTC"
+    ]
   },
   {
     "id": "05b618406956246dfff75434c3659d140efd9758",
@@ -159,7 +187,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "BTC"
@@ -187,7 +215,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "rss+tree",
     "coins": []
   }
