@@ -1,36 +1,37 @@
 [
   {
-    "id": "589b6ad2def503f9eaf7b902a1d8a56c0ab38f520c8c7faf452491c4db7e7c54",
+    "id": "7ded54aa44a53eebd26f60a936c219d3047af34a75b38335b84a75df28434bdf",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
-    "feed_name": "cointelegraph",
-    "title": "US Treasury finalizes rules for state oversight of stablecoins",
-    "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "canonical_url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
-    "snippet": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-    "published_at": "2026-12-24T10:56:22+00:00",
+    "feed_name": "pymnts",
+    "title": "Treasury Establishes Principles for State Stablecoin Rules Under GENIUS Act",
+    "url": "https://www.pymnts.com/cryptocurrency/2026/treasury-establishes-principles-state-stablecoin-rules-under-genius-act/",
+    "canonical_url": "https://pymnts.com/cryptocurrency/2026/treasury-establishes-principles-state-stablecoin-rules-under-genius-act/",
+    "snippet": "The Department of the Treasury published a final rule that provides clarity for state-level regulatory regimes under the GENIUS Act and furthers that law’s goal of enabling stablecoin issuers to pursue a federal or state regulatory pathway, the department said in a Wednesday (Dec. 23) press release.",
+    "published_at": "2026-12-24T19:17:58+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
-      "stablecoin"
+      "stablecoin",
+      "Genius"
     ],
     "matched_topics": [
       "Stablecoin adoption"
     ],
     "raw": {
-      "id": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
-      "guidislink": true
+      "id": "https://www.pymnts.com/?p=4497701",
+      "guidislink": false
     },
-    "score": 80,
+    "score": 90,
     "score_breakdown": {
       "tier1": 0,
-      "tier2": 0,
+      "tier2": 1,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
       "freshness": 10,
       "source_penalty": 0,
-      "launch_score": 0,
+      "launch_score": 10,
       "institution_bonus": 30,
       "financial_bonus": 0,
       "regulatory_bonus": 40,
@@ -47,28 +48,72 @@
     ]
   },
   {
-    "id": "145fdca148f58625b8974f26d7bbde05b0417f78591a91e46d3a9fb1ea24aefd",
+    "id": "9bd6f7e88c18d30fc25dbd5e3b92595fe747437c2d8a0064be1bead6cdf67a14",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "ledger_insights",
+    "title": "SEC repeals trade through rule, admits tokenized stock may not match the Nasdaq or NYSE price",
+    "url": "https://www.ledgerinsights.com/sec-repeals-trade-through-rule-admits-tokenized-stock-may-not-match-the-nasdaq-or-nyse-price/",
+    "canonical_url": "https://ledgerinsights.com/sec-repeals-trade-through-rule-admits-tokenized-stock-may-not-match-the-nasdaq-or-nyse-price/",
+    "snippet": "On December 18 the SEC rescinded NMS (national market system) Rule 611, the so-called trade through rule, which stopped any trade in a listed stock from bypassing a better price quoted on an exchange. The rule change comes into effect in June. The SEC said that some commenters seeing the change as b",
+    "published_at": "2026-12-24T14:07:08+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
+    "matched_keywords": [
+      "tokenized"
+    ],
+    "matched_topics": [
+      "Tokenized funds & RWA"
+    ],
+    "raw": {
+      "id": "https://www.ledgerinsights.com/?p=45056",
+      "guidislink": false
+    },
+    "score": 80,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 1,
+      "commentary": 1,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 10,
+      "source_penalty": 0,
+      "launch_score": 10,
+      "institution_bonus": 30,
+      "financial_bonus": 0,
+      "regulatory_bonus": 40,
+      "commentary_penalty": -10,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "589b6ad2def503f9eaf7b902a1d8a56c0ab38f520c8c7faf452491c4db7e7c54",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
     "feed_name": "cointelegraph",
-    "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-    "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "canonical_url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
-    "snippet": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-    "published_at": "2026-12-23T17:14:51+00:00",
+    "title": "US Treasury finalizes rules for state oversight of stablecoins",
+    "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "canonical_url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+    "snippet": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+    "published_at": "2026-12-24T10:56:22+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
-      "stablecoin",
-      "rollout",
-      "Genius"
+      "stablecoin"
     ],
     "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
+      "Stablecoin adoption"
     ],
     "raw": {
-      "id": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
+      "id": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
       "guidislink": true
     },
     "score": 74,
@@ -107,7 +152,7 @@
     "snippet": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
     "published_at": "2026-12-24T12:24:16+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
       "crypto wallet",
       "launched"
@@ -119,14 +164,14 @@
       "id": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
       "guidislink": true
     },
-    "score": 60,
+    "score": 54,
     "score_breakdown": {
       "tier1": 2,
       "tier2": 0,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
-      "freshness": 10,
+      "freshness": 4,
       "source_penalty": 0,
       "launch_score": 50,
       "institution_bonus": 0,
@@ -155,7 +200,7 @@
     "snippet": "Tether froze more than $3.7 billion in illicit assets this year.",
     "published_at": "2026-12-24T02:53:07+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
       "Tether"
     ],
@@ -192,40 +237,38 @@
     ]
   },
   {
-    "id": "ad2ea820e32c13dcdeb9b1d29a4f0a56032cdab497c34a00e1af946aa2f23645",
+    "id": "396c992a61ae3b4a76039ddf756294c275af55a15d5d95c9758d6a20adf45c1f",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
-    "feed_name": "ledger_insights",
-    "title": "ECB paper argues tokenized deposits are deposits, but some EU supervisors are not so sure",
-    "url": "https://www.ledgerinsights.com/ecb-paper-argues-tokenized-deposits-are-deposits-but-some-eu-supervisors-are-not-so-sure/",
-    "canonical_url": "https://ledgerinsights.com/ecb-paper-argues-tokenized-deposits-are-deposits-but-some-eu-supervisors-are-not-so-sure/",
-    "snippet": "A new staff paper on tokenized deposits from the European Central Bank (ECB) observes that some EU supervisors have been inclined to classify tokenized deposits as stablecoins, or electronic money tokens (EMTs), especially where the payments are not restricted to the bank’s own clients. The authors ",
-    "published_at": "2026-12-23T15:39:42+00:00",
+    "feed_name": "theblock",
+    "title": "One Token Is a Third of Tokenized Commodities",
+    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+    "canonical_url": "https://theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+    "snippet": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares ",
+    "published_at": "2026-12-24T17:00:00+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
-      "tokenized deposit",
       "tokenized"
     ],
     "matched_topics": [
-      "Stablecoin adoption",
       "Tokenized funds & RWA"
     ],
     "raw": {
-      "id": "https://www.ledgerinsights.com/?p=45053",
+      "id": "75f1a7a3-84f3-52a2-a02d-5ad74ed95764",
       "guidislink": false
     },
-    "score": 54,
+    "score": 50,
     "score_breakdown": {
       "tier1": 0,
       "tier2": 1,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
-      "freshness": 4,
+      "freshness": 10,
       "source_penalty": 0,
       "launch_score": 10,
-      "institution_bonus": 40,
+      "institution_bonus": 30,
       "financial_bonus": 0,
       "regulatory_bonus": 0,
       "commentary_penalty": 0,
@@ -241,17 +284,17 @@
     ]
   },
   {
-    "id": "7502e8af847b792a01ee03a8afd2c766d9196c6cdb7bcb97c696444109038fd1",
+    "id": "5d6871db7b9df9154c942403a7d6436c3a08c9dac68975d89dc57ce799968eb6",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
     "feed_name": "stablecoin_adoption",
-    "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement - unchainedcrypto.com",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVRnWE54a1VxMHVNNE1HNjVySjNrNjZkOXA1OWlfT1RWa29Ebzg3Z3VGTWV2eDNwUzNkRmFPa3lPUHpUcXM2M3lQbTc3QnNqRUhrVUhKWk1TYUJzdHZxX1N2VjdsVmtPUWNLUDVuUDQtZmlWeHhWZTRtNmlRdXJVemdqZnVBQ2N1RTNnUkVfcjc5Ym1wU2JNRnU4TzJKdFNkekJKdFdfNU9Kd3FpSXBBYkR6dEhLUE5scVFhMmVhX1Q?oc=5",
-    "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVRnWE54a1VxMHVNNE1HNjVySjNrNjZkOXA1OWlfT1RWa29Ebzg3Z3VGTWV2eDNwUzNkRmFPa3lPUHpUcXM2M3lQbTc3QnNqRUhrVUhKWk1TYUJzdHZxX1N2VjdsVmtPUWNLUDVuUDQtZmlWeHhWZTRtNmlRdXJVemdqZnVBQ2N1RTNnUkVfcjc5Ym1wU2JNRnU4TzJKdFNkekJKdFdfNU9Kd3FpSXBBYkR6dEhLUE5scVFhMmVhX1Q?oc=5",
-    "snippet": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement unchainedcrypto.com",
-    "published_at": "2026-12-24T12:08:00+00:00",
+    "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement - Chainwire",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY041RVJNZVFDdmZUaGd6aEJ0WWQxR29BeFpvN195VUFzVFQweFpZa0ZLYW1BMlhBZ3FKZzB5M1JoOE1TeVk4THMxaFpjd0tMVnc4dFJIZEUzbENJdHg4bUUya3VvLUttU01VY3p3N045clVLNFhWNDc5aktlRUpWaEtqY2ktQVJEMmlkcnlGVVMzd2ZEaEQycjhJTU0yX0ViZmdYLU5kMlg1eTZTNUNUV1ZpUXE?oc=5",
+    "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY041RVJNZVFDdmZUaGd6aEJ0WWQxR29BeFpvN195VUFzVFQweFpZa0ZLYW1BMlhBZ3FKZzB5M1JoOE1TeVk4THMxaFpjd0tMVnc4dFJIZEUzbENJdHg4bUUya3VvLUttU01VY3p3N045clVLNFhWNDc5aktlRUpWaEtqY2ktQVJEMmlkcnlGVVMzd2ZEaEQycjhJTU0yX0ViZmdYLU5kMlg1eTZTNUNUV1ZpUXE?oc=5",
+    "snippet": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement Chainwire",
+    "published_at": "2026-12-24T12:45:59+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
       "stablecoin",
       "settlement",
@@ -262,17 +305,17 @@
       "Crypto-native fintech launches"
     ],
     "raw": {
-      "id": "CBMiwAFBVV95cUxNUVRnWE54a1VxMHVNNE1HNjVySjNrNjZkOXA1OWlfT1RWa29Ebzg3Z3VGTWV2eDNwUzNkRmFPa3lPUHpUcXM2M3lQbTc3QnNqRUhrVUhKWk1TYUJzdHZxX1N2VjdsVmtPUWNLUDVuUDQtZmlWeHhWZTRtNmlRdXJVemdqZnVBQ2N1RTNnUkVfcjc5Ym1wU2JNRnU4TzJKdFNkekJKdFdfNU9Kd3FpSXBBYkR6dEhLUE5scVFhMmVhX1Q",
+      "id": "CBMitAFBVV95cUxNY041RVJNZVFDdmZUaGd6aEJ0WWQxR29BeFpvN195VUFzVFQweFpZa0ZLYW1BMlhBZ3FKZzB5M1JoOE1TeVk4THMxaFpjd0tMVnc4dFJIZEUzbENJdHg4bUUya3VvLUttU01VY3p3N045clVLNFhWNDc5aktlRUpWaEtqY2ktQVJEMmlkcnlGVVMzd2ZEaEQycjhJTU0yX0ViZmdYLU5kMlg1eTZTNUNUV1ZpUXE",
       "guidislink": false
     },
-    "score": 45,
+    "score": 39,
     "score_breakdown": {
       "tier1": 1,
       "tier2": 1,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
-      "freshness": 10,
+      "freshness": 4,
       "source_penalty": 0,
       "launch_score": 35,
       "institution_bonus": 0,
@@ -301,7 +344,7 @@
     "snippet": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
     "published_at": "2026-12-24T08:25:11+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
       "tokenization"
     ],
@@ -313,63 +356,16 @@
       "id": "0713f569-d9c1-52cf-acf4-bedae8862b73",
       "guidislink": false
     },
-    "score": 45,
+    "score": 39,
     "score_breakdown": {
       "tier1": 1,
       "tier2": 1,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
-      "freshness": 10,
-      "source_penalty": 0,
-      "launch_score": 35,
-      "institution_bonus": 0,
-      "financial_bonus": 0,
-      "regulatory_bonus": 0,
-      "commentary_penalty": 0,
-      "listicle_penalty": 0,
-      "generic_penalty": 0,
-      "consensus_boost": 0,
-      "cluster_size": 1
-    },
-    "consensus_boost": 0,
-    "cluster_size": 1,
-    "cluster_sources": [
-      "Google News RSS"
-    ]
-  },
-  {
-    "id": "2aa9f0a0bb2c0bd05d474618319ff02ff5764b7442c95c1246d74b20108c40dd",
-    "source": "Google News RSS",
-    "source_type": "google_news_rss",
-    "feed_name": "cointelegraph",
-    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-    "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "canonical_url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
-    "snippet": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-    "published_at": "2026-12-23T19:00:13+00:00",
-    "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
-    "matched_keywords": [
-      "crypto wallet"
-    ],
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "raw": {
-      "id": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
-      "guidislink": true
-    },
-    "score": 35,
-    "score_breakdown": {
-      "tier1": 1,
-      "tier2": 0,
-      "commentary": 0,
-      "listicle": 0,
-      "generic": 0,
       "freshness": 4,
       "source_penalty": 0,
-      "launch_score": 25,
+      "launch_score": 35,
       "institution_bonus": 0,
       "financial_bonus": 0,
       "regulatory_bonus": 0,
@@ -396,7 +392,7 @@
     "snippet": "OCC reviews 12-month stablecoin backstop after warnings on issuer viability Cryptopolitan",
     "published_at": "2026-12-23T23:52:42+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
       "stablecoin",
       "issuer"
@@ -434,6 +430,98 @@
     ]
   },
   {
+    "id": "3ba5a610d882fe44951fc61c38ba708978824f9a6c35c533bb146aea02b51007",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "cointelegraph",
+    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+    "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "canonical_url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
+    "snippet": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+    "published_at": "2026-12-24T17:31:54+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
+    "matched_keywords": [
+      "crypto wallet"
+    ],
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "raw": {
+      "id": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
+      "guidislink": true
+    },
+    "score": 25,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 0,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 10,
+      "source_penalty": 0,
+      "launch_score": 0,
+      "institution_bonus": 0,
+      "financial_bonus": 0,
+      "regulatory_bonus": 15,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "c5c8ebdd7251ecbb6b88fb61f22e035e1f06cd00c507853f552aa97fcd2c735b",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "theblock",
+    "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+    "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+    "canonical_url": "https://theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+    "snippet": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
+    "published_at": "2026-12-24T14:01:02+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
+    "matched_keywords": [],
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "raw": {
+      "id": "7a08cdb1-c884-56de-b673-dcacbe4e6268",
+      "guidislink": false
+    },
+    "score": 25,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 0,
+      "commentary": 0,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 10,
+      "source_penalty": 0,
+      "launch_score": 0,
+      "institution_bonus": 0,
+      "financial_bonus": 0,
+      "regulatory_bonus": 15,
+      "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
     "id": "7f262be7948d34cc661655b889f9444fd96481e15eecae6e7da21c45e770c57e",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
@@ -444,7 +532,7 @@
     "snippet": "Stablecoin Bank Approval Granted App Developer Magazine",
     "published_at": "2026-12-23T23:00:06+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
       "stablecoin"
     ],
@@ -491,7 +579,7 @@
     "snippet": "South Korea Plans Stablecoin Issuer AML Rules for 2027 CoinMarketCap",
     "published_at": "2026-12-23T20:45:00+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
       "stablecoin",
       "issuer"
@@ -529,100 +617,6 @@
     ]
   },
   {
-    "id": "d6f23d9065a57b91bfc09eed51fd7fb9b3831695253c1ae29ad7019c35dcbd13",
-    "source": "Google News RSS",
-    "source_type": "google_news_rss",
-    "feed_name": "ft_markets",
-    "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-    "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
-    "canonical_url": "https://ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
-    "snippet": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
-    "published_at": "2026-12-23T19:28:30+00:00",
-    "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
-    "matched_keywords": [
-      "Circle"
-    ],
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "raw": {
-      "id": "8d630fc6-82a7-46a0-a423-4555eec0fc28",
-      "guidislink": false
-    },
-    "score": 14,
-    "score_breakdown": {
-      "tier1": 0,
-      "tier2": 0,
-      "commentary": 0,
-      "listicle": 0,
-      "generic": 0,
-      "freshness": 4,
-      "source_penalty": 0,
-      "launch_score": 0,
-      "institution_bonus": 10,
-      "financial_bonus": 0,
-      "regulatory_bonus": 0,
-      "commentary_penalty": 0,
-      "listicle_penalty": 0,
-      "generic_penalty": 0,
-      "consensus_boost": 0,
-      "cluster_size": 1
-    },
-    "consensus_boost": 0,
-    "cluster_size": 1,
-    "cluster_sources": [
-      "Google News RSS"
-    ]
-  },
-  {
-    "id": "9aed55823c5197bb0d55f9dedcd7bf506722cb19e332482c069159dd0942220b",
-    "source": "Google News RSS",
-    "source_type": "google_news_rss",
-    "feed_name": "finextra",
-    "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
-    "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
-    "canonical_url": "https://finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase",
-    "snippet": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
-    "published_at": "2026-12-23T16:23:00+00:00",
-    "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
-    "matched_keywords": [
-      "stablecoin"
-    ],
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "raw": {
-      "id": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "guidislink": false
-    },
-    "score": 14,
-    "score_breakdown": {
-      "tier1": 0,
-      "tier2": 0,
-      "commentary": 0,
-      "listicle": 0,
-      "generic": 0,
-      "freshness": 4,
-      "source_penalty": 0,
-      "launch_score": 0,
-      "institution_bonus": 10,
-      "financial_bonus": 0,
-      "regulatory_bonus": 0,
-      "commentary_penalty": 0,
-      "listicle_penalty": 0,
-      "generic_penalty": 0,
-      "consensus_boost": 0,
-      "cluster_size": 1
-    },
-    "consensus_boost": 0,
-    "cluster_size": 1,
-    "cluster_sources": [
-      "Google News RSS"
-    ]
-  },
-  {
     "id": "b6479a5282f2640ae930508ba64dcd104fbd980ccdc47400aa7fe2ecc063e537",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
@@ -633,7 +627,7 @@
     "snippet": "Bank of Korea Survey: 71% of Korean Banks and Brokers Plan Stablecoin Push BigGo Finance",
     "published_at": "2026-12-24T11:08:46+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
       "stablecoin"
     ],
@@ -642,54 +636,6 @@
     ],
     "raw": {
       "id": "CBMidkFVX3lxTFBMeElYTnBtd2pKY2szaUYyUFNESmtkNmJTcVZ2WHFMQ2ZMSkZGQVdWZG9MZjM4SzRfOUJBUHZkeHE3RGdaMEpkOWxLaW4yUVBOQkloRDUydnpBZ0RHdXhfSHNHR01SSFM0UmVGdVdZbVJPcXJhZVE",
-      "guidislink": false
-    },
-    "score": 10,
-    "score_breakdown": {
-      "tier1": 0,
-      "tier2": 0,
-      "commentary": 0,
-      "listicle": 0,
-      "generic": 0,
-      "freshness": 10,
-      "source_penalty": 0,
-      "launch_score": 0,
-      "institution_bonus": 0,
-      "financial_bonus": 0,
-      "regulatory_bonus": 0,
-      "commentary_penalty": 0,
-      "listicle_penalty": 0,
-      "generic_penalty": 0,
-      "consensus_boost": 0,
-      "cluster_size": 1
-    },
-    "consensus_boost": 0,
-    "cluster_size": 1,
-    "cluster_sources": [
-      "Google News RSS"
-    ]
-  },
-  {
-    "id": "307767ce3ed0016eb57ef838f0c53950322603a16064a42531dd3c5bf2ed83c5",
-    "source": "Google News RSS",
-    "source_type": "google_news_rss",
-    "feed_name": "stablecoin_adoption",
-    "title": "Bank of Korea survey finds 71% of financial firms eye stablecoin partnerships - Crypto Briefing",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZeTBxeFo3Rm1oYllJcXA3eE80LVducEdaN3VaVFZfYTVVSS1ZN09BYTllZllZTnZXOVp2NXQ5RFpPMXFJanpyeFgtVVlKNWtOQS02aW5UNVJyNzB0bDdBQ0ZpRDlsZ1B3alUxUERVYldqN0lEbHNKRGYyUFU?oc=5",
-    "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZeTBxeFo3Rm1oYllJcXA3eE80LVducEdaN3VaVFZfYTVVSS1ZN09BYTllZllZTnZXOVp2NXQ5RFpPMXFJanpyeFgtVVlKNWtOQS02aW5UNVJyNzB0bDdBQ0ZpRDlsZ1B3alUxUERVYldqN0lEbHNKRGYyUFU?oc=5",
-    "snippet": "Bank of Korea survey finds 71% of financial firms eye stablecoin partnerships Crypto Briefing",
-    "published_at": "2026-12-24T04:35:25+00:00",
-    "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
-    "matched_keywords": [
-      "stablecoin"
-    ],
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "raw": {
-      "id": "CBMifEFVX3lxTFBZeTBxeFo3Rm1oYllJcXA3eE80LVducEdaN3VaVFZfYTVVSS1ZN09BYTllZllZTnZXOVp2NXQ5RFpPMXFJanpyeFgtVVlKNWtOQS02aW5UNVJyNzB0bDdBQ0ZpRDlsZ1B3alUxUERVYldqN0lEbHNKRGYyUFU",
       "guidislink": false
     },
     "score": 4,
@@ -728,7 +674,7 @@
     "snippet": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
     "published_at": "2026-12-24T04:27:05+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
+    "fetched_at": "2026-12-24T19:31:05.420881+00:00",
     "matched_keywords": [
       "stablecoin"
     ],
@@ -753,103 +699,6 @@
       "financial_bonus": 0,
       "regulatory_bonus": 0,
       "commentary_penalty": 0,
-      "listicle_penalty": 0,
-      "generic_penalty": 0,
-      "consensus_boost": 0,
-      "cluster_size": 1
-    },
-    "consensus_boost": 0,
-    "cluster_size": 1,
-    "cluster_sources": [
-      "Google News RSS"
-    ]
-  },
-  {
-    "id": "2e4c11060515a2ad6d1402e1c237177a4c52117195d3a5c773d91f073ffe3a66",
-    "source": "Google News RSS",
-    "source_type": "google_news_rss",
-    "feed_name": "stablecoin_adoption",
-    "title": "Stablecoin issuer failure process lacks key details: panelists - Banking Dive",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0x2TXBUUGpfc2NpRnNuWnFXM2NoY0U2ZlZGMG5CamZhV2VkeVB3NzNTcGxyamNmMzktV0RMRGIwaFZqdm1VWDR3bUFVd3pjY0I4YTRHSkpyTUotYlZXa0JMVk83QnN1VEJjN3lVdEZHR1dXNFM1cXQ1bDVuanpDUDd5ZE9jVFpnWUxZZEJCbnhRbkFkUHVGNzhtbmIwVjdTLW5jbQ?oc=5",
-    "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0x2TXBUUGpfc2NpRnNuWnFXM2NoY0U2ZlZGMG5CamZhV2VkeVB3NzNTcGxyamNmMzktV0RMRGIwaFZqdm1VWDR3bUFVd3pjY0I4YTRHSkpyTUotYlZXa0JMVk83QnN1VEJjN3lVdEZHR1dXNFM1cXQ1bDVuanpDUDd5ZE9jVFpnWUxZZEJCbnhRbkFkUHVGNzhtbmIwVjdTLW5jbQ?oc=5",
-    "snippet": "Stablecoin issuer failure process lacks key details: panelists Banking Dive",
-    "published_at": "2026-12-23T14:32:46+00:00",
-    "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
-    "matched_keywords": [
-      "stablecoin",
-      "issuer"
-    ],
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "raw": {
-      "id": "CBMipAFBVV95cUxQZ0x2TXBUUGpfc2NpRnNuWnFXM2NoY0U2ZlZGMG5CamZhV2VkeVB3NzNTcGxyamNmMzktV0RMRGIwaFZqdm1VWDR3bUFVd3pjY0I4YTRHSkpyTUotYlZXa0JMVk83QnN1VEJjN3lVdEZHR1dXNFM1cXQ1bDVuanpDUDd5ZE9jVFpnWUxZZEJCbnhRbkFkUHVGNzhtbmIwVjdTLW5jbQ",
-      "guidislink": false
-    },
-    "score": 4,
-    "score_breakdown": {
-      "tier1": 0,
-      "tier2": 0,
-      "commentary": 0,
-      "listicle": 0,
-      "generic": 0,
-      "freshness": 4,
-      "source_penalty": 0,
-      "launch_score": 0,
-      "institution_bonus": 0,
-      "financial_bonus": 0,
-      "regulatory_bonus": 0,
-      "commentary_penalty": 0,
-      "listicle_penalty": 0,
-      "generic_penalty": 0,
-      "consensus_boost": 0,
-      "cluster_size": 1
-    },
-    "consensus_boost": 0,
-    "cluster_size": 1,
-    "cluster_sources": [
-      "Google News RSS"
-    ]
-  },
-  {
-    "id": "7b4d983aef52d16e0fa624e6973da19c85ebad317f818b23f08edbd755f571b8",
-    "source": "Google News RSS",
-    "source_type": "google_news_rss",
-    "feed_name": "decrypt",
-    "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-    "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-    "canonical_url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-    "snippet": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
-    "published_at": "2026-12-23T14:34:13+00:00",
-    "published_at_confidence": "high",
-    "fetched_at": "2026-12-24T13:12:09.225169+00:00",
-    "matched_keywords": [
-      "issuer",
-      "tokenized"
-    ],
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Tokenized funds & RWA"
-    ],
-    "raw": {
-      "id": "https://decrypt.co/?p=385634",
-      "guidislink": false
-    },
-    "score": -26,
-    "score_breakdown": {
-      "tier1": 0,
-      "tier2": 1,
-      "commentary": 2,
-      "listicle": 0,
-      "generic": 0,
-      "freshness": 4,
-      "source_penalty": 0,
-      "launch_score": 10,
-      "institution_bonus": 0,
-      "financial_bonus": 0,
-      "regulatory_bonus": 0,
-      "commentary_penalty": -40,
       "listicle_penalty": 0,
       "generic_penalty": 0,
       "consensus_boost": 0,

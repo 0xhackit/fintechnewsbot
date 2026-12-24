@@ -1,5 +1,35 @@
 [
   {
+    "id": "2029434e19551852bee02b5d673b250df8be0a9d",
+    "title": "[Security Advisory] Butter Network's legacy Router V3 contract has been exploited, with attackers using token approvals previously granted by users to transfer assets. Binance Wallet's security team promptly launched an",
+    "link": "https://x.com/BinanceWallet/status/2136123366209892442#",
+    "score": 85,
+    "snippet": "[Security Advisory] Butter Network's legacy Router V3 contract has been exploited, with attackers using token approvals previously granted by users to transfer assets. Binance Wallet's security team promptly launched an investigation and checked whether the affected contract was integrated through a",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:binancewallet",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-24T15:34:32.849000+00:00",
+    "verdict": "keep",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('approval')",
+    "matched": "approval",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "BNB",
+      "ARB",
+      "ETH"
+    ]
+  },
+  {
     "id": "c031784431c633b4df0be22eb2eec772962ec866",
     "title": "Tether-Backed Utexo Launches Bridged USDT on Bitcoin Mainnet Tether-backed payments startup Utexo has begun issuing bridged USDT on Bitcoin’s mainnet following testnet trials. The token is issued via the RGB protocol, su",
     "link": "https://x.com/WuBlockchain/status/2135969197742227718#",
@@ -27,66 +57,6 @@
     "coins": [
       "ARB",
       "BTC"
-    ]
-  },
-  {
-    "id": "1fe129cc34dfc80bfaca43dd22e08b6238fb7068",
-    "title": "Anthropic's Claude finds two major flaws in Bitcoin's proposed quantum-resistant upgrade, the CFTC sues California over prediction markets, and sellers have dominated XRP trading on Binance for nearly a month. @uyendoe h",
-    "link": "https://x.com/CoinDesk/status/2135808910468477232#",
-    "score": 84,
-    "snippet": "Anthropic's Claude finds two major flaws in Bitcoin's proposed quantum-resistant upgrade, the CFTC sues California over prediction markets, and sellers have dominated XRP trading on Binance for nearly a month. @uyendoe has what you need to know.",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:coindesk",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-23T18:45:00.563000+00:00",
-    "verdict": "keep",
-    "axis": "regulatory_action",
-    "reason": "concrete regulatory action ('sues')",
-    "matched": "sues",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "XRP",
-      "BTC",
-      "BNB"
-    ]
-  },
-  {
-    "id": "789845b63b0da763b64bdbada8e7474dfaeb72c3",
-    "title": "Treasury Finalizes GENIUS Act Stablecoin Rule, Letting State-Licensed Issuers Operate up to 12 Months During Certification",
-    "link": "https://home.treasury.gov/news/press-releases/sb0721?type=content",
-    "score": 74,
-    "snippet": "Treasury Finalizes GENIUS Act Stablecoin Rule, Letting State-Licensed Issuers Operate up to 12 Months During Certification",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "tree:usgov",
-    "source": "TreeOfAlpha/usGov",
-    "published_at": "2026-12-23T18:26:36.126000+00:00",
-    "verdict": "keep",
-    "axis": "regulatory_action",
-    "reason": "concrete regulatory action ('licensed')",
-    "matched": "licensed",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "GENIUS"
     ]
   },
   {
@@ -119,29 +89,62 @@
     ]
   },
   {
-    "id": "bdb400fb0055956e8308a0f46b902837e31a2b3f",
-    "title": "Crypto billionaire Nate Allman died at 32 without a will or children; Hawaii law entitles his parents to split his $1.1 billion estate, but his family is now fighting former colleagues over Ondo Finance control",
-    "link": "https://timesofindia.indiatimes.com/world/us/crypto-billionaire-nate-allman-died-at-32-without-a-will-or-children-hawaii-law-entitles-his-parents-to-split-his-1-1-billion-estate-but-his-family-is-now-fighting-former-colleagues-over-ondo-finance-control/articleshow/136995329.cms",
-    "score": 59,
-    "snippet": "Crypto billionaire Nate Allman died at 32 without a will or children; Hawaii law entitles his parents to split his $1.1 billion estate, but his family is now fighting former colleagues over Ondo Finance control",
-    "regions": [],
-    "primary_region": null,
+    "id": "4108470105ed609990df0ee4584fc81819960045",
+    "title": "Spot Bitcoin ETFs Record Steep $902 Million Weekly Outflow as BlackRock, Fidelity Funds Face Heavy Selling",
+    "link": "https://www.crowdfundinsider.com/2026/12/331754-spot-bitcoin-etfs-record-steep-902-million-weekly-outflow-as-blackrock-fidelity-funds-face-heavy-selling",
+    "score": 64,
+    "snippet": "Spot Bitcoin ETFs Record Steep $902 Million Weekly Outflow as BlackRock, Fidelity Funds Face Heavy Selling",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 40,
+    "financial": 30,
     "matched_topics": [],
-    "feed_name": "tree:times of india",
+    "feed_name": "tree:crowdfundinsider",
     "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-23T19:50:03.829000+00:00",
+    "published_at": "2026-12-24T13:24:02.482000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
-      "ONDO"
+      "BTC"
+    ]
+  },
+  {
+    "id": "ced80b78964f67b67ac415000f9d5210bd4b19d1",
+    "title": "Newton authorizes every mint and transfer on TIN Circle, a tokenized trade finance platform for Vietnamese exporters $217M in funding already committed Newton, the authorization layer for assets on the move",
+    "link": "https://x.com/NewtonFndn/status/2136088250938761520#",
+    "score": 64,
+    "snippet": "Newton authorizes every mint and transfer on TIN Circle, a tokenized trade finance platform for Vietnamese exporters $217M in funding already committed Newton, the authorization layer for assets on the move",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "regulation",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "tree:x:newtonfndn",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-24T13:15:00.698000+00:00",
+    "verdict": "keep",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('authorizes')",
+    "matched": "authorizes",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "NEWT"
     ]
   },
   {
@@ -151,12 +154,13 @@
     "score": 54,
     "snippet": "Tether froze more than $3.7 billion in illicit assets this year.",
     "regions": [
+      "US",
       "APAC"
     ],
     "primary_region": "APAC",
     "category": "other",
     "source_tier": "B",
-    "consensus": 2,
+    "consensus": 4,
     "financial": 40,
     "matched_topics": [
       "Stablecoin adoption"
@@ -229,10 +233,62 @@
     ]
   },
   {
+    "id": "de6e34a00cb738f8bf6daa5afca6da3399b24fd0",
+    "title": "One Token Is a Third of Tokenized Commodities",
+    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+    "score": 50,
+    "snippet": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares ",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "B",
+    "consensus": 2,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA"
+    ],
+    "feed_name": "theblock",
+    "source": "Google News RSS",
+    "published_at": "2026-12-24T17:00:00+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "rss+tree",
+    "coins": []
+  },
+  {
+    "id": "6769714850664942980951ac19ccaf49ec91674b",
+    "title": "Tom Lee Grilled on CNBC Over $188 Million Pay Package as Bitmine Shares Halve On December 23, a CNBC host @CNBC pressed Bitmine Chairman Tom Lee @fundstrat on his $188 million pay package, pointing to a more than 50% dro",
+    "link": "https://x.com/WuBlockchain/status/2136159988410356176#",
+    "score": 50,
+    "snippet": "Tom Lee Grilled on CNBC Over $188 Million Pay Package as Bitmine Shares Halve On December 23, a CNBC host @CNBC pressed Bitmine Chairman Tom Lee @fundstrat on his $188 million pay package, pointing to a more than 50% drop in Bitmine shares this year and roughly $11 billion in unrealized losses on it",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:x:wublockchain",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-24T18:00:04.307000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "ETH"
+    ]
+  },
+  {
     "id": "bdd1056374ed7bedf4b9d718e1b3dd9ec1c16b9e",
     "title": "Bitcoin's $9 Billion Christmas Options Expiry Puts Traders on Edge",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/bitcoin-s-9-billion-christmas-options-expiry-puts-traders-on-edge",
-    "score": 50,
+    "score": 44,
     "snippet": "Bitcoin's $9 Billion Christmas Options Expiry Puts Traders on Edge",
     "regions": [],
     "primary_region": null,
@@ -253,85 +309,6 @@
     "coins": [
       "BTC"
     ]
-  },
-  {
-    "id": "96e987ec60ffad943884475803097ffa5fda6ab1",
-    "title": "Liberman orders sanctions on crypto wallets linked to Iranian terror funding",
-    "link": "https://www.timesofisrael.com/liberman-orders-sanctions-on-crypto-wallets-linked-to-iranian-terror-funding",
-    "score": 50,
-    "snippet": "Liberman orders sanctions on crypto wallets linked to Iranian terror funding",
-    "regions": [],
-    "primary_region": null,
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:times of israel",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-24T09:12:29.931000+00:00",
-    "verdict": "keep",
-    "axis": "regulatory_action",
-    "reason": "concrete regulatory action ('sanctions')",
-    "matched": "sanctions",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": []
-  },
-  {
-    "id": "9ee2001bc519b5524ab3aeaadba3dbc8ff583a0f",
-    "title": "Following the December 16 security incident, we intend to cover any verified shortfall caused by the exploit, subject to funding approval by the Initia Foundation. The team is currently reconciling balances and working o",
-    "link": "https://x.com/initia/status/2136014131434324398#",
-    "score": 50,
-    "snippet": "Following the December 16 security incident, we intend to cover any verified shortfall caused by the exploit, subject to funding approval by the Initia Foundation. The team is currently reconciling balances and working on next steps. The Initia L1 and rollups remain halted, and no action is required",
-    "regions": [],
-    "primary_region": null,
-    "category": "regulation",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:initia",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-24T08:20:29.292000+00:00",
-    "verdict": "keep",
-    "axis": "regulatory_action",
-    "reason": "concrete regulatory action ('approval')",
-    "matched": "approval",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "INIT"
-    ]
-  },
-  {
-    "id": "d7fa9dac134241bdb623cc874a47c9354975ff74",
-    "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement - unchainedcrypto.com",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVRnWE54a1VxMHVNNE1HNjVySjNrNjZkOXA1OWlfT1RWa29Ebzg3Z3VGTWV2eDNwUzNkRmFPa3lPUHpUcXM2M3lQbTc3QnNqRUhrVUhKWk1TYUJzdHZxX1N2VjdsVmtPUWNLUDVuUDQtZmlWeHhWZTRtNmlRdXJVemdqZnVBQ2N1RTNnUkVfcjc5Ym1wU2JNRnU4TzJKdFNkekJKdFdfNU9Kd3FpSXBBYkR6dEhLUE5scVFhMmVhX1Q?oc=5",
-    "score": 45,
-    "snippet": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement unchainedcrypto.com",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "stablecoin_adoption",
-    "source": "Google News RSS",
-    "published_at": "2026-12-24T12:08:00+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launches')",
-    "matched": "launches",
-    "fulltext": true,
-    "origin": "rss",
-    "coins": []
   },
   {
     "id": "42321c53bb86886be767472692b3ae9a9aec8ea0",
@@ -388,29 +365,30 @@
     ]
   },
   {
-    "id": "e0753b03cfeb03beb9b7849fff9f5cb24e24e178",
-    "title": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
-    "link": "https://www.thestreet.com/crypto/markets/bitcoin-bulls-face-a-9-billion-options-expiry-on-christmas-day",
-    "score": 44,
-    "snippet": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
+    "id": "ea6a638192ec94f8d398e03817375b635aa989e3",
+    "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement - Chainwire",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY041RVJNZVFDdmZUaGd6aEJ0WWQxR29BeFpvN195VUFzVFQweFpZa0ZLYW1BMlhBZ3FKZzB5M1JoOE1TeVk4THMxaFpjd0tMVnc4dFJIZEUzbENJdHg4bUUya3VvLUttU01VY3p3N045clVLNFhWNDc5aktlRUpWaEtqY2ktQVJEMmlkcnlGVVMzd2ZEaEQycjhJTU0yX0ViZmdYLU5kMlg1eTZTNUNUV1ZpUXE?oc=5",
+    "score": 39,
+    "snippet": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement Chainwire",
     "regions": [],
     "primary_region": null,
-    "category": "other",
+    "category": "product",
     "source_tier": "C",
     "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:the street",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-23T18:10:17.932000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "stablecoin_adoption",
+    "source": "Google News RSS",
+    "published_at": "2026-12-24T12:45:59+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launches')",
+    "matched": "launches",
     "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BTC"
-    ]
+    "origin": "rss",
+    "coins": []
   }
 ]
