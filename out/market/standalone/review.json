@@ -22,7 +22,7 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('approval')",
     "matched": "approval",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "INJ"
@@ -51,7 +51,7 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('approval')",
     "matched": "approval",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "INJ"
@@ -80,7 +80,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "ASTR"
@@ -108,7 +108,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "ETH",
@@ -116,29 +116,31 @@
     ]
   },
   {
-    "id": "32aef4c147716e30e391502a831222dc3e2d75b4",
-    "title": "Service Update The GUNZ Testnet is back online, and Off The Grid is once again available on Xbox, PlayStation, and Steam. As a precautionary measure, the GUNZ Mainnet will be brought back online once our security and eng",
-    "link": "https://x.com/GunzillaGames/status/2136193620734857254#",
-    "score": 54,
-    "snippet": "Service Update The GUNZ Testnet is back online, and Off The Grid is once again available on Xbox, PlayStation, and Steam. As a precautionary measure, the GUNZ Mainnet will be brought back online once our security and engineering teams have completed the necessary checks. At this time, we have no ind",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
+    "id": "d4d6c1e30ca18053082aa304b5fd2630ec249eb1",
+    "title": "Coinbase Expects Federal Reserve Interest Rates and Quantum Computing Security to Impact Bitcoin Price in 2027",
+    "link": "https://www.crowdfundinsider.com/2026/12/332292-coinbase-expects-federal-reserve-interest-rates-and-quantum-computing-security-to-impact-bitcoin-price-in-2027",
+    "score": 50,
+    "snippet": "Coinbase Expects Federal Reserve Interest Rates and Quantum Computing Security to Impact Bitcoin Price in 2027",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "regulation",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
     "matched_topics": [],
-    "feed_name": "tree:x:gunzillagames",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-24T20:13:42.723000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('back')",
-    "matched": "back",
-    "fulltext": true,
+    "feed_name": "tree:crowdfundinsider",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-25T20:42:46.574000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
-      "GUN"
+      "BTC"
     ]
   },
   {
@@ -172,7 +174,7 @@
     "id": "03036c1d281754478a7e7edb177686f926c9366b",
     "title": "Key facts: Tether Russia ordered USDT blocks; keys flagged; Utexo launch had no tokens - TradingView",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWm9yVV9nSEJocllRcXVYZ0ZGSGxZVURpZmhFWjhHS2ZocGVQbzhFckFqT0k0bzNDZUdrbUxEZ1N2clltWEF5bmdteGdJdGczcTJPM3U2OTZ4bXlEY09Gay1FWG1zSWtrQ2x0SF8xQXpTWjJ4dWJiVFMtSlRmeDF0MlJCQmZTVWRRcGtHMldEeUp5QnRwNTFtSENVTW1GQ1QxenZBalJvZEFfNzBfUlFOV250cjlsOGNEWHh3ZE9TODUxVHVlLXFQelVvYmhmejN4NjVwbGl0WW90NUF6Ync?oc=5",
-    "score": 45,
+    "score": 39,
     "snippet": "Key facts: Tether Russia ordered USDT blocks; keys flagged; Utexo launch had no tokens TradingView",
     "regions": [],
     "primary_region": null,
@@ -191,35 +193,9 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "rss",
     "coins": []
-  },
-  {
-    "id": "6769714850664942980951ac19ccaf49ec91674b",
-    "title": "Tom Lee Grilled on CNBC Over $188 Million Pay Package as Bitmine Shares Halve On December 23, a CNBC host @CNBC pressed Bitmine Chairman Tom Lee @fundstrat on his $188 million pay package, pointing to a more than 50% dro",
-    "link": "https://x.com/WuBlockchain/status/2136159988410356176#",
-    "score": 44,
-    "snippet": "Tom Lee Grilled on CNBC Over $188 Million Pay Package as Bitmine Shares Halve On December 23, a CNBC host @CNBC pressed Bitmine Chairman Tom Lee @fundstrat on his $188 million pay package, pointing to a more than 50% drop in Bitmine shares this year and roughly $11 billion in unrealized losses on it",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:x:wublockchain",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-24T18:00:04.307000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "ETH"
-    ]
   },
   {
     "id": "9398496c78256c7cd5b4c5373be418b79158b44b",
@@ -227,11 +203,8 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkRYa2VKNWsxUktxQ0E5X09RWjc0cmQtUUVZV2lIbVNBYklsYWhoTDRvb2U0aDBWR1QwUzlmRzg5ejZrZ2hJc0Nod2VwOW1USHItR3UwbVNvdjZHTTUzVzNIQVBfRzFzeEhEcjlRaVF0U3dfZFNoVnRsY05OaWVxVk4xSjZjZC1QTEx6N05YeFdCZDJCSHJN?oc=5",
     "score": 35,
     "snippet": "SBI Group Will Launch the JPYSC Stablecoin on the Ethereum Network Incrypted",
-    "regions": [
-      "US",
-      "APAC"
-    ],
-    "primary_region": "US",
+    "regions": [],
+    "primary_region": null,
     "category": "product",
     "source_tier": "C",
     "consensus": 1,
@@ -247,7 +220,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "rss",
     "coins": []
   }
