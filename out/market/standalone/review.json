@@ -1,9 +1,38 @@
 [
   {
+    "id": "02eb76a256089481e4c7e30c8211c9bbd85f2664",
+    "title": "<https://twitter.com/injective/status/2136286832988143723> Injective 🥷 (@injective) IIP-729, the proposal to launch Frontier, Injective’s first post-quantum testnet, has reached 99% approval among $INJ stakers. The propo",
+    "link": "https://discord.com/channels/739552603322450092/751021588962344992/1585918781119533207",
+    "score": 85,
+    "snippet": "<https://twitter.com/injective/status/2136286832988143723> Injective 🥷 (@injective) IIP-729, the proposal to launch Frontier, Injective’s first post-quantum testnet, has reached 99% approval among $INJ stakers. The proposal is on track to pass in three days. Quantum-resistant infrastructure for RWAs",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Tokenized funds & RWA",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:injective",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-25T07:15:04.729000+00:00",
+    "verdict": "keep",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('approval')",
+    "matched": "approval",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "INJ"
+    ]
+  },
+  {
     "id": "4aa043a5339cdcd3c09c70a025cafd122b82125b",
     "title": "IIP-729, the proposal to launch Frontier, Injective’s first post-quantum testnet, has reached 99% approval among $INJ stakers. The proposal is on track to pass in three days. Quantum-resistant infrastructure for RWAs, pe",
     "link": "https://x.com/injective/status/2136286832988143723#",
-    "score": 85,
+    "score": 79,
     "snippet": "IIP-729, the proposal to launch Frontier, Injective’s first post-quantum testnet, has reached 99% approval among $INJ stakers. The proposal is on track to pass in three days. Quantum-resistant infrastructure for RWAs, perps, privacy and the new internet economy is nearly here.",
     "regions": [],
     "primary_region": null,
@@ -22,40 +51,10 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('approval')",
     "matched": "approval",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "INJ"
-    ]
-  },
-  {
-    "id": "c031784431c633b4df0be22eb2eec772962ec866",
-    "title": "Tether-Backed Utexo Launches Bridged USDT on Bitcoin Mainnet Tether-backed payments startup Utexo has begun issuing bridged USDT on Bitcoin’s mainnet following testnet trials. The token is issued via the RGB protocol, su",
-    "link": "https://x.com/WuBlockchain/status/2135969197742227718#",
-    "score": 84,
-    "snippet": "Tether-Backed Utexo Launches Bridged USDT on Bitcoin Mainnet Tether-backed payments startup Utexo has begun issuing bridged USDT on Bitcoin’s mainnet following testnet trials. The token is issued via the RGB protocol, supports private transfers and is backed 1:1 by USDT0 locked on Arbitrum, accordin",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:wublockchain",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-24T05:21:56.207000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launches')",
-    "matched": "launches",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "ARB",
-      "BTC"
     ]
   },
   {
@@ -80,41 +79,12 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('approval')",
     "matched": "approval",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "BNB",
       "ARB",
       "ETH"
-    ]
-  },
-  {
-    "id": "25a22bac0ba572ea1f8b1e06894bf1432f69f1e4",
-    "title": "$ZETA's migration to Solana is done. Since then we've been looking hard at where the industry is. There are about 425 chains. Five of them hold 81% of the money in DeFi. The other 420 split about $11 billion and still ha",
-    "link": "https://x.com/ZetaChain/status/2135946644382421222#",
-    "score": 69,
-    "snippet": "$ZETA's migration to Solana is done. Since then we've been looking hard at where the industry is. There are about 425 chains. Five of them hold 81% of the money in DeFi. The other 420 split about $11 billion and still have to pay for validators and infra. We know that cost. We think launches fade fr",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:zetachain",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-24T03:52:19.255000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launches')",
-    "matched": "launches",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "ZETA",
-      "SOL"
     ]
   },
   {
@@ -139,7 +109,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "BTC"
@@ -170,10 +140,68 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('authorizes')",
     "matched": "authorizes",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "NEWT"
+    ]
+  },
+  {
+    "id": "b903807306dad66ac668fd6b18adc22838808df4",
+    "title": "🇯🇵 Following today's Cabinet decision, JPYSC—a Japanese yen stablecoin with no transfer limits—will launch across public chains starting January 6. We will connect the global funding currency to the onchain economy. http",
+    "link": "https://x.com/WatanabeSota/status/2136351288472608917#",
+    "score": 60,
+    "snippet": "🇯🇵 Following today's Cabinet decision, JPYSC—a Japanese yen stablecoin with no transfer limits—will launch across public chains starting January 6. We will connect the global funding currency to the onchain economy. https://startale.com/ja/news/jpysc-public",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:watanabesota",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-25T06:40:13.628000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "ASTR"
+    ]
+  },
+  {
+    "id": "389f35c4e39f93062303dae5776a27f074041b61",
+    "title": "Bitcoin Spot ETFs Record $282 Million in Net Inflows on December 24 On December 24 (ET), Bitcoin spot ETFs recorded total net inflows of $282 million, led by Fidelity’s FBTC with $141 million. Ethereum spot ETFs recorded",
+    "link": "https://x.com/WuBlockchain/status/2136331083956342980#",
+    "score": 60,
+    "snippet": "Bitcoin Spot ETFs Record $282 Million in Net Inflows on December 24 On December 24 (ET), Bitcoin spot ETFs recorded total net inflows of $282 million, led by Fidelity’s FBTC with $141 million. Ethereum spot ETFs recorded total net inflows of $36.41 million, with Grayscale’s ETH the only fund posting",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 30,
+    "matched_topics": [],
+    "feed_name": "tree:x:wublockchain",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-25T05:19:56.790000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "ETH",
+      "BTC"
     ]
   },
   {
@@ -196,37 +224,10 @@
     "axis": "market_event",
     "reason": "concrete market event ('back')",
     "matched": "back",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "GUN"
-    ]
-  },
-  {
-    "id": "c64abb75342e51f8f60a3662e11f722cf8fcc5a4",
-    "title": "THE BLOCK: A whale has swapped 4,408 BTC ($208 million) for 142,358 ETH ($217.7 million) since Nov. 24, according to Lookonchain. $BTC $ETH",
-    "link": "https://x.com/TheBlockCo/status/2135950293280162106#",
-    "score": 54,
-    "snippet": "THE BLOCK: A whale has swapped 4,408 BTC ($208 million) for 142,358 ETH ($217.7 million) since Nov. 24, according to Lookonchain. $BTC $ETH",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 30,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-24T04:06:49.290000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "BTC",
-      "ETH"
     ]
   },
   {
@@ -235,8 +236,10 @@
     "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
     "score": 44,
     "snippet": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares ",
-    "regions": [],
-    "primary_region": null,
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
     "category": "other",
     "source_tier": "B",
     "consensus": 2,
@@ -251,7 +254,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "rss+tree",
     "coins": []
   },
@@ -275,7 +278,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "ETH"
@@ -301,63 +304,10 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "BTC"
     ]
-  },
-  {
-    "id": "42321c53bb86886be767472692b3ae9a9aec8ea0",
-    "title": "NEW: Trump family-linked crypto ventures have lost roughly $8.5 billion in market value during 2026, according to the Financial Times. World Liberty Financial accounted for $3.7 billion of the decline and Trump Media & T",
-    "link": "https://x.com/TheBlockCo/status/2135995470254420073#",
-    "score": 44,
-    "snippet": "NEW: Trump family-linked crypto ventures have lost roughly $8.5 billion in market value during 2026, according to the Financial Times. World Liberty Financial accounted for $3.7 billion of the decline and Trump Media & Technology Group for another $2.5 billion.",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 40,
-    "matched_topics": [],
-    "feed_name": "tree:x:theblockco",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-24T07:06:20.144000+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "WLFI"
-    ]
-  },
-  {
-    "id": "ea6a638192ec94f8d398e03817375b635aa989e3",
-    "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement - Chainwire",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY041RVJNZVFDdmZUaGd6aEJ0WWQxR29BeFpvN195VUFzVFQweFpZa0ZLYW1BMlhBZ3FKZzB5M1JoOE1TeVk4THMxaFpjd0tMVnc4dFJIZEUzbENJdHg4bUUya3VvLUttU01VY3p3N045clVLNFhWNDc5aktlRUpWaEtqY2ktQVJEMmlkcnlGVVMzd2ZEaEQycjhJTU0yX0ViZmdYLU5kMlg1eTZTNUNUV1ZpUXE?oc=5",
-    "score": 39,
-    "snippet": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement Chainwire",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "stablecoin_adoption",
-    "source": "Google News RSS",
-    "published_at": "2026-12-24T12:45:59+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launches')",
-    "matched": "launches",
-    "fulltext": true,
-    "origin": "rss",
-    "coins": []
   }
 ]
