@@ -22,7 +22,7 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('approval')",
     "matched": "approval",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "INJ"
@@ -51,10 +51,43 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('approval')",
     "matched": "approval",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "INJ"
+    ]
+  },
+  {
+    "id": "17d473a5537e2fb7a230590b54c7742570f73b40",
+    "title": "Crypto News - 25 December 2026 Bitcoin traded at approximately $50,152 on December 25, gaining 3.2% over the previous 24 hours and 9.1% over the past seven days, bringing its market capitalization back above $1 trillion.",
+    "link": "https://x.com/metalpaysme/status/2136589153597087951#",
+    "score": 60,
+    "snippet": "Crypto News - 25 December 2026 Bitcoin traded at approximately $50,152 on December 25, gaining 3.2% over the previous 24 hours and 9.1% over the past seven days, bringing its market capitalization back above $1 trillion. Ethereum climbed 6.0% over the week to $1,597, while Solana and XRP recorded ga",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 50,
+    "matched_topics": [],
+    "feed_name": "tree:x:metalpaysme",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-25T22:25:25.202000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('back')",
+    "matched": "back",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "MTL",
+      "XRP",
+      "USDC",
+      "IBIT",
+      "ETH",
+      "LTC",
+      "BTC",
+      "SOL"
     ]
   },
   {
@@ -80,7 +113,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "ASTR"
@@ -108,7 +141,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "ETH",
@@ -137,7 +170,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "BTC"
@@ -147,10 +180,13 @@
     "id": "91f8c40c49c1e97c10652c333ce142ba9d3bc028",
     "title": "Inside Venice, bitcoin pioneer Erik Voorhees' $1 billion private AI company",
     "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-    "score": 50,
+    "score": 44,
     "snippet": "Inside Venice, bitcoin pioneer Erik Voorhees' $1 billion private AI company",
-    "regions": [],
-    "primary_region": null,
+    "regions": [
+      "US",
+      "APAC"
+    ],
+    "primary_region": "US",
     "category": "other",
     "source_tier": "B",
     "consensus": 1,
@@ -163,7 +199,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "BTC",
@@ -193,7 +229,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "rss",
     "coins": []
   },
@@ -220,7 +256,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "rss",
     "coins": []
   }
