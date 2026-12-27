@@ -1,9 +1,35 @@
 [
   {
+    "id": "e50cdd65edbd006a9f3719f5b76712cf23e8b579",
+    "title": "Sei has processed 5.28 billion transactions in live production. Sustaining real spot volume and millions of deployed contracts proves the network holds up under load. Sei Giga's public testnet raises that ceiling from he",
+    "link": "https://x.com/SeiNetwork/status/2137216960081678376#",
+    "score": 110,
+    "snippet": "Sei has processed 5.28 billion transactions in live production. Sustaining real spot volume and millions of deployed contracts proves the network holds up under load. Sei Giga's public testnet raises that ceiling from here.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:x:seinetwork",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-27T16:00:05.852000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('deployed')",
+    "matched": "deployed",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "SEI"
+    ]
+  },
+  {
     "id": "6260e92cc38166472c520f5bb40dc160b2d60855",
     "title": "2026 was a landmark year for regulatory recognition and institutional access to digital commodities, with LINK becoming more widely available across traditional financial markets. • The @SECGov and @CFTC identified LINK",
     "link": "https://x.com/chainlink/status/2137186762758004818#",
-    "score": 105,
+    "score": 99,
     "snippet": "2026 was a landmark year for regulatory recognition and institutional access to digital commodities, with LINK becoming more widely available across traditional financial markets. • The @SECGov and @CFTC identified LINK as a digital commodity in a joint interpretive release. • @Grayscale launched it",
     "regions": [
       "US"
@@ -30,30 +56,113 @@
     ]
   },
   {
-    "id": "af15b73c1577a390bc04a365800ade3f25f3e2d6",
-    "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-    "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-    "score": 64,
-    "snippet": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "B",
-    "consensus": 3,
-    "financial": 40,
-    "matched_topics": [
-      "Stablecoin adoption"
+    "id": "56a2bd7e1487f71304b2e2303c528424756e09dc",
+    "title": "US National Debt Surges to Record $40.87 Trillion: Implications for Bitcoin, Stock Markets, a Fed Pivot, and the 2027 Outlook",
+    "link": "https://www.crowdfundinsider.com/2026/12/332567-us-national-debt-surges-to-record-40-87-trillion-implications-for-bitcoin-stock-markets-a-fed-pivot-and-the-2027-outlook",
+    "score": 80,
+    "snippet": "US National Debt Surges to Record $40.87 Trillion: Implications for Bitcoin, Stock Markets, a Fed Pivot, and the 2027 Outlook",
+    "regions": [
+      "US"
     ],
-    "feed_name": "theblock",
-    "source": "Google News RSS",
-    "published_at": "2026-12-26T19:09:56+00:00",
+    "primary_region": "US",
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 50,
+    "matched_topics": [],
+    "feed_name": "tree:crowdfundinsider",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-27T18:56:54.200000+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
     "fulltext": true,
-    "origin": "rss+tree",
-    "coins": []
+    "origin": "tree",
+    "coins": [
+      "BTC"
+    ]
+  },
+  {
+    "id": "a76e6eaade80592449b8260a167bd6251e5f64a5",
+    "title": "AIP-137 moved in stages: accepted, merged into the codebase, tested on testnet, approved by governance, and now live on Aptos mainnet. Accounts can add post-quantum signatures while keeping the same address and the same",
+    "link": "https://x.com/Aptos/status/2137232082804048364#",
+    "score": 75,
+    "snippet": "AIP-137 moved in stages: accepted, merged into the codebase, tested on testnet, approved by governance, and now live on Aptos mainnet. Accounts can add post-quantum signatures while keeping the same address and the same funds. @TheStreet has the story: https://www.thestreet.com/crypto/innovation/apt",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [],
+    "feed_name": "tree:x:aptos",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-27T17:00:11.392000+00:00",
+    "verdict": "keep",
+    "axis": "regulatory_action",
+    "reason": "concrete regulatory action ('approved')",
+    "matched": "approved",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "APT"
+    ]
+  },
+  {
+    "id": "a2aa8be9b474ee78debca14b1e1a21736d7fe390",
+    "title": "SOL Strategies Cuts Solana Treasury by 35% to Service Debt Following C$102 Million Annual Loss",
+    "link": "https://www.crowdfundinsider.com/2026/12/332267-sol-strategies-cuts-solana-treasury-by-35-to-service-debt-following-c102-million-annual-loss",
+    "score": 70,
+    "snippet": "SOL Strategies Cuts Solana Treasury by 35% to Service Debt Following C$102 Million Annual Loss",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 30,
+    "matched_topics": [],
+    "feed_name": "tree:crowdfundinsider",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-27T19:27:32.951000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "SOL"
+    ]
+  },
+  {
+    "id": "a49746b9a1fbb7895559a5f18b461ae57c40a4ba",
+    "title": "this week on clanker apparently nobody told the builders it was christmas @crimepadwtf went live on base. my lawyer says that’s the end of this paragraph on http://mmmmmm.market you pick your favorite dish and i launch t",
+    "link": "https://x.com/clanker_world/status/2137221468324839873#",
+    "score": 50,
+    "snippet": "this week on clanker apparently nobody told the builders it was christmas @crimepadwtf went live on base. my lawyer says that’s the end of this paragraph on http://mmmmmm.market you pick your favorite dish and i launch the coin. holders earn a share of trading fees in @flynetchain’s $FLY. the restau",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:clanker_world",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-27T16:18:00.860000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "CLANKER",
+      "FLY"
+    ]
   },
   {
     "id": "01e07e45ad73cb3e8793b771dd2d5b79e9262c98",
