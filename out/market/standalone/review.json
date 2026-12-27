@@ -19,7 +19,7 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('approval')",
     "matched": "approval",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "BNB"
@@ -47,37 +47,11 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "DUSK"
     ]
-  },
-  {
-    "id": "af15b73c1577a390bc04a365800ade3f25f3e2d6",
-    "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-    "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-    "score": 70,
-    "snippet": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-    "regions": [],
-    "primary_region": null,
-    "category": "other",
-    "source_tier": "B",
-    "consensus": 4,
-    "financial": 40,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "theblock",
-    "source": "Google News RSS",
-    "published_at": "2026-12-26T19:09:56+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": true,
-    "origin": "rss+tree",
-    "coins": []
   },
   {
     "id": "9057cdeca9d52f0a1fcbc050ede09d541e7ce8b5",
@@ -101,13 +75,39 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": true,
+    "fulltext": false,
     "origin": "tree",
     "coins": [
       "COOKIE",
       "TRUMP",
       "BMT"
     ]
+  },
+  {
+    "id": "af15b73c1577a390bc04a365800ade3f25f3e2d6",
+    "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+    "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+    "score": 64,
+    "snippet": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "B",
+    "consensus": 4,
+    "financial": 40,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "theblock",
+    "source": "Google News RSS",
+    "published_at": "2026-12-26T19:09:56+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": false,
+    "origin": "rss+tree",
+    "coins": []
   },
   {
     "id": "7744303c58d53677225edfe0ca3f3062bcfc25ab",
@@ -134,7 +134,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": true,
+    "fulltext": false,
     "origin": "rss",
     "coins": []
   }
