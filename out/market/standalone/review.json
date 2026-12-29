@@ -23,7 +23,7 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('licensed')",
     "matched": "licensed",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": []
   },
@@ -49,41 +49,13 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "DATAIP",
       "DATA",
       "SUI"
     ]
-  },
-  {
-    "id": "1c9aec86e2a0450df34915690fbb4b5562bc2391",
-    "title": "OCC Gives Ark Bank OK to Issue Stablecoins",
-    "link": "https://www.pymnts.com/news/banking/2026/occ-gives-ark-bank-ok-to-issue-stablecoins/",
-    "score": 90,
-    "snippet": "Federal regulators have allowed Texas-based First National Bank of Cooper to transform into stablecoin-focused Ark Bank. The permission from the Office of the Comptroller of the Currency (OCC) granted earlier this month allows an Ark subsidiary to issue and redeem payment stablecoins, manage reserve",
-    "regions": [
-      "US"
-    ],
-    "primary_region": "US",
-    "category": "regulation",
-    "source_tier": "B",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption"
-    ],
-    "feed_name": "pymnts",
-    "source": "Google News RSS",
-    "published_at": "2026-12-28T20:17:27+00:00",
-    "verdict": "review",
-    "axis": "low_signal",
-    "reason": "no concrete market event or clear noise signal",
-    "matched": null,
-    "fulltext": false,
-    "origin": "rss",
-    "coins": []
   },
   {
     "id": "b9091c511124b85e1930f509c6fd4f49d8d297a0",
@@ -107,12 +79,40 @@
     "axis": "market_event",
     "reason": "concrete market event ('raises $')",
     "matched": "raises $",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "STRC",
       "MSTR",
       "BTC"
+    ]
+  },
+  {
+    "id": "e4d6c2b6158bb5c4964257f597474de25e34e84d",
+    "title": "THE BLOCK: Ethereum has launched orb-devnet-1, a post-quantum testnet running eight consensus clients across 51 nodes with 45,216 validators and 22.8 million ETH staked in simulation. Its focus is collecting cross-client",
+    "link": "https://x.com/TheBlockCo/status/2137714468440453332#",
+    "score": 80,
+    "snippet": "THE BLOCK: Ethereum has launched orb-devnet-1, a post-quantum testnet running eight consensus clients across 51 nodes with 45,216 validators and 22.8 million ETH staked in simulation. Its focus is collecting cross-client performance data to refine PQ Orbit ahead of the Izar upgrade, Ethereum develop",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:theblockco",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-29T00:57:01.313000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launched')",
+    "matched": "launched",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "ETH"
     ]
   },
   {
@@ -138,7 +138,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('launch')",
     "matched": "launch",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "CC"
@@ -166,7 +166,7 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('approval')",
     "matched": "approval",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "SPK"
@@ -192,7 +192,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "BMNR",
@@ -205,8 +205,10 @@
     "link": "https://www.prnewswire.co.uk/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975142.html",
     "score": 69,
     "snippet": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion",
-    "regions": [],
-    "primary_region": null,
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
@@ -219,7 +221,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "BMNR",
@@ -227,32 +229,32 @@
     ]
   },
   {
-    "id": "0d1c6ea0c5d8acd3b7fefddbaee7f40190416f45",
-    "title": "Ethena Adds Tether's USAT to the Assets Backing Its $5 Billion Stablecoin",
-    "link": "https://unchainedcrypto.com/ethena-adds-tethers-usat-to-the-assets-backing-its-5-billion-stablecoin",
-    "score": 60,
-    "snippet": "Ethena Adds Tether's USAT to the Assets Backing Its $5 Billion Stablecoin",
-    "regions": [],
-    "primary_region": null,
+    "id": "db55692529f2753a56d0b23825226d656707b317",
+    "title": "Texas-Based Ark Bank Moves Closer to Becoming a Stablecoin Specialist",
+    "link": "https://www.pymnts.com/news/banking/2026/occ-gives-ark-bank-ok-to-issue-stablecoins/",
+    "score": 59,
+    "snippet": "Federal regulators have allowed Texas-based First National Bank of Cooper to transform into stablecoin-focused Ark Bank. The permission from the Office of the Comptroller of the Currency (OCC) granted earlier this month allows an Ark subsidiary to issue and redeem payment stablecoins, manage reserve",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
     "category": "other",
-    "source_tier": "C",
+    "source_tier": "B",
     "consensus": 1,
-    "financial": 40,
+    "financial": 0,
     "matched_topics": [
       "Stablecoin adoption"
     ],
-    "feed_name": "tree:unchained",
-    "source": "TreeOfAlpha/Blogs",
-    "published_at": "2026-12-28T20:45:09.760000+00:00",
+    "feed_name": "pymnts",
+    "source": "Google News RSS",
+    "published_at": "2026-12-28T20:17:27+00:00",
     "verdict": "review",
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
-    "origin": "tree",
-    "coins": [
-      "ENA"
-    ]
+    "fulltext": true,
+    "origin": "rss",
+    "coins": []
   },
   {
     "id": "2d1619f95b1e0b57449ccf7f34a0cedfd055879a",
@@ -274,7 +276,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('buys')",
     "matched": "buys",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "BTC"
@@ -286,8 +288,10 @@
     "link": "https://unchainedcrypto.com/strive-lifts-bitcoin-treasury-to-44444-btc-as-stock-sales-raise-26-7-million",
     "score": 59,
     "snippet": "Strive Lifts Bitcoin Treasury to 44,444 BTC as Stock Sales Raise $26.7 Million",
-    "regions": [],
-    "primary_region": null,
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
     "category": "fundraising",
     "source_tier": "C",
     "consensus": 1,
@@ -300,7 +304,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "BTC"
@@ -326,10 +330,40 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "ETH"
+    ]
+  },
+  {
+    "id": "0d1c6ea0c5d8acd3b7fefddbaee7f40190416f45",
+    "title": "Ethena Adds Tether's USAT to the Assets Backing Its $5 Billion Stablecoin",
+    "link": "https://unchainedcrypto.com/ethena-adds-tethers-usat-to-the-assets-backing-its-5-billion-stablecoin",
+    "score": 54,
+    "snippet": "Ethena Adds Tether's USAT to the Assets Backing Its $5 Billion Stablecoin",
+    "regions": [
+      "US"
+    ],
+    "primary_region": "US",
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "feed_name": "tree:unchained",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-28T20:45:09.760000+00:00",
+    "verdict": "review",
+    "axis": "low_signal",
+    "reason": "no concrete market event or clear noise signal",
+    "matched": null,
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "ENA"
     ]
   },
   {
@@ -352,7 +386,7 @@
     "axis": "market_event",
     "reason": "concrete market event ('raised $300 million')",
     "matched": "raised $300 million",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "MSTR",
@@ -380,7 +414,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "BNB"
@@ -410,7 +444,7 @@
     "axis": "regulatory_action",
     "reason": "concrete regulatory action ('license')",
     "matched": "license",
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": []
   },
@@ -424,7 +458,7 @@
     "primary_region": null,
     "category": "other",
     "source_tier": "B",
-    "consensus": 4,
+    "consensus": 5,
     "financial": 40,
     "matched_topics": [
       "Tokenized funds & RWA"
@@ -436,7 +470,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "rss+tree",
     "coins": []
   },
@@ -460,7 +494,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "GRVT",
@@ -473,8 +507,10 @@
     "link": "https://unchainedcrypto.com/1-66-billion-bitcoin-transfer-tied-to-mt-gox-shows-no-sign-of-a-sale-so-far",
     "score": 44,
     "snippet": "$1.66 Billion Bitcoin Transfer Tied to Mt. Gox Shows No Sign of a Sale So Far",
-    "regions": [],
-    "primary_region": null,
+    "regions": [
+      "APAC"
+    ],
+    "primary_region": "APAC",
     "category": "other",
     "source_tier": "C",
     "consensus": 1,
@@ -487,7 +523,7 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "tree",
     "coins": [
       "BTC"
