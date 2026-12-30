@@ -1,10 +1,10 @@
 [
   {
-    "id": "0f5f08c9d55ac82b83e33035177846190ad7143c",
-    "title": "Same chain. New engine. MonoMove, Aptos' new execution engine, runs smart contracts up to 55x faster than the current engine, replaying real mainnet Decibel transactions, with Move's asset rules intact. Mainnet rollout p",
-    "link": "https://discord.com/channels/945856774056083548/946124073400938497/1587516821668372633",
-    "score": 50,
-    "snippet": "Same chain. New engine. MonoMove, Aptos' new execution engine, runs smart contracts up to 55x faster than the current engine, replaying real mainnet Decibel transactions, with Move's asset rules intact. Mainnet rollout planned for 2027, pending a governance vote. https://x.com/Aptos/status/213795682",
+    "id": "3f57a829f0558098d2b4ccdd8839e59a3ab344f2",
+    "title": "Swarms 2026 Overview Swarms grew from 150K to over 880K users, expanded its marketplace to over 7.4K products, and surpassed $80M in all-time trading volume all in 1 year. We shipped 10 major framework releases, launched",
+    "link": "https://x.com/swarms_corp/status/2138080474857922992#",
+    "score": 60,
+    "snippet": "Swarms 2026 Overview Swarms grew from 150K to over 880K users, expanded its marketplace to over 7.4K products, and surpassed $80M in all-time trading volume all in 1 year. We shipped 10 major framework releases, launched Swarms Cloud, expanded our API, introduced Rust and C++ frameworks, and upgrade",
     "regions": [],
     "primary_region": null,
     "category": "regulation",
@@ -14,17 +14,50 @@
     "matched_topics": [
       "Crypto-native fintech launches"
     ],
-    "feed_name": "tree:x:aptos",
+    "feed_name": "tree:x:swarms_corp",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-29T17:05:07.302000+00:00",
+    "published_at": "2026-12-30T01:11:23.955000+00:00",
     "verdict": "kill",
     "axis": "policy",
-    "reason": "policy/rule-making, not a concrete action ('rules')",
-    "matched": "rules",
+    "reason": "policy/rule-making, not a concrete action ('framework')",
+    "matched": "framework",
     "fulltext": false,
     "origin": "tree",
     "coins": [
-      "APT"
+      "SWARMS",
+      "USDC",
+      "ACM",
+      "SOL",
+      "ETH",
+      "MET",
+      "WLD",
+      "TRUTH"
+    ]
+  },
+  {
+    "id": "2bf870f7385eb5a91e3bce42df488de19748747a",
+    "title": "TSMC \"2027 capex US$80 billion\" report... Wedbush \"demand signal\", above US$74.3 billion consensus",
+    "link": "https://view.tree.news/stories/bedD9371Tvy8Mp18KuYwBQ",
+    "score": 50,
+    "snippet": "TSMC \"2027 capex US$80 billion\" report... Wedbush \"demand signal\", above US$74.3 billion consensus",
+    "regions": [],
+    "primary_region": null,
+    "category": "other",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [],
+    "feed_name": "tree:vlsi korea",
+    "source": "TreeOfAlpha/Blogs",
+    "published_at": "2026-12-29T21:32:04.053000+00:00",
+    "verdict": "kill",
+    "axis": "policy",
+    "reason": "policy/rule-making, not a concrete action ('signal')",
+    "matched": "signal",
+    "fulltext": false,
+    "origin": "tree",
+    "coins": [
+      "TSMC"
     ]
   }
 ]
