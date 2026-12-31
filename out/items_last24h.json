@@ -1,16 +1,16 @@
 [
   {
-    "id": "c56dbd04058cf85f44bc225b2a0a12f27a0e80ce2c3de02365ff86af2df9a2b2",
+    "id": "bd4aebacc8a9a1293199330191ea5f38fc309ec41ca2f00cb6cd00192cdadc54",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
     "feed_name": "pymnts",
-    "title": "New York Updates Stablecoin Rules Ahead of Federal GENIUS Act Implementation",
+    "title": "New York Sets New Risk Controls for Stablecoin Issuers",
     "url": "https://www.pymnts.com/cryptocurrency/2026/new-york-updates-stablecoin-rules-ahead-of-federal-genius-act-implementation/",
     "canonical_url": "https://pymnts.com/cryptocurrency/2026/new-york-updates-stablecoin-rules-ahead-of-federal-genius-act-implementation/",
     "snippet": "The New York Department of Financial Services (DFS) adopted regulations that it said harmonizes its long-standing guidance on the issuance of U.S. dollar-backed stablecoins with federal requirements put in place under the GENIUS Act as well as the U.S. Department of the Treasury‘s principles for sub",
     "published_at": "2026-12-30T21:10:22+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [
       "stablecoin",
       "issuance",
@@ -59,7 +59,7 @@
     "snippet": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
     "published_at": "2026-12-30T11:01:03+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [
       "launched"
     ],
@@ -96,17 +96,17 @@
     ]
   },
   {
-    "id": "b309f2c96e4e0c6933c81295b35d6b3f928797bb415c9554a730cec2b518b393",
+    "id": "4d30bf8b02a78a55900a36acbfbb22caedff48e9b1104b3554c35b76bbc10878",
     "source": "Google News RSS",
     "source_type": "google_news_rss",
     "feed_name": "pymnts",
-    "title": "7 Financial Firms Seek Stablecoin Licenses Before GENIUS Deadline",
+    "title": "Fidelity and SoFi Lead Stablecoin License Seekers Before GENIUS Deadline",
     "url": "https://www.pymnts.com/cryptocurrency/2026/7-financial-firms-seek-stablecoin-licenses-before-genius-deadline/",
     "canonical_url": "https://pymnts.com/cryptocurrency/2026/7-financial-firms-seek-stablecoin-licenses-before-genius-deadline/",
     "snippet": "Seven companies are now seeking payment stablecoin licenses before the GENIUS Act goes into effect next month. The latest application came from Fidelity Digital Assets on Monday (Dec. 28), while SoFi and Paxos submitted their applications last week. The GENIUS Act is due to go into effect Jan. 18. J",
     "published_at": "2026-12-30T21:00:04+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [
       "stablecoin",
       "Paxos",
@@ -119,20 +119,67 @@
       "id": "https://www.pymnts.com/?p=4506029",
       "guidislink": false
     },
-    "score": 40,
+    "score": 50,
     "score_breakdown": {
       "tier1": 0,
-      "tier2": 0,
+      "tier2": 1,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
       "freshness": 10,
       "source_penalty": 0,
-      "launch_score": 0,
+      "launch_score": 10,
       "institution_bonus": 30,
       "financial_bonus": 0,
       "regulatory_bonus": 0,
       "commentary_penalty": 0,
+      "listicle_penalty": 0,
+      "generic_penalty": 0,
+      "consensus_boost": 0,
+      "cluster_size": 1
+    },
+    "consensus_boost": 0,
+    "cluster_size": 1,
+    "cluster_sources": [
+      "Google News RSS"
+    ]
+  },
+  {
+    "id": "07f2c525f0f78957737d037cbf8ea257f136d5bd93bcde3db813150ae5864317",
+    "source": "Google News RSS",
+    "source_type": "google_news_rss",
+    "feed_name": "theblock",
+    "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+    "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+    "canonical_url": "https://theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+    "snippet": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+    "published_at": "2026-12-30T22:31:02+00:00",
+    "published_at_confidence": "high",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
+    "matched_keywords": [
+      "stablecoin"
+    ],
+    "matched_topics": [
+      "Stablecoin adoption"
+    ],
+    "raw": {
+      "id": "67cdcb1b-dff2-5886-ba2a-48a18653ca46",
+      "guidislink": false
+    },
+    "score": 30,
+    "score_breakdown": {
+      "tier1": 0,
+      "tier2": 0,
+      "commentary": 1,
+      "listicle": 0,
+      "generic": 0,
+      "freshness": 10,
+      "source_penalty": 0,
+      "launch_score": 0,
+      "institution_bonus": 0,
+      "financial_bonus": 40,
+      "regulatory_bonus": 0,
+      "commentary_penalty": -20,
       "listicle_penalty": 0,
       "generic_penalty": 0,
       "consensus_boost": 0,
@@ -155,7 +202,7 @@
     "snippet": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
     "published_at": "2026-12-30T19:38:27+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [
       "stablecoin",
       "rollout",
@@ -169,14 +216,14 @@
       "id": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
       "guidislink": true
     },
-    "score": 25,
+    "score": 19,
     "score_breakdown": {
       "tier1": 0,
       "tier2": 0,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
-      "freshness": 10,
+      "freshness": 4,
       "source_penalty": 0,
       "launch_score": 0,
       "institution_bonus": 0,
@@ -205,7 +252,7 @@
     "snippet": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
     "published_at": "2026-12-30T17:22:18+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [
       "stablecoin",
       "rollout",
@@ -219,14 +266,14 @@
       "id": "73d5c9ea-ecb0-5849-8255-05a3374b39c6",
       "guidislink": false
     },
-    "score": 25,
+    "score": 19,
     "score_breakdown": {
       "tier1": 0,
       "tier2": 0,
       "commentary": 0,
       "listicle": 0,
       "generic": 0,
-      "freshness": 10,
+      "freshness": 4,
       "source_penalty": 0,
       "launch_score": 0,
       "institution_bonus": 0,
@@ -255,7 +302,7 @@
     "snippet": "A narrow waterway in the Gulf proved to be a source of leverage",
     "published_at": "2026-12-30T05:00:13+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [],
     "matched_topics": [
       "Tokenized funds & RWA"
@@ -300,7 +347,7 @@
     "snippet": "2026 in Review: How Ondo Led the Year of Tokenization Ondo Finance",
     "published_at": "2026-12-30T14:52:16+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [
       "tokenization"
     ],
@@ -347,7 +394,7 @@
     "snippet": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
     "published_at": "2026-12-30T07:44:17+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [
       "stablecoin",
       "issuance"
@@ -395,7 +442,7 @@
     "snippet": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
     "published_at": "2026-12-30T19:09:45+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [
       "crypto wallet"
     ],
@@ -406,14 +453,14 @@
       "id": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
       "guidislink": true
     },
-    "score": -10,
+    "score": -16,
     "score_breakdown": {
       "tier1": 0,
       "tier2": 0,
       "commentary": 1,
       "listicle": 0,
       "generic": 0,
-      "freshness": 10,
+      "freshness": 4,
       "source_penalty": 0,
       "launch_score": 0,
       "institution_bonus": 0,
@@ -442,7 +489,7 @@
     "snippet": "There were a plethora of developments in the fintech and banking landscape this year. However, looking back, the biggest standouts are the strive towards payments sovereignty, advancement of agentic AI, and rise in support of tokenised deposits and stablecoin.",
     "published_at": "2026-12-30T09:00:00+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [
       "stablecoin"
     ],
@@ -489,7 +536,7 @@
     "snippet": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
     "published_at": "2026-12-30T11:00:00+00:00",
     "published_at_confidence": "high",
-    "fetched_at": "2026-12-30T22:24:37.203125+00:00",
+    "fetched_at": "2026-12-31T02:52:44.113754+00:00",
     "matched_keywords": [
       "tokenized"
     ],
