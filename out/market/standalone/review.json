@@ -56,6 +56,35 @@
     ]
   },
   {
+    "id": "ae27c4c62798123b317e0b210dc8ec4504f1b541",
+    "title": "Official from TRON: JustGas is live. Our first big launch of 2027 makes sending USDT on TRON a lot cheaper. Burning TRX costs about 6.5 TRX a transfer. With JustGas it's about 1.3. That's 80% less. We just cut the energy",
+    "link": "https://x.com/justinsuntron/status/2138946839588327797#",
+    "score": 75,
+    "snippet": "Official from TRON: JustGas is live. Our first big launch of 2027 makes sending USDT on TRON a lot cheaper. Burning TRX costs about 6.5 TRX a transfer. With JustGas it's about 1.3. That's 80% less. We just cut the energy price from 36 sun to 20. No staking, no waiting, and over 1.8 billion energy re",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 40,
+    "matched_topics": [
+      "Stablecoin adoption",
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:justinsuntron",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2027-01-01T10:34:01.448000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launch')",
+    "matched": "launch",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "TRX"
+    ]
+  },
+  {
     "id": "29e05b84160a49f46e06c3b00f298ab534be185f",
     "title": "Alibaba Cloud just announced that its flagship AI model is live on Bittensor subnet @chutes_ai. Chutes partnered with @alibaba_cloud in November to offer more AI models. Last week, it processed more than 50 billion token",
     "link": "https://x.com/opentensor/status/2138654051835511158#",
@@ -79,33 +108,6 @@
     "origin": "tree",
     "coins": [
       "TAO"
-    ]
-  },
-  {
-    "id": "524e780bd58680beb27eaba1638b0ad652871588",
-    "title": "Introducing Edge: a faster, lighter, AI-enabled block explorer for EVM chains Live today on 17 Caldera networks, ready to onboard any Ethereum-compatible blockchain 🧵",
-    "link": "https://x.com/Calderaxyz/status/2138751539733025234#",
-    "score": 65,
-    "snippet": "Introducing Edge: a faster, lighter, AI-enabled block explorer for EVM chains Live today on 17 Caldera networks, ready to onboard any Ethereum-compatible blockchain 🧵",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [],
-    "feed_name": "tree:x:calderaxyz",
-    "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-31T21:37:58.248000+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('onboard')",
-    "matched": "onboard",
-    "fulltext": true,
-    "origin": "tree",
-    "coins": [
-      "ERA",
-      "ETH"
     ]
   },
   {
@@ -140,31 +142,30 @@
     ]
   },
   {
-    "id": "4000dab22c260c28f01d5bb3f5e92d3fd45b288d",
-    "title": "In October 2026, Solana replaced the consensus protocol it launched with. Alpenglow went live on mainnet and targets finality of about 150ms, down from roughly 12.8 seconds.",
-    "link": "https://x.com/SolanaFndn/status/2138757137551810562#",
-    "score": 60,
-    "snippet": "In October 2026, Solana replaced the consensus protocol it launched with. Alpenglow went live on mainnet and targets finality of about 150ms, down from roughly 12.8 seconds.",
+    "id": "524e780bd58680beb27eaba1638b0ad652871588",
+    "title": "Introducing Edge: a faster, lighter, AI-enabled block explorer for EVM chains Live today on 17 Caldera networks, ready to onboard any Ethereum-compatible blockchain 🧵",
+    "link": "https://x.com/Calderaxyz/status/2138751539733025234#",
+    "score": 59,
+    "snippet": "Introducing Edge: a faster, lighter, AI-enabled block explorer for EVM chains Live today on 17 Caldera networks, ready to onboard any Ethereum-compatible blockchain 🧵",
     "regions": [],
     "primary_region": null,
     "category": "product",
     "source_tier": "C",
     "consensus": 1,
     "financial": 0,
-    "matched_topics": [
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "tree:x:solanafndn",
+    "matched_topics": [],
+    "feed_name": "tree:x:calderaxyz",
     "source": "TreeOfAlpha/Twitter",
-    "published_at": "2026-12-31T22:00:12.869000+00:00",
+    "published_at": "2026-12-31T21:37:58.248000+00:00",
     "verdict": "keep",
     "axis": "market_event",
-    "reason": "concrete market event ('launched')",
-    "matched": "launched",
+    "reason": "concrete market event ('onboard')",
+    "matched": "onboard",
     "fulltext": true,
     "origin": "tree",
     "coins": [
-      "SOL"
+      "ERA",
+      "ETH"
     ]
   },
   {
@@ -190,9 +191,37 @@
     "axis": "low_signal",
     "reason": "no concrete market event or clear noise signal",
     "matched": null,
-    "fulltext": false,
+    "fulltext": true,
     "origin": "rss+tree",
     "coins": []
+  },
+  {
+    "id": "4000dab22c260c28f01d5bb3f5e92d3fd45b288d",
+    "title": "In October 2026, Solana replaced the consensus protocol it launched with. Alpenglow went live on mainnet and targets finality of about 150ms, down from roughly 12.8 seconds.",
+    "link": "https://x.com/SolanaFndn/status/2138757137551810562#",
+    "score": 54,
+    "snippet": "In October 2026, Solana replaced the consensus protocol it launched with. Alpenglow went live on mainnet and targets finality of about 150ms, down from roughly 12.8 seconds.",
+    "regions": [],
+    "primary_region": null,
+    "category": "product",
+    "source_tier": "C",
+    "consensus": 1,
+    "financial": 0,
+    "matched_topics": [
+      "Crypto-native fintech launches"
+    ],
+    "feed_name": "tree:x:solanafndn",
+    "source": "TreeOfAlpha/Twitter",
+    "published_at": "2026-12-31T22:00:12.869000+00:00",
+    "verdict": "keep",
+    "axis": "market_event",
+    "reason": "concrete market event ('launched')",
+    "matched": "launched",
+    "fulltext": true,
+    "origin": "tree",
+    "coins": [
+      "SOL"
+    ]
   },
   {
     "id": "6f62b60474622754eda4cf083d400dacca9a0b28",
@@ -307,32 +336,5 @@
     "coins": [
       "ETH"
     ]
-  },
-  {
-    "id": "5213e11b87afc6af278c44b04c3f0d2bdc157666",
-    "title": "Biconomy expands USDC futures offering with launch of Chainlink, Aave, and 1000 Shiba Inu contracts - Traders Union",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa1RtbW5vc1BJbVcxaXM4bmIxYnpwSkp0SVlkMEcxR1lSV1BCa3JVVlphRF94cjBfV2w2ek9OcjZXX3pYcnY5TVhvQjVXdENPMzhxZDRsSXY5ckZEWnc3ckZUV1lPUXlSUjEtaXRYTkhJaHlpT19fNXEzRVRfOXMza1ZhdUpMalhIZmg5TEduN29QeGhSeVE?oc=5",
-    "score": 39,
-    "snippet": "Biconomy expands USDC futures offering with launch of Chainlink, Aave, and 1000 Shiba Inu contracts Traders Union",
-    "regions": [],
-    "primary_region": null,
-    "category": "product",
-    "source_tier": "C",
-    "consensus": 1,
-    "financial": 0,
-    "matched_topics": [
-      "Stablecoin adoption",
-      "Crypto-native fintech launches"
-    ],
-    "feed_name": "stablecoin_adoption",
-    "source": "Google News RSS",
-    "published_at": "2026-12-31T08:43:30+00:00",
-    "verdict": "keep",
-    "axis": "market_event",
-    "reason": "concrete market event ('launch')",
-    "matched": "launch",
-    "fulltext": true,
-    "origin": "rss",
-    "coins": []
   }
 ]
